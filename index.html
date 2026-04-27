@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ken Sanico — Marketing Operator & Systems Builder</title>
+<meta name="description" content="Ken Sanico — Marketing Operator and Systems Builder based in the Philippines. Head of Marketing at a US-based remote staffing firm. Psychology grad turned full-stack growth operator.">
+<meta property="og:title" content="Ken Sanico — Marketing Operator">
+<meta property="og:description" content="I build the infrastructure that makes marketing work — campaigns, automations, funnels, and the landing pages that convert.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FAFAF8">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.simpleicons.org">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--y:#FFD166;--p:#C4B5FD;--pd:#7C3AED;--g:#6EE7B7;--gd:#059669;--t:#67E8F9;--td:#0891B2;--pk:#FDA4AF;--pkd:#E11D48;--c:#FCA5A5;--bg:#FAFAF8;--tx:#1A1A1A;--mu:#6B7280;--bo:rgba(0,0,0,0.07)}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--tx);overflow-x:hidden}
+.blobs{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.b{position:absolute;border-radius:50%;filter:blur(80px);opacity:0.28}
+.b1{width:480px;height:480px;background:var(--p);top:-120px;right:-60px;animation:fl 18s ease-in-out infinite}
+.b2{width:320px;height:320px;background:var(--y);bottom:18%;left:-70px;animation:fl 22s ease-in-out infinite reverse}
+.b3{width:260px;height:260px;background:var(--g);top:42%;right:6%;animation:fl 16s ease-in-out infinite 3s}
+.b4{width:180px;height:180px;background:var(--t);top:22%;left:18%;animation:fl 20s ease-in-out infinite 7s}
+@keyframes fl{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(18px,-14px) scale(1.04)}66%{transform:translate(-14px,18px) scale(0.97)}}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2.5rem;display:flex;justify-content:space-between;align-items:center;background:rgba(250,250,248,0.82);backdrop-filter:blur(20px);border-bottom:1px solid var(--bo)}
+.nname{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:400;color:var(--tx);text-decoration:none}
+.nlinks{display:flex;gap:1.75rem;align-items:center}
+.nlinks a{color:var(--mu);text-decoration:none;font-size:0.85rem;transition:color 0.2s}
+.nlinks a:hover{color:var(--tx)}
+.ncta{padding:0.45rem 1.1rem;background:var(--tx);color:white!important;border-radius:100px;font-size:0.78rem!important;font-weight:500!important}
+main{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 2rem}
+.gl{background:rgba(255,255,255,0.72);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.92);border-radius:20px;box-shadow:0 4px 24px rgba(0,0,0,0.055)}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:5rem;gap:5rem}
+.hc{flex:1}
+.hgreet{display:inline-flex;align-items:center;gap:0.6rem;padding:0.42rem 1rem;background:rgba(196,181,253,0.18);border:1px solid rgba(196,181,253,0.38);border-radius:100px;font-size:0.78rem;color:var(--pd);font-weight:500;margin-bottom:1.75rem}
+.wave{display:inline-block;animation:wv 2.5s ease-in-out infinite;transform-origin:70% 70%}
+@keyframes wv{0%,100%{transform:rotate(0)}20%{transform:rotate(14deg)}40%{transform:rotate(-4deg)}60%{transform:rotate(10deg)}80%{transform:rotate(-2deg)}}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(2.5rem,5.2vw,4rem);font-weight:300;line-height:1.1;letter-spacing:-0.03em;margin-bottom:1.5rem}
+.hero h1 em{font-style:italic;background:linear-gradient(135deg,var(--pd),var(--td));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hdesc{font-size:0.98rem;color:var(--mu);line-height:1.82;max-width:450px;margin-bottom:2.5rem;font-weight:300}
+.hctas{display:flex;gap:0.875rem;flex-wrap:wrap}
+.bp{padding:0.85rem 1.65rem;background:var(--tx);color:white;border:none;border-radius:100px;font-size:0.875rem;font-weight:500;cursor:pointer;text-decoration:none;transition:all 0.2s;display:inline-block;font-family:'Plus Jakarta Sans',sans-serif}
+.bp:hover{opacity:0.8;transform:translateY(-1px)}
+.bg2{padding:0.85rem 1.65rem;background:transparent;color:var(--tx);border:1.5px solid rgba(0,0,0,0.12);border-radius:100px;font-size:0.875rem;font-weight:400;cursor:pointer;text-decoration:none;transition:all 0.2s;display:inline-block;font-family:'Plus Jakarta Sans',sans-serif}
+.bg2:hover{background:rgba(0,0,0,0.04)}
+.hp{flex-shrink:0;position:relative}
+.pf{width:295px;height:370px;border-radius:26px;overflow:hidden;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.11);border:3px solid white}
+.pf img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.chip{position:absolute;padding:0.48rem 0.85rem;border-radius:100px;font-size:0.7rem;font-weight:600;white-space:nowrap;box-shadow:0 4px 16px rgba(0,0,0,0.08);border:2px solid white}
+.ca{top:-0.9rem;left:-2.2rem;background:#FFF9C4;color:#92400E}
+.cb{bottom:2.3rem;left:-3.2rem;background:#D1FAE5;color:#065F46}
+.cc{top:37%;right:-2.8rem;background:#EDE9FE;color:#5B21B6}
+.pr{position:absolute;inset:-12px;border-radius:34px;border:2px dashed rgba(124,58,237,0.18);pointer-events:none;animation:sp 20s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.srow{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:0}
+.sc{padding:1.5rem;text-align:center;transition:transform 0.2s}
+.sc:hover{transform:translateY(-3px)}
+.sn{font-family:'Fraunces',serif;font-size:2.1rem;font-weight:400;line-height:1;margin-bottom:0.4rem;letter-spacing:-0.02em}
+.sl{font-size:0.73rem;color:var(--mu);line-height:1.4}
+.marquee-strip{overflow:hidden;padding:1.5rem 0;margin:2rem 0 4rem;border-top:1px solid var(--bo);border-bottom:1px solid var(--bo);background:rgba(255,255,255,0.4);backdrop-filter:blur(10px)}
+.marquee-track{display:flex;gap:3rem;animation:marquee 25s linear infinite;white-space:nowrap;width:max-content}
+.marquee-track span{font-family:'Fraunces',serif;font-size:0.82rem;font-weight:300;color:var(--mu);letter-spacing:0.06em;text-transform:uppercase;display:flex;align-items:center;gap:1.5rem}
+.marquee-track span::after{content:'✦';color:var(--pd);font-size:0.6rem}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{margin-bottom:5rem}
+.ey{font-size:0.68rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--mu);margin-bottom:0.875rem;display:block;padding-left:1.2rem;position:relative}
+.ey::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--pd),var(--td))}
+.st{font-family:'Fraunces',serif;font-size:clamp(1.7rem,3.3vw,2.5rem);font-weight:300;line-height:1.2;letter-spacing:-0.03em;margin-bottom:2.5rem}
+.st em{font-style:italic;background:linear-gradient(135deg,var(--pd),var(--td));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.alay{display:grid;grid-template-columns:1.5fr 1fr;gap:1.5rem}
+.am{padding:2.5rem}
+.am p{font-size:0.98rem;color:#374151;line-height:1.88;font-weight:300;margin-bottom:1rem}
+.am p:last-child{margin-bottom:0}
+.pull-quote{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:300;font-style:italic;line-height:1.5;color:var(--pd);border-left:2px solid var(--p);padding-left:1.25rem;margin:1.5rem 0!important;letter-spacing:-0.01em}
+.aside{display:flex;flex-direction:column;gap:1rem}
+.mc{padding:1.4rem}
+.mcbm{width:32px;height:32px;border-radius:8px;margin-bottom:0.7rem;position:relative;overflow:hidden}
+.mcbm::before,.mcbm::after{content:'';position:absolute;border-radius:50%}
+.mcbm-1{background:rgba(196,181,253,0.2)}.mcbm-1::before{width:20px;height:20px;background:var(--pd);top:-3px;left:-3px;opacity:0.65}.mcbm-1::after{width:14px;height:14px;background:var(--p);bottom:-2px;right:-2px;opacity:0.5}
+.mcbm-2{background:rgba(110,231,183,0.2)}.mcbm-2::before{width:16px;height:16px;border:2px solid var(--gd);top:4px;left:4px}.mcbm-2::after{width:16px;height:16px;border:2px solid var(--g);bottom:4px;right:4px;opacity:0.7}
+.mcbm-3{background:rgba(253,164,175,0.2)}.mcbm-3::before{width:22px;height:6px;background:var(--pkd);border-radius:3px;top:8px;left:5px;transform:rotate(-16deg);opacity:0.8}.mcbm-3::after{width:14px;height:6px;background:var(--pk);border-radius:3px;bottom:8px;right:5px;transform:rotate(-16deg);opacity:0.65}
+.mc h4{font-size:0.85rem;font-weight:600;margin-bottom:0.38rem}
+.mc p{font-size:0.78rem;color:var(--mu);line-height:1.6;font-weight:300}
+.tag{display:inline-block;padding:0.22rem 0.6rem;border-radius:6px;font-size:0.68rem;font-weight:600;letter-spacing:0.04em;margin-bottom:0.7rem}
+.wgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.wc{padding:1.75rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s}
+.wc:hover{transform:translateY(-5px);box-shadow:0 12px 40px rgba(0,0,0,0.09)}
+.wc::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;border-radius:20px 20px 0 0}
+.ap::before{background:linear-gradient(90deg,var(--p),#A78BFA)}
+.at::before{background:linear-gradient(90deg,var(--t),var(--g))}
+.ay::before{background:linear-gradient(90deg,var(--y),var(--c))}
+.ag::before{background:linear-gradient(90deg,var(--g),var(--t))}
+.ak::before{background:linear-gradient(90deg,var(--pk),var(--p))}
+.ac::before{background:linear-gradient(90deg,var(--c),var(--y))}
+.apu::before{background:linear-gradient(90deg,var(--pd),var(--pk))}
+.ato::before{background:linear-gradient(90deg,var(--td),var(--gd))}
+.aor::before{background:linear-gradient(90deg,#FB923C,var(--y))}
+.agr::before{background:linear-gradient(90deg,var(--gd),var(--td))}
+.apr::before{background:linear-gradient(90deg,var(--pkd),var(--pd))}
+.wc h3{font-family:'Fraunces',serif;font-size:1.15rem;font-weight:400;margin-bottom:0.6rem;line-height:1.3}
+.wc p{font-size:0.83rem;color:var(--mu);line-height:1.75;margin-bottom:0;font-weight:300}
+.pills{display:flex;gap:0.45rem;flex-wrap:wrap;margin-top:1rem}
+.pill{padding:0.28rem 0.7rem;border-radius:100px;font-size:0.7rem;font-weight:500;background:rgba(0,0,0,0.05);color:var(--mu);border:1px solid rgba(0,0,0,0.06)}
+.browser{border-radius:10px;overflow:hidden;border:1px solid rgba(0,0,0,0.09);box-shadow:0 6px 20px rgba(0,0,0,0.07);margin-bottom:1rem}
+.bbar{background:#F0EDE8;padding:7px 10px;display:flex;align-items:center;gap:5px;border-bottom:1px solid rgba(0,0,0,0.07)}
+.dot{width:7px;height:7px;border-radius:50%}
+.d1{background:#FF5F57}.d2{background:#FFBD2E}.d3{background:#28C840}
+.url{background:rgba(255,255,255,0.6);border-radius:4px;padding:2px 8px;font-size:0.62rem;color:var(--mu);flex:1;text-align:center;border:1px solid rgba(0,0,0,0.06);filter:blur(2.5px);user-select:none}
+.browser img{width:100%;max-height:200px;object-fit:cover;object-position:top center;display:block;transition:max-height 0.6s ease}
+.wc:hover .browser img{max-height:480px}
+.wc-wide{grid-column:1/-1}
+.wc-wide .browser img{max-height:240px}
+.wc-wide:hover .browser img{max-height:520px}
+.bgrid{display:grid;grid-template-columns:1.6fr 1fr;gap:1.25rem}
+.bgrid .bcard:nth-child(1){grid-column:1;grid-row:1}
+.bgrid .bcard:nth-child(2){grid-column:2;grid-row:1/3}
+.bgrid .bcard:nth-child(3){grid-column:1;grid-row:2}
+.bgrid .bcard:nth-child(4){grid-column:1/3;grid-row:3;display:grid;grid-template-columns:1fr 1.5fr;gap:1.5rem;align-items:center}
+.bgrid .bcard:nth-child(4) .bimg-wrap{margin:0}
+.bgrid .bcard:nth-child(5){grid-column:1;grid-row:4}
+.bgrid .bcard:nth-child(6){grid-column:2;grid-row:4}
+.bgrid .bcard:nth-child(7){grid-column:1/3;grid-row:5}
+.bcard{padding:1.75rem;transition:transform 0.25s,box-shadow 0.25s}
+.bcard:hover{transform:translateY(-4px);box-shadow:0 10px 36px rgba(0,0,0,0.08)}
+.btag{display:inline-block;padding:0.22rem 0.6rem;border-radius:6px;font-size:0.68rem;font-weight:600;letter-spacing:0.04em;margin-bottom:0.7rem}
+.bh{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:400;margin-bottom:0.6rem;line-height:1.3}
+.bp2{font-size:0.82rem;color:var(--mu);line-height:1.72;font-weight:300;margin-bottom:1rem}
+.bimg-wrap{border-radius:10px;overflow:hidden;border:1px solid rgba(0,0,0,0.08);box-shadow:0 4px 16px rgba(0,0,0,0.06)}
+.bimg-wrap img{width:100%;max-height:160px;object-fit:cover;object-position:top left;display:block;transition:max-height 0.5s ease}
+.bcard:hover .bimg-wrap img{max-height:400px}
+.bmark{width:36px;height:36px;border-radius:10px;margin-bottom:0.75rem;position:relative;overflow:hidden}
+.bmark::before,.bmark::after{content:'';position:absolute;border-radius:50%}
+.bm-green{background:rgba(110,231,183,0.2)}.bm-green::before{width:22px;height:22px;border:2.5px solid var(--gd);top:4px;left:4px}.bm-green::after{width:22px;height:22px;border:2.5px solid var(--g);bottom:4px;right:4px;opacity:0.7}
+.bm-purple{background:rgba(196,181,253,0.2)}.bm-purple::before{width:24px;height:24px;background:var(--pd);top:-4px;left:-4px;opacity:0.65}.bm-purple::after{width:16px;height:16px;background:var(--p);bottom:-3px;right:-3px;opacity:0.5}
+.bm-yellow{background:rgba(255,209,102,0.2)}.bm-yellow::before{width:26px;height:26px;background:var(--y);border-radius:50%;top:3px;left:3px;opacity:0.75}.bm-yellow::after{width:16px;height:16px;background:var(--c);border-radius:50%;bottom:2px;right:2px;opacity:0.6}
+.bm-teal{background:rgba(103,232,249,0.2)}.bm-teal::before{width:18px;height:18px;background:var(--td);border-radius:3px;top:5px;left:5px;transform:rotate(10deg);opacity:0.75}.bm-teal::after{width:12px;height:12px;background:var(--t);border-radius:3px;bottom:5px;right:5px;transform:rotate(-6deg);opacity:0.6}
+.bm-pink{background:rgba(253,164,175,0.2)}.bm-pink::before{width:26px;height:8px;background:var(--pkd);border-radius:4px;top:9px;left:6px;transform:rotate(-18deg);opacity:0.8}.bm-pink::after{width:18px;height:8px;background:var(--pk);border-radius:4px;bottom:9px;right:6px;transform:rotate(-18deg);opacity:0.7}
+.bm-coral{background:rgba(252,165,165,0.2)}.bm-coral::before{width:14px;height:14px;background:#F97316;border-radius:50%;top:7px;left:7px}.bm-coral::after{width:10px;height:10px;background:var(--y);border-radius:50%;bottom:7px;right:7px}
+.skgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.skc{padding:1.65rem}
+.skbm{width:40px;height:40px;border-radius:10px;margin-bottom:0.9rem;position:relative;overflow:hidden}
+.skbm::before,.skbm::after{content:'';position:absolute;border-radius:50%}
+.skbm-1{background:rgba(196,181,253,0.18)}.skbm-1::before{width:24px;height:24px;background:var(--pd);top:-4px;left:-4px;opacity:0.65}.skbm-1::after{width:18px;height:18px;background:var(--p);bottom:-3px;right:-3px;opacity:0.5}
+.skbm-2{background:rgba(110,231,183,0.18)}.skbm-2::before{width:20px;height:20px;border:2.5px solid var(--gd);top:5px;left:5px}.skbm-2::after{width:20px;height:20px;border:2.5px solid var(--g);bottom:5px;right:5px;opacity:0.7}
+.skbm-3{background:rgba(253,164,175,0.18)}.skbm-3::before{width:28px;height:7px;background:var(--pkd);border-radius:4px;top:9px;left:6px;transform:rotate(-18deg);opacity:0.8}.skbm-3::after{width:18px;height:7px;background:var(--pk);border-radius:4px;bottom:9px;right:6px;transform:rotate(-18deg);opacity:0.7}
+.skbm-4{background:rgba(103,232,249,0.18)}.skbm-4::before{width:20px;height:20px;background:var(--td);border-radius:3px;top:5px;left:5px;transform:rotate(10deg);opacity:0.75}.skbm-4::after{width:14px;height:14px;background:var(--t);border-radius:3px;bottom:5px;right:5px;transform:rotate(-6deg);opacity:0.6}
+.skbm-5{background:rgba(255,209,102,0.18)}.skbm-5::before{width:26px;height:26px;background:var(--y);border-radius:50%;top:3px;left:3px;opacity:0.7}.skbm-5::after{width:16px;height:16px;background:#F97316;border-radius:50%;bottom:3px;right:3px;opacity:0.55}
+.skbm-6{background:rgba(196,181,253,0.18)}.skbm-6::before{width:22px;height:22px;background:var(--pd);border-radius:50%;top:4px;right:4px;opacity:0.6}.skbm-6::after{width:16px;height:16px;background:var(--t);border-radius:50%;bottom:4px;left:4px;opacity:0.55}
+.skc h3{font-size:0.85rem;font-weight:600;margin-bottom:0.8rem}
+.skl{list-style:none;display:flex;flex-direction:column;gap:0.42rem}
+.skl li{font-size:0.78rem;color:var(--mu);font-weight:300;display:flex;align-items:center;gap:0.45rem}
+.skl li::before{content:'';width:4px;height:4px;border-radius:50%;background:rgba(0,0,0,0.18);flex-shrink:0}
+.tools-panel{padding:2rem 2.5rem;margin-top:-1rem;margin-bottom:5rem}
+.tools-label{font-size:0.68rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--mu);margin-bottom:1.5rem;padding-left:1.2rem;position:relative;display:block}
+.tools-label::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--pd),var(--td))}
+.tools-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:0.4rem}
+.tool-item{display:flex;flex-direction:column;align-items:center;gap:0.45rem;padding:0.8rem 0.4rem;border-radius:12px;transition:background 0.2s,transform 0.2s}
+.tool-item:hover{background:rgba(0,0,0,0.04);transform:translateY(-2px)}
+.tool-item img{width:26px;height:26px;object-fit:contain;filter:grayscale(30%);transition:filter 0.2s,transform 0.2s}
+.tool-item:hover img{filter:grayscale(0%);transform:scale(1.1)}
+.tool-item span{font-size:0.6rem;color:var(--mu);font-weight:400;text-align:center;line-height:1.2;opacity:0.7}
+.tool-badge{width:26px;height:26px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:0.58rem;font-weight:700;transition:transform 0.2s}
+.tool-item:hover .tool-badge{transform:scale(1.1)}
+/* Testimonial */
+.tcard{padding:2.5rem;position:relative;overflow:hidden}
+.tcard::before{content:'\201C';font-family:'Fraunces',serif;font-size:8rem;line-height:0.8;color:var(--p);opacity:0.3;position:absolute;top:1rem;left:1.5rem;pointer-events:none}
+.tquote{font-family:'Fraunces',serif;font-size:1.4rem;font-weight:300;font-style:italic;line-height:1.6;letter-spacing:-0.01em;color:var(--tx);position:relative;z-index:1;margin-bottom:1.5rem;padding-top:1rem}
+.tauthor{display:flex;align-items:center;gap:1rem}
+.tavatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--pd),var(--td));display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:1rem;font-weight:400;color:white;flex-shrink:0}
+.tname{font-size:0.875rem;font-weight:600;margin-bottom:0.2rem}
+.trole{font-size:0.75rem;color:var(--mu);font-weight:300}
+.tli{display:inline-flex;align-items:center;gap:0.35rem;margin-top:0.4rem;font-size:0.72rem;color:var(--td);font-weight:500;text-decoration:none}
+.tli:hover{text-decoration:underline}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.crc{padding:1.4rem}
+.cbadge{font-size:0.66rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.22rem 0.55rem;border-radius:6px;display:inline-block;margin-bottom:0.7rem}
+.crc h4{font-size:0.88rem;font-weight:600;margin-bottom:0.32rem;line-height:1.4}
+.crc p{font-size:0.76rem;color:var(--mu);font-weight:300}
+.ctw{padding:3.5rem 3rem;text-align:center}
+.ctw h2{font-family:'Fraunces',serif;font-size:clamp(1.9rem,3.8vw,2.8rem);font-weight:300;letter-spacing:-0.03em;margin-bottom:1rem;line-height:1.2}
+.ctw h2 em{font-style:italic;background:linear-gradient(135deg,var(--pd),var(--td));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.ctw p{color:var(--mu);max-width:430px;margin:0 auto 2.5rem;line-height:1.78;font-size:0.93rem;font-weight:300}
+.ctbs{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+footer{position:relative;z-index:1;text-align:center;padding:2rem;color:var(--mu);font-size:0.76rem;font-weight:300;border-top:1px solid var(--bo)}
+.visible{opacity:1!important;transform:translateY(0)!important}
+@keyframes fU{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hc>*{opacity:0;animation:fU 0.6s ease forwards}
+.hc>*:nth-child(1){animation-delay:0.1s}.hc>*:nth-child(2){animation-delay:0.2s}.hc>*:nth-child(3){animation-delay:0.3s}.hc>*:nth-child(4){animation-delay:0.4s}
+.hp{opacity:0;animation:fU 0.8s ease 0.3s forwards}
+@media(max-width:768px){
+.hero{flex-direction:column-reverse;gap:2.5rem;padding-top:7rem;min-height:auto;padding-bottom:3rem}
+.pf{width:210px;height:270px}.chip,.pr{display:none}
+.alay,.wgrid,.skgrid,.cgrid{grid-template-columns:1fr}
+.wc-wide{grid-column:1}
+.bgrid{grid-template-columns:1fr}
+.bgrid .bcard{grid-column:1!important;grid-row:auto!important;display:block!important}
+.srow{grid-template-columns:repeat(2,1fr)}
+nav{padding:1rem 1.5rem}
+.nlinks a:not(.ncta){display:none}
+.ctw{padding:2.5rem 1.5rem}
+.tools-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* Hero wow moment */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding-top: 5rem;
+  gap: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left side — full bleed diagonal */
+.hero-left {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 6rem 3rem 6rem 2rem;
+  z-index: 2;
+}
+
+/* Right side — photo bleeds diagonally into the page */
+.hero-right {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-right::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -80px;
+  width: 120px;
+  height: 100%;
+  background: var(--bg);
+  transform: skewX(-4deg);
+  z-index: 3;
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+/* Diagonal color accent behind photo */
+.hero-right::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(196,181,253,0.15) 0%, rgba(103,232,249,0.1) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Floating chips on right side */
+.hero-chips {
+  position: absolute;
+  bottom: 3rem;
+  left: 1rem;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* Big typographic number accent */
+.hero-number {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(7rem, 12vw, 11rem);
+  font-weight: 300;
+  line-height: 0.85;
+  letter-spacing: -0.06em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(124, 58, 237, 0.12);
+  position: absolute;
+  bottom: 3rem;
+  right: -1rem;
+  z-index: 0;
+  user-select: none;
+  pointer-events: none;
+}
+
+.hc {
+  flex: unset;
+  position: relative;
+  z-index: 2;
+}
+
+/* Remove old photo frame styles that conflict */
+.hp { display: none; }
+
+@media(max-width:768px){
+  .hero {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 55vw;
+    height: auto;
+    min-height: auto;
+    padding-top: 5rem;
+  }
+  .hero-left {
+    height: auto;
+    padding: 2rem 1.5rem 1rem;
+    order: 2;
+  }
+  .hero-right {
+    height: 55vw;
+    order: 1;
+  }
+  .hero-right::before { display: none; }
+  .hero-chips { display: none; }
+  .hero-number { display: none; }
+}
+
+/* Elevated tools panel */
+.tools-panel {
+  padding: 0;
+  margin-top: 1.5rem;
+  margin-bottom: 5rem;
+  overflow: hidden;
+}
+
+.tools-header {
+  padding: 2rem 2.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--bo);
+}
+
+.tools-header-left { display: flex; flex-direction: column; gap: 0.3rem; }
+
+.tools-count {
+  font-family: 'Fraunces', serif;
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--pd), var(--td));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tools-body {
+  padding: 1.5rem 2rem 2rem;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.25rem;
+}
+
+.tool-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 0.5rem;
+  border-radius: 14px;
+  transition: background 0.2s, transform 0.2s;
+  position: relative;
+}
+
+.tool-item:hover {
+  background: rgba(124, 58, 237, 0.06);
+  transform: translateY(-3px);
+}
+
+.tool-item::after {
+  content: attr(data-name);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--tx);
+  color: white;
+  font-size: 0.62rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+  z-index: 10;
+}
+
+.tool-item:hover::after { opacity: 1; }
+
+.tool-item img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  filter: grayscale(40%);
+  transition: filter 0.25s, transform 0.25s;
+}
+
+.tool-item:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.15);
+}
+
+.tool-item span {
+  font-size: 0.6rem;
+  color: var(--mu);
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.tool-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition: transform 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.tool-item:hover .tool-badge { transform: scale(1.15); }
+
+@media(max-width:768px){
+  .tools-grid { grid-template-columns: repeat(4,1fr); }
+  .tool-item::after { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="blobs">
+  <div class="b b1"></div><div class="b b2"></div>
+  <div class="b b3"></div><div class="b b4"></div>
+</div>
+<nav>
+  <a href="#" class="nname">Ken Sanico ✦</a>
+  <div class="nlinks">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#behind">Behind the scenes</a>
+    <a href="#contact" class="ncta">Say hi →</a>
+  </div>
+</nav>
+<main>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hc">
+      <div class="hgreet"><span class="wave">👋</span> Hi, I'm Ken — based in the Philippines</div>
+      <h1>Marketing<br>Operator.<br><em>Systems<br>thinker.</em></h1>
+      <p class="hdesc">I build the infrastructure that makes marketing work — campaigns, automations, funnels, pipelines, and the landing pages that convert. Psychology grad turned full-stack growth operator.</p>
+      <div class="hctas">
+        <a href="#work" class="bp">See my work ↓</a>
+        <a href="#contact" class="bg2">Let's connect</a>
+      </div>
+    </div>
+    <div class="hero-number">24</div>
+  </div>
+  <div class="hero-right">
+    <img src="photo.jpg" alt="Ken Sanico — Head of Marketing">
+    <div class="hero-chips">
+      <div class="chip ca">UP Cum Laude '24</div>
+      <div class="chip cb">Licensed Psychometrician</div>
+      <div class="chip cc">Head of Marketing</div>
+    </div>
+  </div>
+</section>
+
+<div class="srow">
+  <div class="gl sc"><div class="sn" style="color:var(--pd)">55K+</div><div class="sl">LinkedIn followers<br>grown from scratch</div></div>
+  <div class="gl sc"><div class="sn" style="color:var(--td)">$120K+</div><div class="sl">New business revenue<br>closed in 6 months</div></div>
+  <div class="gl sc"><div class="sn" style="color:var(--gd)">96%</div><div class="sl">Client retention rate<br>Q4 2024</div></div>
+  <div class="gl sc"><div class="sn" style="color:var(--pkd)">1,950</div><div class="sl">CRM records cleaned<br>in one solo sprint</div></div>
+</div>
+
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>WordPress + Elementor</span><span>HubSpot Automation</span><span>Claude API Integration</span><span>SEO Architecture</span><span>Make.com + Zapier</span><span>Direct Mail Campaigns</span><span>Vapi AI Voice Agent</span><span>Google Apps Script</span><span>Lovable Builds</span><span>PR + HARO Pitches</span><span>CRM Data Architecture</span><span>AI Search Optimization</span><span>WordPress + Elementor</span><span>HubSpot Automation</span><span>Claude API Integration</span><span>SEO Architecture</span><span>Make.com + Zapier</span><span>Direct Mail Campaigns</span><span>Vapi AI Voice Agent</span><span>Google Apps Script</span><span>Lovable Builds</span><span>PR + HARO Pitches</span><span>CRM Data Architecture</span><span>AI Search Optimization</span>
+  </div>
+</div>
+
+<section id="about">
+  <span class="ey">About me</span>
+  <h2 class="st">Behind the systems,<br>there's a <em>real person.</em></h2>
+  <div class="alay">
+    <div class="gl am">
+      <p>I'm a psychology-trained growth operator running the full marketing function at a US-based remote staffing firm — placing vetted Filipino professionals with founder-led SMBs and PE-backed companies across the US, UK, Australia, and Canada.</p>
+      <p>I don't just run campaigns — I build the infrastructure they run on. HubSpot workflows, Apollo sequences, AI calling systems, landing page funnels, KPI dashboards, WordPress sites, and the copy that ties it all together.</p>
+      <p class="pull-quote">"The chaos is the curriculum. And honestly? I'm just getting started."</p>
+    </div>
+    <div class="aside">
+      <div class="gl mc"><div class="mcbm mcbm-1"></div><h4>Education</h4><p>BA Psychology, University of the Philippines Visayas — Cum Laude, Class of 2024. Understanding people has always been the foundation of how I work.</p></div>
+      <div class="gl mc"><div class="mcbm mcbm-2"></div><h4>How I work</h4><p>Outcomes-first, always. Every system I build points at a measurable result. If it doesn't move the number, it doesn't make the cut.</p></div>
+      <div class="gl mc"><div class="mcbm mcbm-3"></div><h4>Outside work</h4><p>Mobile Legends with friends and my boyfriend, Minecraft and Roblox with my sisters, and quality time with Winter my dog. Inbox zero always.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <span class="ey">Selected work</span>
+  <h2 class="st">Things I've built<br><em>and shipped.</em></h2>
+  <div class="wgrid">
+    <div class="gl wc wc-wide ap">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">WordPress + Elementor</div>
+      <h3>Site Header & Footer — Full Rebrand</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:1rem">
+        <div class="browser">
+          <div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co — header</div></div>
+          <img loading="lazy" src="sc1.webp" alt="Site header built in WordPress and Elementor">
+        </div>
+        <div class="browser">
+          <div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co — footer</div></div>
+          <img loading="lazy" src="sc2.webp" alt="Site footer built in WordPress and Elementor">
+        </div>
+      </div>
+      <p>Built the full site header and footer as part of a complete rebrand — dropdown navigation across 7 industry verticals, dual CTAs, a multi-column footer with sitemap, social links, and AI search discoverability line. Both built in Elementor, matching updated brand guidelines exactly.</p>
+      <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">Custom CSS</span><span class="pill">Responsive</span><span class="pill">Full Rebrand</span></div>
+    </div>
+    <div class="gl wc at">
+      <div class="tag" style="background:rgba(103,232,249,0.25);color:var(--td)">WordPress + Claude API</div>
+      <h3>AI Job Description Generator</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/tools/jd-generator</div></div><img loading="lazy" src="sc3.webp" alt="AI Job Description Generator built with Claude API"></div>
+      <p>Built a free AI-powered JD generator using the Claude API — operators input 5 fields and get a Tour of Duty-formatted job description in seconds. Includes FAQ schema and 3-step flow.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Launched as a free tool to drive inbound from hiring operators — no sign-up required, Calendly CTA embedded at end of flow.</p>
+      <div class="pills"><span class="pill">Claude API</span><span class="pill">WordPress</span><span class="pill">JSON-LD</span><span class="pill">HTML/CSS</span></div>
+    </div>
+    <div class="gl wc ay">
+      <div class="tag" style="background:rgba(255,209,102,0.25);color:#92400E">Lead Magnet Page</div>
+      <h3>Ecommerce JD Kit Landing Page</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/resources/ecom-kit</div></div><img loading="lazy" src="sc4.webp" alt="Ecommerce JD Kit landing page"></div>
+      <p>Built a full lead magnet landing page — dark hero, comparison table, stage-based value sections, and email capture with CRM integration. Designed and written from scratch.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Form submitters automatically enrolled into a HubSpot nurture sequence — full funnel from download to discovery call.</p>
+      <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">HubSpot Forms</span><span class="pill">HTML/CSS</span></div>
+    </div>
+    <div class="gl wc ag">
+      <div class="tag" style="background:rgba(110,231,231,0.25);color:var(--gd)">Website Build</div>
+      <h3>About Us — Full Page Rebuild</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/our-story</div></div><img loading="lazy" src="sc5.webp" alt="About Us page full rebuild"></div>
+      <p>Rebuilt the full About Us page — founder letter, leadership section, philosophy pillars, market rationale, and a numbers section. Written and designed entirely from scratch.</p>
+      <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">Copywriting</span><span class="pill">HTML</span></div>
+    </div>
+    <div class="gl wc ak">
+      <div class="tag" style="background:rgba(253,164,175,0.25);color:var(--pkd)">SEO Hub Page</div>
+      <h3>Role-Based SEO Landing Page</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/hire-talent/role</div></div><img loading="lazy" src="sc6.webp" alt="Role-based SEO landing page"></div>
+      <p>Built a role-specific SEO landing page targeting hire-intent keywords — role browser, pricing signals, testimonials, and a full hire process walkthrough.</p>
+      <div class="pills"><span class="pill">SEO Architecture</span><span class="pill">FAQ Schema</span><span class="pill">Elementor</span><span class="pill">Conversion Copy</span></div>
+    </div>
+    <div class="gl wc ac">
+      <div class="tag" style="background:rgba(252,165,165,0.25);color:#991B1B">SEO Hub Page</div>
+      <h3>Industry Hub SEO Page</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/industries</div></div><img loading="lazy" src="sc7.webp" alt="Industry hub SEO page"></div>
+      <p>Built the full industry hub page — hub-and-spoke SEO architecture covering 8 verticals with image cards, value proposition pillars, and internal linking to sub-pages.</p>
+      <div class="pills"><span class="pill">Hub-and-Spoke SEO</span><span class="pill">WordPress</span><span class="pill">Internal Linking</span></div>
+    </div>
+    <div class="gl wc wc-wide apu">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">Lovable — Full Subdomain</div>
+      <h3>Entire Subdomain Built in Lovable</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">subdomain.company.co</div></div><img loading="lazy" src="sc8.webp" alt="Full subdomain built in Lovable"></div>
+      <p>Built an entire multi-page subdomain from scratch using Lovable — no developer needed. Designed to look and feel like the main website so it could serve as the dedicated landing destination for Google and Meta ad campaigns. Includes a full VA services page, pricing, testimonials, FAQ, and a 3-step hiring process. Shipped in one session.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Separated ad traffic from the main domain to protect SEO quality score and allow independent conversion tracking per campaign.</p>
+      <div class="pills"><span class="pill">Lovable</span><span class="pill">Multi-page build</span><span class="pill">Google Ads</span><span class="pill">Meta Ads</span><span class="pill">Conversion copy</span><span class="pill">Brand-matched design</span></div>
+    </div>
+    <div class="gl wc ato">
+      <div class="tag" style="background:rgba(15,145,178,0.15);color:var(--td)">MarTech Infrastructure</div>
+      <h3>Full GTM Stack — Built from Zero</h3>
+      <p>Built the entire go-to-market infrastructure from scratch — CRM, outbound sequences, buyer intent alerts, automations, and a KPI tracker pulling live data from multiple APIs. Delivers an automated weekly brief to the team inbox every Monday.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Replaced a fully manual reporting process. The Monday brief now goes out automatically — zero human input required after initial build.</p>
+      <div class="pills"><span class="pill">HubSpot</span><span class="pill">Apollo</span><span class="pill">Apps Script</span><span class="pill">Zapier</span><span class="pill">Clay</span></div>
+    </div>
+    <div class="gl wc agr">
+      <div class="tag" style="background:rgba(5,150,105,0.12);color:var(--gd)">CRM Operations</div>
+      <h3>HubSpot CRM Audit & Cleanup Sprint</h3>
+      <p>Conducted a full CRM hygiene sprint solo — cleaned 1,950 cold leads, removed 200 duplicate contacts, cleared 160 stale warm leads from legacy imports, and enriched all records via HubSpot AI. Established a routine audit schedule across contacts, forms, segments, and workflows.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Dirty CRM data was inflating sequence metrics and masking true engagement rates. Post-cleanup, open rate and reply rate data became reliable for the first time.</p>
+      <div class="pills"><span class="pill">HubSpot</span><span class="pill">HubSpot AI</span><span class="pill">Data Hygiene</span><span class="pill">Lifecycle Mapping</span></div>
+    </div>
+    <div class="gl wc apr">
+      <div class="tag" style="background:rgba(225,29,72,0.1);color:var(--pkd)">PR & Earned Media</div>
+      <h3>Earned Media Pipeline — 15 Publications</h3>
+      <p>Built a 15-publication PR pipeline. Drafted 8+ expert quote submissions in the founder's voice across HARO, Qwoted, and Featured.com. One quote selected for publication within the first month.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Goal: build founder authority in ecommerce and PE media without a PR agency budget. First placement secured within 30 days of launching the program.</p>
+      <div class="pills"><span class="pill">Featured.com</span><span class="pill">Qwoted</span><span class="pill">HARO</span><span class="pill">Founder Ghostwriting</span></div>
+    </div>
+    <div class="gl wc aor">
+      <div class="tag" style="background:rgba(251,146,60,0.15);color:#C2410C">SEO & AI Search</div>
+      <h3>SEO Infrastructure & AI Search Presence</h3>
+      <p>Built a full SEO content playbook with JSON-LD schema for LLM readability. Grew organic clicks to 256+ per 28 days with zero ad spend. Confirmed brand presence in ChatGPT and Claude results for target queries.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Started from near-zero indexed pages in mid-2024. By April 2026 — 23K impressions, 725 clicks, avg position 17.7 and climbing. AI search presence confirmed before most competitors considered it.</p>
+      <div class="pills"><span class="pill">256 clicks / 28 days</span><span class="pill">JSON-LD Schema</span><span class="pill">AI Search (AEO)</span><span class="pill">Yoast SEO</span></div>
+    </div>
+    <div class="gl wc ap">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">Multi-channel Campaign</div>
+      <h3>Direct Mail + AI Calling — 3 Verticals</h3>
+      <p>Launched a full direct mail program across 3 verticals with sequenced mailers, CRM follow-up, and an AI voice agent for cold outbound. Diagnosed IVR collision issues, rewrote the system prompt, and relaunched.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Batch 1 diagnosed and shut down after IVR collision failure. Rebuilt the full calling logic, removed the automated-call disclosure from the opener, and relaunched Batch 2 with corrected sequencing.</p>
+      <div class="pills"><span class="pill">Direct Mail</span><span class="pill">Vapi AI Voice</span><span class="pill">3-touch SMS</span><span class="pill">HubSpot</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="behind">
+  <span class="ey">Behind the scenes</span>
+  <h2 class="st">The work that lives<br>in <em>spreadsheets and Slack.</em></h2>
+  <p style="font-size:0.93rem;color:var(--mu);max-width:560px;margin-bottom:2rem;font-weight:300;line-height:1.75">Most of what I'm proudest of never makes it to a case study. Here's a peek at what the day-to-day actually looks like.</p>
+  <div class="bgrid">
+    <div class="gl bcard"><div class="bmark bm-green"></div><div class="btag" style="background:rgba(110,231,183,0.2);color:var(--gd)">GTM Dashboard</div><h3 class="bh">Weekly Marketing Performance Tracker</h3><p class="bp2">A live GTM dashboard tracking website traffic, inbound comms, outbound campaigns, and pipeline metrics — updated every Tuesday before the checkpoint meeting.</p><div class="bimg-wrap"><img loading="lazy" src="ops1.webp" alt="GTM weekly marketing performance tracker"></div></div>
+    <div class="gl bcard"><div class="bmark bm-purple"></div><div class="btag" style="background:rgba(196,181,253,0.2);color:var(--pd)">Operations</div><h3 class="bh">Marketing Assets Directory</h3><p class="bp2">Built a sheet directory so the full team knows exactly where every marketing asset, campaign doc, and tracker lives — with owners, purposes, and access notes.</p><div class="bimg-wrap"><img loading="lazy" src="ops2.webp" alt="Marketing assets sheet directory"></div></div>
+    <div class="gl bcard"><div class="bmark bm-yellow"></div><div class="btag" style="background:rgba(255,209,102,0.2);color:#92400E">Sales Operations</div><h3 class="bh">Sales Pipeline — 1,844 Active Records</h3><p class="bp2">Managed and formatted the full sales pipeline — stage tracking, lead source attribution, timezone mapping, and close date monitoring across 1,844 rows.</p><div class="bimg-wrap"><img loading="lazy" src="ops4.webp" alt="Sales pipeline with 1844 active records"></div></div>
+    <div class="gl bcard"><div class="bmark bm-teal"></div><div class="btag" style="background:rgba(103,232,249,0.2);color:var(--td)">Team Ops</div><h3 class="bh">Slack Workspace — 20+ Channels Managed</h3><p class="bp2">Structured the full marketing Slack workspace — dedicated channels for leads, emails, PR, podcasts, ads, and notifications. Weekly updates for async alignment.</p><div class="bimg-wrap"><img loading="lazy" src="ops6.webp" alt="Slack workspace with 20 plus channels managed"></div></div>
+    <div class="gl bcard"><div class="bmark bm-pink"></div><div class="btag" style="background:rgba(253,164,175,0.2);color:var(--pkd)">HubSpot Automation</div><h3 class="bh">SMS Sequence — Segment-triggered Workflow</h3><p class="bp2">Built a HubSpot workflow that auto-enrolls contacts into an SMS sequence the moment they join a target segment — no developer needed.</p><div class="bimg-wrap"><img loading="lazy" src="ops7.webp" alt="HubSpot SMS automation workflow"></div></div>
+    <div class="gl bcard"><div class="bmark bm-coral"></div><div class="btag" style="background:rgba(252,165,165,0.2);color:#991B1B">Make.com Integration</div><h3 class="bh">AI Agent → Slack Alert via Webhook</h3><p class="bp2">Built a Make.com automation that listens for AI calling agent completions via webhook, parses outcome and summary, and posts a structured Slack alert in real time.</p><div class="bimg-wrap"><img loading="lazy" src="ops8.webp" alt="Make.com webhook to Slack automation"></div></div>
+    <div class="gl bcard"><div class="bmark bm-purple"></div><div class="btag" style="background:rgba(255,209,102,0.2);color:#92400E">Zapier + AI</div><h3 class="bh">AI Email Drafter — New Lead → Gmail Draft</h3><p class="bp2">Built a 20-step Zapier automation that triggers on new CRM leads, runs data through AI by Zapier to generate a personalized email draft, and creates a Gmail draft for human review.</p><div class="bimg-wrap"><img loading="lazy" src="ops9.webp" alt="Zapier 20-step AI email drafter automation"></div></div>
+  </div>
+</section>
+
+<section id="skills">
+  <span class="ey">Skills & Stack</span>
+  <h2 class="st">The tools I work with<br><em>every single day.</em></h2>
+  <div class="skgrid">
+    <div class="gl skc"><div class="skbm skbm-1"></div><h3>MarTech & Automation</h3><ul class="skl"><li>HubSpot CRM & Sequences</li><li>Apollo.io & Clay</li><li>Zapier & Make.com workflows</li><li>Google Apps Script</li><li>JustCall & Vapi</li><li>Calendly automations</li></ul></div>
+    <div class="gl skc"><div class="skbm skbm-2"></div><h3>Growth & Analytics</h3><ul class="skl"><li>GA4 & Search Console</li><li>SEO + JSON-LD schema</li><li>AI search optimization (AEO)</li><li>Email deliverability</li><li>Buyer intent signals</li><li>Pipeline & KPI reporting</li></ul></div>
+    <div class="gl skc"><div class="skbm skbm-3"></div><h3>Copy & Positioning</h3><ul class="skl"><li>Direct response email</li><li>Cold outreach sequences</li><li>Founder voice ghostwriting</li><li>Landing page copy</li><li>PR & HARO pitches</li><li>Brand messaging</li></ul></div>
+    <div class="gl skc"><div class="skbm skbm-4"></div><h3>Web & Design</h3><ul class="skl"><li>WordPress + Elementor</li><li>HTML, CSS, JS (basic)</li><li>Lovable (AI site builder)</li><li>Canva</li><li>GitHub Pages</li><li>Claude API integration</li></ul></div>
+    <div class="gl skc"><div class="skbm skbm-5"></div><h3>AI & Ops</h3><ul class="skl"><li>Claude API + prompt engineering</li><li>Vapi voice agents</li><li>AI search optimization</li><li>Custom Claude skills</li><li>HubSpot AI enrichment</li><li>Workflow design</li></ul></div>
+    <div class="gl skc"><div class="skbm skbm-6"></div><h3>Strategy & Research</h3><ul class="skl"><li>ICP development</li><li>Competitive intelligence</li><li>Channel strategy</li><li>Offer positioning</li><li>Psychology-informed UX</li><li>CRM data architecture</li></ul></div>
+  </div>
+  <div class="tools-panel gl">
+    <div class="tools-header">
+      <div class="tools-header-left">
+        <span class="tools-label" style="margin-bottom:0">Tools I work with</span>
+        <span class="tools-count">24</span>
+      </div>
+      <span style="font-size:0.75rem;color:var(--mu);font-weight:300;font-style:italic;font-family:'Fraunces',serif">Hover to explore →</span>
+    </div>
+    <div class="tools-body">
+    <div class="tools-grid">
+      <div class="tool-item" data-name="HubSpot"><img loading="lazy" src="https://cdn.simpleicons.org/hubspot/FF7A59" alt="HubSpot"><span>HubSpot</span></div>
+      <div class="tool-item" data-name="Zapier"><img loading="lazy" src="https://cdn.simpleicons.org/zapier/FF4A00" alt="Zapier"><span>Zapier</span></div>
+      <div class="tool-item" data-name="Make.com"><img loading="lazy" src="https://cdn.simpleicons.org/make/6D00CC" alt="Make.com"><span>Make.com</span></div>
+      <div class="tool-item" data-name="Slack"><img loading="lazy" src="https://cdn.simpleicons.org/slack/4A154B" alt="Slack"><span>Slack</span></div>
+      <div class="tool-item" data-name="GA4"><img loading="lazy" src="https://cdn.simpleicons.org/googleanalytics/E37400" alt="GA4"><span>GA4</span></div>
+      <div class="tool-item" data-name="Search Console"><img loading="lazy" src="https://cdn.simpleicons.org/googlesearchconsole/458CF5" alt="Search Console"><span>Search Console</span></div>
+      <div class="tool-item" data-name="Google Ads"><img loading="lazy" src="https://cdn.simpleicons.org/googleads/4285F4" alt="Google Ads"><span>Google Ads</span></div>
+      <div class="tool-item" data-name="WordPress"><img loading="lazy" src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress"><span>WordPress</span></div>
+      <div class="tool-item" data-name="Elementor"><img loading="lazy" src="https://cdn.simpleicons.org/elementor/92003B" alt="Elementor"><span>Elementor</span></div>
+      <div class="tool-item" data-name="Canva"><img loading="lazy" src="https://cdn.simpleicons.org/canva/00C4CC" alt="Canva"><span>Canva</span></div>
+      <div class="tool-item" data-name="GitHub"><img loading="lazy" src="https://cdn.simpleicons.org/github/181717" alt="GitHub"><span>GitHub</span></div>
+      <div class="tool-item" data-name="Claude API"><img loading="lazy" src="https://cdn.simpleicons.org/anthropic/D4A27F" alt="Claude"><span>Claude API</span></div>
+      <div class="tool-item" data-name="ChatGPT"><img loading="lazy" src="https://cdn.simpleicons.org/openai/000000" alt="ChatGPT"><span>ChatGPT</span></div>
+      <div class="tool-item" data-name="Zoom"><img loading="lazy" src="https://cdn.simpleicons.org/zoom/2D8CFF" alt="Zoom"><span>Zoom</span></div>
+      <div class="tool-item" data-name="MS Office"><img loading="lazy" src="https://cdn.simpleicons.org/microsoftoffice/D83B01" alt="MS Office"><span>MS Office</span></div>
+      <div class="tool-item" data-name="LinkedIn"><img loading="lazy" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn"><span>LinkedIn</span></div>
+      <div class="tool-item" data-name="Meta Ads"><img loading="lazy" src="https://cdn.simpleicons.org/meta/0082FB" alt="Meta Ads"><span>Meta Ads</span></div>
+      <div class="tool-item"><div class="tool-badge" style="background:rgba(15,145,178,0.12);color:var(--td)">SQ</div><span>SalesQL</span></div>
+      <div class="tool-item"><div class="tool-badge" style="background:rgba(139,111,240,0.12);color:var(--pd)">ZI</div><span>ZoomInfo</span></div>
+      <div class="tool-item"><div class="tool-badge" style="background:rgba(76,175,130,0.12);color:var(--gd)">JC</div><span>JustCall</span></div>
+      <div class="tool-item"><div class="tool-badge" style="background:rgba(245,200,66,0.15);color:#92400E">Q</div><span>Qwoted</span></div>
+      <div class="tool-item"><div class="tool-badge" style="background:rgba(253,164,175,0.15);color:var(--pkd)">F</div><span>Featured.com</span></div>
+      <div class="tool-item"><div class="tool-badge" style="background:rgba(15,145,178,0.12);color:var(--td)">MJ</div><span>Mailjoy</span></div>
+      <div class="tool-item"><div class="tool-badge" style="background:rgba(196,181,253,0.2);color:var(--pd)">IN</div><span>Instantly</span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonial -->
+<section>
+  <span class="ey">What people say</span>
+  <h2 class="st">A word from<br>the <em>people I work with.</em></h2>
+  <div class="gl tcard">
+    <p class="tquote">Ken is very talented and I am grateful to have her on our team at More Staffing.</p>
+    <div class="tauthor">
+      <div class="tavatar">G</div>
+      <div>
+        <div class="tname">Gregg Carey</div>
+        <div class="trole">Co-Founder & CEO, More Staffing LLC · Fractional Exec, E-commerce</div>
+        <a class="tli" href="https://www.linkedin.com/in/greggcarey/" target="_blank">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          View on LinkedIn
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Credentials -->
+<section>
+  <span class="ey">Credentials</span>
+  <h2 class="st">The foundation<br>behind the <em>work.</em></h2>
+  <div class="cgrid">
+    <div class="gl crc" style="overflow:hidden;padding:0"><img loading="lazy" src="photo_sablay.webp" alt="Ken Sanico in Sablay — UP Visayas graduation" style="width:100%;height:120px;object-fit:cover;object-position:center 20%"><div style="padding:1.4rem"><div class="cbadge" style="background:rgba(196,181,253,0.2);color:var(--pd)">Education</div><h4>BA Psychology — Cum Laude</h4><p>University of the Philippines Visayas, 2024</p></div></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(103,232,249,0.2);color:var(--td)">License</div><h4>Licensed Psychometrician (RPm)</h4><p>Professional Regulation Commission, PH</p></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(110,231,183,0.2);color:var(--gd)">Certification</div><h4>Associate CPHR® (aCPHR®)</h4><p>Chartered Professionals in Human Resources</p></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(255,209,102,0.2);color:#92400E">Certification</div><h4>Certified HR Associate (CHRA)</h4><p>People Management Association of the PH</p></div>
+    <div class="gl crc" style="overflow:hidden;padding:0"><img loading="lazy" src="photo_toga.webp" alt="Ken Sanico in UP toga — graduation" style="width:100%;height:120px;object-fit:cover;object-position:center 15%"><div style="padding:1.4rem"><div class="cbadge" style="background:rgba(253,164,175,0.2);color:var(--pkd)">Current Role</div><h4>Head of Marketing & Growth</h4><p>US-based remote staffing firm — 2024 to present</p></div></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(196,181,253,0.2);color:var(--pd)">Location</div><h4>Based in the Philippines</h4><p>Working remotely with US, UK & AU teams</p></div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="gl ctw">
+    <h2>Let's build something<br><em>worth building.</em> 🌱</h2>
+    <p>Whether you're a founder looking for someone who can build and run the whole growth engine, a recruiter with an interesting opportunity, or just someone who wants to geek out about marketing systems — I'd love to hear from you.</p>
+    <div class="ctbs">
+      <a href="https://linkedin.com/in/sanicoken" target="_blank" class="bp">Connect on LinkedIn →</a>
+      <a href="mailto:kenasanico@gmail.com" class="bg2">kenasanico@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>Designed & built by Ken Sanico — 2026 🌿 Still here. Still building. Always will be.</footer>
+
+<script>
+const obs=new IntersectionObserver((e)=>{e.forEach(el=>{if(el.isIntersecting){el.target.classList.add('visible');obs.unobserve(el.target)}})},{threshold:0.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.wc,.sc,.skc,.crc,.mc,.st,.ey,.alay,.srow,.bcard,.tools-panel,.tcard').forEach((el,i)=>{el.style.opacity='0';el.style.transform='translateY(28px)';el.style.transition=`opacity 0.6s ease ${(i%6)*0.07}s,transform 0.6s ease ${(i%6)*0.07}s`;obs.observe(el)});
+const cur=document.createElement('div');
+cur.style.cssText='position:fixed;width:280px;height:280px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(196,181,253,0.07) 0%,transparent 70%);transform:translate(-50%,-50%);transition:left 0.12s ease,top 0.12s ease;';
+document.body.appendChild(cur);
+document.addEventListener('mousemove',e=>{cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px'});
+document.querySelectorAll('.wc').forEach(c=>{
+  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;c.style.transform=`translateY(-5px) rotateX(${-y*4}deg) rotateY(${x*4}deg)`;c.style.transition='transform 0.1s ease,box-shadow 0.1s ease'});
+  c.addEventListener('mouseleave',()=>{c.style.transform='translateY(0) rotateX(0) rotateY(0)';c.style.transition='transform 0.4s ease,box-shadow 0.4s ease'});
+});
+const cU=(el,t,s='')=>{let st=0;const d=1800,step=(ts)=>{if(!st)st=ts;const p=Math.min((ts-st)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.floor(e*t).toLocaleString()+s;if(p<1)requestAnimationFrame(step);else el.textContent=t.toLocaleString()+s};requestAnimationFrame(step)};
+const sO=new IntersectionObserver((e)=>{e.forEach(el=>{if(el.isIntersecting){document.querySelectorAll('.sn').forEach(n=>{const t=n.textContent.trim();if(t.includes('55'))cU(n,55,'K+');else if(t.includes('120'))cU(n,120,'K+');else if(t.includes('96'))cU(n,96,'%');else if(t.includes('1,950')||t.includes('1950'))cU(n,1950,'')});sO.unobserve(el.target)}})},{threshold:0.3});
+const sr=document.querySelector('.srow');if(sr)sO.observe(sr);
+</script>
+</body>
+</html>
