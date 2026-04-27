@@ -411,6 +411,73 @@ nav{padding:1rem 1.5rem}
   margin: 1.5rem 0;
   letter-spacing: -0.01em;
 }
+  /* Tools logos panel */
+.tools-panel {
+  padding: 2rem 2.5rem;
+  margin-top: -1rem;
+  margin-bottom: 5rem;
+}
+.tools-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mu);
+  margin-bottom: 1.5rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+.tools-label::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--pd), var(--td));
+}
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.75rem;
+}
+.tool-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 0.5rem;
+  border-radius: 12px;
+  transition: background 0.2s, transform 0.2s;
+  cursor: default;
+}
+.tool-item:hover {
+  background: rgba(0,0,0,0.04);
+  transform: translateY(-2px);
+}
+.tool-item img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  filter: grayscale(20%);
+  transition: filter 0.2s, transform 0.2s;
+}
+.tool-item:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+.tool-item span {
+  font-size: 0.65rem;
+  color: var(--mu);
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.2;
+}
+@media(max-width:768px) {
+  .tools-grid { grid-template-columns: repeat(4, 1fr); }
+}
 </style>
 </head>
 <body>
@@ -760,6 +827,92 @@ nav{padding:1rem 1.5rem}
       <ul class="skl"><li>ICP development</li><li>Competitive intelligence</li><li>Channel strategy</li><li>Offer positioning</li><li>Psychology-informed UX</li><li>CRM data architecture</li></ul>
     </div>
   </div>
+
+  <!-- Tool Logos Panel -->
+<div class="tools-panel gl">
+  <p class="tools-label">Tools I work with</p>
+  <div class="tools-grid">
+
+    <!-- Row 1: CRM & Outbound -->
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/hubspot/FF7A59" alt="HubSpot" title="HubSpot">
+      <span>HubSpot</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/apollo/000000" alt="Apollo" title="Apollo">
+      <span>Apollo</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/zapier/FF4A00" alt="Zapier" title="Zapier">
+      <span>Zapier</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/make/6D00CC" alt="Make" title="Make.com">
+      <span>Make</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/slack/4A154B" alt="Slack" title="Slack">
+      <span>Slack</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/notion/000000" alt="Notion" title="Notion">
+      <span>Notion</span>
+    </div>
+
+    <!-- Row 2: Analytics & SEO -->
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/googleanalytics/E37400" alt="GA4" title="Google Analytics">
+      <span>GA4</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/googlesearchconsole/458CF5" alt="Search Console" title="Search Console">
+      <span>Search Console</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress" title="WordPress">
+      <span>WordPress</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/canva/00C4CC" alt="Canva" title="Canva">
+      <span>Canva</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/figma/F24E1E" alt="Figma" title="Figma">
+      <span>Figma</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/github/181717" alt="GitHub" title="GitHub">
+      <span>GitHub</span>
+    </div>
+
+    <!-- Row 3: AI & Productivity -->
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/anthropic/D4A27F" alt="Claude" title="Claude / Anthropic">
+      <span>Claude API</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/openai/000000" alt="ChatGPT" title="ChatGPT">
+      <span>ChatGPT</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/google/4285F4" alt="Google Workspace" title="Google Workspace">
+      <span>Google Suite</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" title="LinkedIn">
+      <span>LinkedIn</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/meta/0082FB" alt="Meta" title="Meta Business Suite">
+      <span>Meta Ads</span>
+    </div>
+    <div class="tool-item">
+      <img loading="lazy" src="https://cdn.simpleicons.org/framer/0055FF" alt="Framer" title="Framer">
+      <span>Framer</span>
+    </div>
+
+  </div>
+</div>
 </section>
 
 <!-- Credentials -->
