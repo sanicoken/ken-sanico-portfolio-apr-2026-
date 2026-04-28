@@ -3,20 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ken Sanico — Marketing Operator & Systems Builder</title>
-<meta name="description" content="Ken Sanico — Marketing Operator and Systems Builder based in the Philippines. Head of Marketing at a US-based remote staffing firm. Psychology grad turned full-stack growth operator.">
-<meta property="og:title" content="Ken Sanico — Marketing Operator">
-<meta property="og:description" content="I build the infrastructure that makes marketing work — campaigns, automations, funnels, and the landing pages that convert.">
+<title>Ken Sanico — Full-Stack Growth Operator</title>
+<meta name="description" content="Ken Sanico — Full-stack growth operator running demand gen, outbound, automation, CRM, SEO, and paid media as a solo function. Head of Marketing at a US-based remote staffing firm.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sanico-ken.vercel.app/">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Ken Sanico — Full-Stack Growth Operator">
+<meta property="og:description" content="I build and run the entire marketing engine — campaigns, automations, funnels, and the copy that converts. One person. Full funnel.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://sanico-ken.vercel.app/">
+<meta property="og:image" content="https://sanico-ken.vercel.app/photo.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ken Sanico — Full-Stack Growth Operator">
+<meta name="twitter:description" content="I build and run the entire marketing engine — campaigns, automations, funnels, and the copy that converts. One person. Full funnel.">
+<meta name="twitter:image" content="https://sanico-ken.vercel.app/photo.jpg">
+
 <meta name="theme-color" content="#FAFAF8">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<!-- JSON-LD Person Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ken Sanico",
+  "jobTitle": "Head of Marketing & Growth",
+  "description": "Full-stack growth operator running demand gen, outbound, automation, CRM, SEO, and paid media as a solo function.",
+  "url": "https://sanico-ken.vercel.app/",
+  "image": "https://sanico-ken.vercel.app/photo.jpg",
+  "sameAs": [
+    "https://linkedin.com/in/sanicoken"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of the Philippines Visayas"
+  },
+  "knowsAbout": ["Marketing Automation", "HubSpot", "SEO", "Demand Generation", "Paid Media", "CRM", "Growth Marketing"]
+}
+</script>
+
+<!-- Fonts with display=swap to prevent invisible text flash -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.simpleicons.org">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap&font-display=swap" rel="stylesheet">
 <style>
+/* Skip to content — accessibility */
+.skip-link{position:absolute;top:-100px;left:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--tx);color:white;border-radius:6px;font-size:0.85rem;text-decoration:none;transition:top 0.2s}
+.skip-link:focus{top:1rem}
+
+/* Focus visible — keyboard navigation */
+:focus-visible{outline:2px solid var(--pd);outline-offset:3px;border-radius:4px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pd);outline-offset:3px}
+
+/* Reduced motion — accessibility */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important}
+  html{scroll-behavior:auto}
+}
+
+/* Print styles */
+@media print{
+  .blobs,.skip-link,nav,.hctas,.ncta,.marquee-strip,.tools-panel,footer{display:none!important}
+  body{background:white;color:black;font-size:11pt}
+  .hero{min-height:auto;padding:2rem 0;display:block}
+  .hero-right{display:none}
+  .hero h1{font-size:28pt;color:black;-webkit-text-fill-color:black}
+  .gl{box-shadow:none;border:1px solid #ddd;background:white}
+  .wgrid,.skgrid,.cgrid{grid-template-columns:1fr 1fr}
+  .wc-wide{grid-column:1/-1}
+  a[href]::after{content:" (" attr(href) ")";font-size:0.75em;color:#666}
+  .sn{color:black!important}
+}
+
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{--y:#FFD166;--p:#C4B5FD;--pd:#7C3AED;--g:#6EE7B7;--gd:#059669;--t:#67E8F9;--td:#0891B2;--pk:#FDA4AF;--pkd:#E11D48;--c:#FCA5A5;--bg:#FAFAF8;--tx:#1A1A1A;--mu:#6B7280;--bo:rgba(0,0,0,0.07)}
 html{scroll-behavior:smooth}
@@ -34,7 +101,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2.5rem;display:
 .nlinks a{color:var(--mu);text-decoration:none;font-size:0.85rem;transition:color 0.2s}
 .nlinks a:hover{color:var(--tx)}
 .ncta{padding:0.45rem 1.1rem;background:var(--tx);color:white!important;border-radius:100px;font-size:0.78rem!important;font-weight:500!important}
-main{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 2rem}
+main{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 2rem;overflow-x:clip}
 .gl{background:rgba(255,255,255,0.72);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.92);border-radius:20px;box-shadow:0 4px 24px rgba(0,0,0,0.055)}
 .hero{min-height:100vh;display:flex;align-items:center;padding-top:5rem;gap:5rem}
 .hc{flex:1}
@@ -89,6 +156,15 @@ section{margin-bottom:5rem}
 .mc p{font-size:0.78rem;color:var(--mu);line-height:1.6;font-weight:300}
 .tag{display:inline-block;padding:0.22rem 0.6rem;border-radius:6px;font-size:0.68rem;font-weight:600;letter-spacing:0.04em;margin-bottom:0.7rem}
 .wgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+
+/* ── WORK FILTERS ─────────────────────────────────────── */
+.work-filters{display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.wf-pill{padding:0.45rem 1.1rem;border-radius:100px;font-size:0.78rem;font-weight:500;cursor:pointer;border:1.5px solid var(--bo);background:white;color:var(--mu);transition:all 0.18s;user-select:none}
+.wf-pill:hover{border-color:var(--pd);color:var(--pd)}
+.wf-pill.active{background:var(--tx);color:white;border-color:var(--tx)}
+.wc{transition:opacity 0.25s,transform 0.25s}
+.wc.hidden{display:none}
+/* ── END WORK FILTERS ─────────────────────────────────── */
 .wc{padding:1.75rem;position:relative;overflow:hidden;transition:transform 0.25s,box-shadow 0.25s}
 .wc:hover{transform:translateY(-5px);box-shadow:0 12px 40px rgba(0,0,0,0.09)}
 .wc::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;border-radius:20px 20px 0 0}
@@ -206,123 +282,170 @@ nav{padding:1rem 1.5rem}
 .ctw{padding:2.5rem 1.5rem}
 .tools-grid{grid-template-columns:repeat(4,1fr)}}
 
-/* Hero wow moment */
+/* ── HERO ─────────────────────────────────────────────── */
 .hero {
   min-height: 100vh;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  padding-top: 5rem;
-  gap: 0;
-  position: relative;
-  overflow: hidden;
-}
-
-/* Left side — full bleed diagonal */
-.hero-left {
-  position: relative;
-  height: 100vh;
   display: flex;
   align-items: center;
-  padding: 6rem 3rem 6rem 2rem;
-  z-index: 2;
-}
-
-/* Right side — photo bleeds diagonally into the page */
-.hero-right {
+  padding: 7rem 0 4rem;
   position: relative;
-  height: 100vh;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 5rem;
+  align-items: center;
+  width: 100%;
+}
+
+/* Left — copy */
+.hero-copy { position: relative; z-index: 2; }
+
+.hgreet {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.42rem 1rem;
+  background: rgba(196,181,253,0.18);
+  border: 1px solid rgba(196,181,253,0.38);
+  border-radius: 100px;
+  font-size: 0.78rem;
+  color: var(--pd);
+  font-weight: 500;
+  margin-bottom: 1.75rem;
+}
+
+.hero-copy h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  font-weight: 300;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.hero-copy h1 em {
+  font-style: italic;
+  background: linear-gradient(135deg, var(--pd), var(--td));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hdesc {
+  font-size: 1rem;
+  color: var(--mu);
+  line-height: 1.8;
+  max-width: 460px;
+  margin-bottom: 2.5rem;
+  font-weight: 300;
+}
+
+.hctas { display: flex; gap: 0.875rem; flex-wrap: wrap; }
+
+/* Right — photo card */
+.hero-photo-wrap {
+  position: relative;
+  flex-shrink: 0;
+  padding: 1rem 5rem 1rem 5.5rem;
+}
+
+.hero-photo-card {
+  width: 280px;
+  height: 340px;
+  border-radius: 24px;
   overflow: hidden;
+  position: relative;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.12), 0 4px 16px rgba(0,0,0,0.06);
+  border: 3px solid white;
+  background: linear-gradient(135deg, rgba(196,181,253,0.3), rgba(103,232,249,0.2));
 }
 
-.hero-right::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -80px;
-  width: 120px;
-  height: 100%;
-  background: var(--bg);
-  transform: skewX(-4deg);
-  z-index: 3;
-}
-
-.hero-right img {
+.hero-photo-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 15%;
+  object-position: center 10%;
   display: block;
 }
 
-/* Diagonal color accent behind photo */
-.hero-right::after {
-  content: '';
+/* Floating credential chips */
+.hero-chip {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(196,181,253,0.15) 0%, rgba(103,232,249,0.1) 100%);
-  z-index: 1;
+  padding: 0.45rem 0.9rem;
+  border-radius: 100px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  border: 2px solid white;
+  backdrop-filter: blur(8px);
+}
+
+.hchip-1 {
+  top: 1.5rem;
+  left: -4.5rem;
+  background: rgba(255,249,196,0.96);
+  color: #92400E;
+  animation: hfloat 4s ease-in-out infinite;
+}
+.hchip-2 {
+  bottom: 4rem;
+  left: -5rem;
+  background: rgba(209,250,229,0.96);
+  color: #065F46;
+  animation: hfloat 5s ease-in-out infinite 0.8s;
+}
+.hchip-3 {
+  top: 42%;
+  right: -4.8rem;
+  background: rgba(237,233,254,0.96);
+  color: #5B21B6;
+  animation: hfloat 4.5s ease-in-out infinite 1.5s;
+}
+
+@keyframes hfloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Decorative ring */
+.hero-photo-ring {
+  position: absolute;
+  inset: -14px;
+  border-radius: 34px;
+  border: 1.5px dashed rgba(124,58,237,0.15);
   pointer-events: none;
+  animation: spin 25s linear infinite;
 }
 
-/* Floating chips on right side */
-.hero-chips {
-  position: absolute;
-  bottom: 3rem;
-  left: 1rem;
-  z-index: 4;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-}
+@keyframes spin { to { transform: rotate(360deg); } }
 
-/* Big typographic number accent */
-.hero-number {
-  font-family: 'Fraunces', serif;
-  font-size: clamp(7rem, 12vw, 11rem);
-  font-weight: 300;
-  line-height: 0.85;
-  letter-spacing: -0.06em;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(124, 58, 237, 0.12);
-  position: absolute;
-  bottom: 3rem;
-  right: -1rem;
-  z-index: 0;
-  user-select: none;
-  pointer-events: none;
-}
-
-.hc {
-  flex: unset;
-  position: relative;
-  z-index: 2;
-}
-
-/* Remove old photo frame styles that conflict */
-.hp { display: none; }
-
-@media(max-width:768px){
-  .hero {
+/* Mobile */
+@media (max-width: 768px) {
+  .hero { padding: 6rem 0 3rem; }
+  .hero-inner {
     grid-template-columns: 1fr;
-    grid-template-rows: auto 55vw;
-    height: auto;
-    min-height: auto;
-    padding-top: 5rem;
+    gap: 2.5rem;
+    justify-items: center;
+    text-align: center;
   }
-  .hero-left {
-    height: auto;
-    padding: 2rem 1.5rem 1rem;
-    order: 2;
-  }
-  .hero-right {
-    height: 55vw;
-    order: 1;
-  }
-  .hero-right::before { display: none; }
-  .hero-chips { display: none; }
-  .hero-number { display: none; }
+  .hero-copy { order: 2; }
+  .hero-photo-wrap { order: 1; padding: 1rem 3.5rem 1rem 3.5rem; }
+  .hero-copy h1 { font-size: clamp(2rem, 8vw, 2.8rem); }
+  .hdesc { margin-left: auto; margin-right: auto; }
+  .hctas { justify-content: center; }
+  .hero-photo-card { width: 200px; height: 250px; }
+  .hchip-1 { left: -2.5rem; top: 1rem; font-size: 0.65rem; padding: 0.35rem 0.7rem; }
+  .hchip-2 { left: -2.8rem; bottom: 3rem; font-size: 0.65rem; padding: 0.35rem 0.7rem; }
+  .hchip-3 { right: -2.5rem; font-size: 0.65rem; padding: 0.35rem 0.7rem; }
 }
+
+/* Remove old conflicting hero styles */
+.hero-left, .hero-right, .hero-number { display: none !important; }
+.hp { display: none; }
+/* ── END HERO ─────────────────────────────────────────── */
 
 /* Elevated tools panel */
 .tools-panel {
@@ -444,49 +567,50 @@ nav{padding:1rem 1.5rem}
 </style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <div class="blobs">
   <div class="b b1"></div><div class="b b2"></div>
   <div class="b b3"></div><div class="b b4"></div>
 </div>
-<nav>
-  <a href="#" class="nname">Ken Sanico ✦</a>
-  <div class="nlinks">
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#behind">Behind the scenes</a>
-    <a href="#contact" class="ncta">Say hi →</a>
+<nav aria-label="Main navigation">
+  <a href="#" class="nname" aria-label="Ken Sanico — home">Ken Sanico ✦</a>
+  <div class="nlinks" role="list">
+    <a href="#about" role="listitem">About</a>
+    <a href="#work" role="listitem">Work</a>
+    <a href="#behind" role="listitem">Behind the scenes</a>
+    <a href="#contact" class="ncta" role="listitem">Say hi →</a>
   </div>
 </nav>
-<main>
+<main id="main-content">
 
-<section class="hero">
-  <div class="hero-left">
-    <div class="hc">
+<section class="hero" aria-label="Introduction">
+  <div class="hero-inner">
+    <div class="hero-copy">
       <div class="hgreet"><span class="wave">👋</span> Hi, I'm Ken — based in the Philippines</div>
-      <h1>Marketing<br>Operator.<br><em>Systems<br>thinker.</em></h1>
-      <p class="hdesc">I build the infrastructure that makes marketing work — campaigns, automations, funnels, pipelines, and the landing pages that convert. Psychology grad turned full-stack growth operator.</p>
+      <h1>Full-stack growth operator.<br><em>One person. Full funnel.</em></h1>
+      <p class="hdesc">I build and run the entire marketing engine — demand gen, outbound, automation, CRM, SEO, paid, and earned media. Psychology-trained, which means I think about buyer behavior, not just campaign mechanics.</p>
       <div class="hctas">
         <a href="#work" class="bp">See my work ↓</a>
         <a href="#contact" class="bg2">Let's connect</a>
       </div>
     </div>
-    <div class="hero-number">24</div>
-  </div>
-  <div class="hero-right">
-    <img src="photo.jpg" alt="Ken Sanico — Head of Marketing">
-    <div class="hero-chips">
-      <div class="chip ca">UP Cum Laude '24</div>
-      <div class="chip cb">Licensed Psychometrician</div>
-      <div class="chip cc">Head of Marketing</div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-ring" aria-hidden="true"></div>
+      <div class="hero-photo-card">
+        <img src="photo.jpg" alt="Ken Sanico — Head of Marketing" fetchpriority="high" width="800" height="1000" onerror="this.style.display='none'">
+      </div>
+      <div class="hero-chip hchip-1">🎓 UP Cum Laude '24</div>
+      <div class="hero-chip hchip-2">🧠 Licensed Psychometrician</div>
+      <div class="hero-chip hchip-3">📈 Head of Marketing</div>
     </div>
   </div>
 </section>
 
 <div class="srow">
   <div class="gl sc"><div class="sn" style="color:var(--pd)">55K+</div><div class="sl">LinkedIn followers<br>grown from scratch</div></div>
-  <div class="gl sc"><div class="sn" style="color:var(--td)">$120K+</div><div class="sl">New business revenue<br>closed in 6 months</div></div>
+  <div class="gl sc"><div class="sn" style="color:var(--td)">$120K+</div><div class="sl">Revenue generated &amp; closed<br>solo — no sales team</div></div>
   <div class="gl sc"><div class="sn" style="color:var(--gd)">96%</div><div class="sl">Client retention rate<br>Q4 2024</div></div>
-  <div class="gl sc"><div class="sn" style="color:var(--pkd)">1,950</div><div class="sl">CRM records cleaned<br>in one solo sprint</div></div>
+  <div class="gl sc"><div class="sn" style="color:var(--pkd)">14K+</div><div class="sl">Newsletter subscribers<br>grown from near-zero</div></div>
 </div>
 
 <div class="marquee-strip">
@@ -495,47 +619,244 @@ nav{padding:1rem 1.5rem}
   </div>
 </div>
 
-<section id="about">
+<section id="about" aria-label="About me">
   <span class="ey">About me</span>
   <h2 class="st">Behind the systems,<br>there's a <em>real person.</em></h2>
   <div class="alay">
     <div class="gl am">
-      <p>I'm a psychology-trained growth operator running the full marketing function at a US-based remote staffing firm — placing vetted Filipino professionals with founder-led SMBs and PE-backed companies across the US, UK, Australia, and Canada.</p>
-      <p>I don't just run campaigns — I build the infrastructure they run on. HubSpot workflows, Apollo sequences, AI calling systems, landing page funnels, KPI dashboards, WordPress sites, and the copy that ties it all together.</p>
-      <p class="pull-quote">"The chaos is the curriculum. And honestly? I'm just getting started."</p>
+      <p>I'm a 24-year-old marketing operator based in the Philippines, running the full growth function for a US-based remote staffing firm. That means demand gen, outbound, automation, CRM, SEO, paid media, and earned media — mostly just me, figuring it out as I go, and genuinely loving it.</p>
+      <p>My background is in psychology, which I think shapes how I approach this work more than any tool or tactic does. I care about why people make decisions, and I try to build marketing that meets them where they actually are — not where we wish they were.</p>
+      <p class="pull-quote">"Still learning. Still building. Trying to do work that actually moves something."</p>
     </div>
     <div class="aside">
       <div class="gl mc"><div class="mcbm mcbm-1"></div><h4>Education</h4><p>BA Psychology, University of the Philippines Visayas — Cum Laude, Class of 2024. Understanding people has always been the foundation of how I work.</p></div>
       <div class="gl mc"><div class="mcbm mcbm-2"></div><h4>How I work</h4><p>Outcomes-first, always. Every system I build points at a measurable result. If it doesn't move the number, it doesn't make the cut.</p></div>
-      <div class="gl mc"><div class="mcbm mcbm-3"></div><h4>Outside work</h4><p>Mobile Legends with friends and my boyfriend, Minecraft and Roblox with my sisters, and quality time with Winter my dog. Inbox zero always.</p></div>
     </div>
   </div>
 </section>
 
-<section id="work">
+<section id="work" aria-label="Selected work">
   <span class="ey">Selected work</span>
   <h2 class="st">Things I've built<br><em>and shipped.</em></h2>
+
+  <div class="work-filters" role="group" aria-label="Filter work by category">
+    <button class="wf-pill active" data-filter="all">All <span style="opacity:0.5;font-size:0.7rem;margin-left:0.2rem">20</span></button>
+    <button class="wf-pill" data-filter="martech">MarTech & Systems</button>
+    <button class="wf-pill" data-filter="web">Web & SEO</button>
+    <button class="wf-pill" data-filter="campaigns">Campaigns</button>
+    <button class="wf-pill" data-filter="content">Content & PR</button>
+  </div>
+
   <div class="wgrid">
+    <div class="gl wc wc-wide ato" data-category="martech" style="border:2px solid rgba(8,145,178,0.25);position:relative">
+      <div style="position:absolute;top:1.25rem;right:1.25rem;background:linear-gradient(135deg,var(--td),var(--gd));color:white;font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.75rem;border-radius:100px">★ Flagship Project</div>
+      <div class="tag" style="background:rgba(15,145,178,0.15);color:var(--td)">MarTech Infrastructure</div>
+      <h3>Full GTM Stack — Built from Zero</h3>
+      <p>Started with no CRM, no sequences, no tracking, and no reporting. Built the entire go-to-market infrastructure from scratch — HubSpot CRM, Apollo outbound sequences, buyer intent alerts via Zapier, Clay enrichment, and a Google Apps Script KPI tracker pulling live data from HubSpot, Search Console, and Pipeline CRM. Delivers an automated weekly performance brief to the team inbox every Monday.</p>
+      <p style="font-size:0.78rem;color:var(--td);font-weight:500;margin-top:0.75rem">↳ This is the engine behind $120K+ in revenue generated — built and run by one person. Replaced a fully manual reporting process. The Monday brief goes out automatically, zero human input required after the initial build.</p>
+      <div class="pills"><span class="pill">HubSpot</span><span class="pill">Apollo</span><span class="pill">Apps Script</span><span class="pill">Zapier</span><span class="pill">Clay</span><span class="pill">Pipeline CRM</span></div>
+    </div>
+
+    <div class="gl wc wc-wide ay" data-category="campaigns">
+      <div class="tag" style="background:rgba(255,209,102,0.25);color:#92400E">Paid Media</div>
+      <h3>Meta + Google Ads — Campaign Management</h3>
+      <p>Managed paid acquisition across Meta and Google Ads — campaign structure, audience targeting, creative testing, and conversion tracking. Google campaigns targeted high-intent hire keywords; Meta campaigns ran lookalike and interest-based audiences against ICP segments. Built and maintained UTM architecture, GA4 key event tracking, and a dedicated ad landing subdomain to isolate conversion data from organic traffic.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Diagnosed that actual CPL was significantly higher than initially assumed — reframed the optimization problem from traffic volume to post-capture nurture. Built the nurture infrastructure to solve it rather than just increasing spend.</p>
+      <div class="pills"><span class="pill">Meta Ads</span><span class="pill">Google Ads</span><span class="pill">GA4 Key Events</span><span class="pill">UTM Architecture</span><span class="pill">Audience Targeting</span><span class="pill">Conversion Tracking</span></div>
+    </div>
+
+    <div class="gl wc at" data-category="martech">
+      <div class="tag" style="background:rgba(103,232,249,0.25);color:var(--td)">Sales Enablement</div>
+      <h3>Marketing-Led SDR System</h3>
+      <p>Designed a warm-lead calling system from scratch — HubSpot active lists as intent triggers, structured handoff lane document, and a documented protocol where marketing calls only warm, intent-triggered leads before passing to sales for discovery. Built the three-column handoff tracker (Ken / Keizzer / Gregg), defined the qualification criteria, and established meeting booking rate as the North Star metric.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ This bridges marketing and sales infrastructure — not a CRM task, a GTM motion. Marketing owns top-of-funnel warming and first call; sales owns discovery and close. Built the system that makes the handoff clean.</p>
+      <div class="pills"><span class="pill">HubSpot Active Lists</span><span class="pill">Intent Triggers</span><span class="pill">SDR Handoff Protocol</span><span class="pill">Zapier</span><span class="pill">JustCall</span></div>
+    </div>
+
+    <div class="gl wc ag" data-category="martech">
+      <div class="tag" style="background:rgba(110,231,231,0.25);color:var(--gd)">HubSpot Architecture</div>
+      <h3>Full HubSpot Funnel Rebuild</h3>
+      <p>Rebuilt the entire HubSpot infrastructure from the ground up — 3 master forms with client vs. applicant segmentation, lifecycle stage mapping, free email domain blocking, post-form VSL + Calendly redirect, and a 4-step lead nurturing sequence across 800+ contacts. This was architecture, not maintenance — every touchpoint was designed with a conversion objective.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ The old setup had no segmentation and no automated nurture — leads fell into a black hole after form submission. Post-rebuild, every contact routes to the right sequence automatically with no manual triage.</p>
+      <div class="pills"><span class="pill">HubSpot Forms</span><span class="pill">Lifecycle Mapping</span><span class="pill">Lead Segmentation</span><span class="pill">Nurture Sequences</span><span class="pill">VSL Integration</span><span class="pill">Calendly Redirect</span></div>
+    </div>
+
+    <div class="gl wc agr" data-category="martech">
+      <div class="tag" style="background:rgba(5,150,105,0.12);color:var(--gd)">CRM Operations</div>
+      <h3>HubSpot CRM Audit & Cleanup Sprint</h3>
+      <p>Conducted a full CRM hygiene sprint solo — cleaned 1,950 cold leads, removed 200 duplicate contacts, cleared 160 stale warm leads from legacy imports, and enriched all records via HubSpot AI. Established a routine audit schedule across contacts, forms, segments, and workflows.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Dirty CRM data was inflating sequence metrics and masking true engagement rates. Post-cleanup, open rate and reply rate data became reliable for the first time.</p>
+      <div class="pills"><span class="pill">HubSpot</span><span class="pill">HubSpot AI</span><span class="pill">Data Hygiene</span><span class="pill">Lifecycle Mapping</span></div>
+    </div>
+
+    <div class="gl wc apu" data-category="martech">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">Lifecycle Communication</div>
+      <h3>Calendly Communication Stack — 8 Touchpoints</h3>
+      <p>Built a complete post-booking communication system from scratch — booking confirmation, reconfirmation, 24-hour reminder, pre-call SMS, post-call follow-up, and a 3-touch no-show sequence. All 8 touchpoints written, sequenced, and wired into HubSpot workflows. Every message signs off as "More Staffing Team" for brand consistency regardless of the event organizer.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Before this, no-shows had no follow-up system — leads just went cold. The 3-touch no-show sequence alone recovers booked meetings that would otherwise drop out of pipeline entirely.</p>
+      <div class="pills"><span class="pill">HubSpot Workflows</span><span class="pill">Calendly</span><span class="pill">SMS Sequences</span><span class="pill">Lifecycle Copy</span><span class="pill">No-Show Recovery</span></div>
+    </div>
+
+    <div class="gl wc aor" data-category="martech">
+      <div class="tag" style="background:rgba(251,146,60,0.15);color:#C2410C">Technical Infrastructure</div>
+      <h3>DNS + Email Deliverability Setup</h3>
+      <p>Configured full DNS email authentication infrastructure from scratch — SPF, DKIM, and DMARC records set up and validated across sending domains. Established the technical foundation that makes cold outbound actually land in inboxes rather than spam. Most marketers have never touched this layer.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Deliverability is the invisible prerequisite for every outbound campaign. Without clean DNS authentication, even well-written sequences never reach the inbox — everything built on top of this infrastructure depends on it.</p>
+      <div class="pills"><span class="pill">SPF</span><span class="pill">DKIM</span><span class="pill">DMARC</span><span class="pill">Domain Authentication</span><span class="pill">Email Deliverability</span></div>
+    </div>
+
+    <div class="gl wc wc-wide ap" data-category="web">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">WordPress + Elementor</div>
+      <h3>Site Header & Footer — Full Rebrand</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:1rem">
+        <div class="browser">
+          <div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co — header</div></div>
+          <img loading="lazy" src="sc1.webp" alt="Site header built in WordPress and Elementor" width="1200" height="800">
+        </div>
+        <div class="browser">
+          <div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co — footer</div></div>
+          <img loading="lazy" src="sc2.webp" alt="Site footer built in WordPress and Elementor" width="1200" height="600">
+        </div>
+      </div>
+      <p>Built the full site header and footer as part of a complete rebrand — dropdown navigation across 7 industry verticals, dual CTAs, a multi-column footer with sitemap, social links, and AI search discoverability line. Both built in Elementor, matching updated brand guidelines exactly.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ The old navigation buried key service pages two clicks deep. The new structure surfaces all 7 verticals on hover — reducing friction for buyers who don't know exactly what they need.</p>
+      <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">Custom CSS</span><span class="pill">Responsive</span><span class="pill">Full Rebrand</span></div>
+    </div>
+
+    <div class="gl wc at" data-category="web">
+      <div class="tag" style="background:rgba(103,232,249,0.25);color:var(--td)">WordPress + Claude API</div>
+      <h3>AI Job Description Generator</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/tools/jd-generator</div></div><img loading="lazy" src="sc3.webp" alt="AI Job Description Generator built with Claude API" width="1200" height="800"></div>
+      <p>Built a free AI-powered JD generator using the Claude API — operators input 5 fields and get a Tour of Duty-formatted job description in seconds. Includes FAQ schema and 3-step flow.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Launched as a free tool to drive inbound from hiring operators — no sign-up required, Calendly CTA embedded at end of flow.</p>
+      <div class="pills"><span class="pill">Claude API</span><span class="pill">WordPress</span><span class="pill">JSON-LD</span><span class="pill">HTML/CSS</span></div>
+    </div>
+
+    <div class="gl wc ay" data-category="web">
+      <div class="tag" style="background:rgba(255,209,102,0.25);color:#92400E">Lead Magnet Page</div>
+      <h3>Ecommerce JD Kit Landing Page</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/resources/ecom-kit</div></div><img loading="lazy" src="sc4.webp" alt="Ecommerce JD Kit landing page" width="1200" height="800"></div>
+      <p>Built a full lead magnet landing page — dark hero, comparison table, stage-based value sections, and email capture with CRM integration. Designed and written from scratch.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Form submitters automatically enrolled into a HubSpot nurture sequence — full funnel from download to discovery call.</p>
+      <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">HubSpot Forms</span><span class="pill">HTML/CSS</span></div>
+    </div>
+
+    <div class="gl wc ag" data-category="web">
+      <div class="tag" style="background:rgba(110,231,231,0.25);color:var(--gd)">Website Build</div>
+      <h3>About Us — Full Page Rebuild</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/our-story</div></div><img loading="lazy" src="sc5.webp" alt="About Us page full rebuild" width="1200" height="800"></div>
+      <p>Rebuilt the full About Us page — founder letter, leadership section, philosophy pillars, market rationale, and a numbers section. Written and designed entirely from scratch.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ The previous page had no founder voice and no proof points. This version is written to convert skeptical buyers who want to know who they're trusting with their hiring.</p>
+      <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">Copywriting</span><span class="pill">HTML</span></div>
+    </div>
+
+    <div class="gl wc ak" data-category="web">
+      <div class="tag" style="background:rgba(253,164,175,0.25);color:var(--pkd)">SEO Hub Page</div>
+      <h3>Role-Based SEO Landing Page</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/hire-talent/role</div></div><img loading="lazy" src="sc6.webp" alt="Role-based SEO landing page" width="1200" height="800"></div>
+      <p>Built a role-specific SEO landing page targeting hire-intent keywords — role browser, pricing signals, testimonials, and a full hire process walkthrough.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Designed to rank for high-intent queries like "hire Filipino [role]" — each page targets a keyword cluster, includes FAQ schema, and ends with a Calendly CTA to reduce drop-off at the bottom of the funnel.</p>
+      <div class="pills"><span class="pill">SEO Architecture</span><span class="pill">FAQ Schema</span><span class="pill">Elementor</span><span class="pill">Conversion Copy</span></div>
+    </div>
+
+    <div class="gl wc ac" data-category="web">
+      <div class="tag" style="background:rgba(252,165,165,0.25);color:#991B1B">SEO Hub Page</div>
+      <h3>Industry Hub SEO Page</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/industries</div></div><img loading="lazy" src="sc7.webp" alt="Industry hub SEO page" width="1200" height="800"></div>
+      <p>Built the full industry hub page — hub-and-spoke SEO architecture covering 8 verticals with image cards, value proposition pillars, and internal linking to sub-pages.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Hub-and-spoke structure passes link equity to high-intent role pages while giving the main domain an authority signal across all 8 verticals — one page doing the work of eight.</p>
+      <div class="pills"><span class="pill">Hub-and-Spoke SEO</span><span class="pill">WordPress</span><span class="pill">Internal Linking</span></div>
+    </div>
+
+    <div class="gl wc wc-wide apu" data-category="web">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">Lovable — Full Subdomain</div>
+      <h3>Entire Subdomain Built in Lovable</h3>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">subdomain.company.co</div></div><img loading="lazy" src="sc8.webp" alt="Full subdomain built in Lovable" width="1200" height="800"></div>
+      <p>Built an entire multi-page subdomain from scratch using Lovable — no developer needed. Designed to look and feel like the main website so it could serve as the dedicated landing destination for Google and Meta ad campaigns. Includes a full VA services page, pricing, testimonials, FAQ, and a 3-step hiring process. Shipped in one session.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Separated ad traffic from the main domain to protect SEO quality score and allow independent conversion tracking per campaign.</p>
+      <div class="pills"><span class="pill">Lovable</span><span class="pill">Multi-page build</span><span class="pill">Google Ads</span><span class="pill">Meta Ads</span><span class="pill">Conversion copy</span><span class="pill">Brand-matched design</span></div>
+    </div>
+
+    <div class="gl wc aor" data-category="web">
+      <div class="tag" style="background:rgba(251,146,60,0.15);color:#C2410C">SEO & AI Search</div>
+      <h3>SEO Infrastructure & AI Search Presence</h3>
+      <p>Built a full SEO content playbook with JSON-LD schema for LLM readability. Grew organic clicks to 256+ per 28 days with zero ad spend. Confirmed brand presence in ChatGPT and Claude results for target queries.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Started from near-zero indexed pages in mid-2024. By April 2026 — 23K impressions, 725 clicks, avg position 17.7 and climbing. AI search presence confirmed before most competitors considered it.</p>
+      <div class="pills"><span class="pill">256 clicks / 28 days</span><span class="pill">JSON-LD Schema</span><span class="pill">AI Search (AEO)</span><span class="pill">Yoast SEO</span></div>
+    </div>
+
+    <div class="gl wc ap" data-category="campaigns">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">Multi-channel Campaign</div>
+      <h3>Direct Mail + AI Calling — 3 Verticals</h3>
+      <p>Launched a full direct mail program across 3 verticals with sequenced mailers, CRM follow-up, and an AI voice agent for cold outbound. Diagnosed IVR collision issues, rewrote the system prompt, and relaunched.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Batch 1 diagnosed and shut down after IVR collision failure. Rebuilt the full calling logic, removed the automated-call disclosure from the opener, and relaunched Batch 2 with corrected sequencing.</p>
+      <div class="pills"><span class="pill">Direct Mail</span><span class="pill">Vapi AI Voice</span><span class="pill">3-touch SMS</span><span class="pill">HubSpot</span></div>
+    </div>
+
+    <div class="gl wc apr" data-category="campaigns">
+      <div class="tag" style="background:rgba(225,29,72,0.1);color:var(--pkd)">Demand Generation</div>
+      <h3>Warm Visitor Retargeting Channel</h3>
+      <p>Built and codified a warm visitor retargeting SOP — identifying website visitors via intent tools, triaging by visit depth and company fit, and initiating personalized LinkedIn outreach. Documented the full qualification criteria and outreach playbook. Launched as a net-new channel running in parallel with cold outbound.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Most teams treat anonymous website traffic as a vanity metric. This system converts it into a named, warm prospect list with a documented outreach trigger — turning passive traffic into an active pipeline source.</p>
+      <div class="pills"><span class="pill">Visitor Intent Tools</span><span class="pill">LinkedIn Outreach</span><span class="pill">Lead Triage SOP</span><span class="pill">HubSpot</span><span class="pill">Pipeline Generation</span></div>
+    </div>
+
+    <div class="gl wc ac" data-category="campaigns">
+      <div class="tag" style="background:rgba(252,165,165,0.25);color:#991B1B">Channel Distribution</div>
+      <h3>WhatsApp Operator Network</h3>
+      <p>Built a WhatsApp broadcast infrastructure for Gregg's podcast audience and webinar registrants — segmented lists, broadcast messaging, and an opt-in flow that captures contacts outside the email channel. Designed as a high-open-rate distribution layer for time-sensitive announcements and follow-ups where email lags.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ WhatsApp open rates run significantly higher than email for the founder-operator audience. This channel captures warm contacts who wouldn't otherwise receive follow-up — extending reach beyond the inbox.</p>
+      <div class="pills"><span class="pill">WhatsApp Broadcast</span><span class="pill">Audience Segmentation</span><span class="pill">Opt-in Flow</span><span class="pill">Multi-channel Distribution</span></div>
+    </div>
+
+    <div class="gl wc wc-wide ak" data-category="content">
+      <div class="tag" style="background:rgba(253,164,175,0.25);color:var(--pkd)">LinkedIn Growth</div>
+      <h3>LinkedIn Page — 55K Followers + 14K Newsletter</h3>
+      <p>Grew the company LinkedIn page from near-zero to 55K+ followers and the newsletter to 14K+ subscribers. Built the growth infrastructure: invite credit strategy executed on cadence, content calendar aligned to ICP pain points, and a newsletter system on Beehiiv with Airtable as the content backend. Managed all content production — posts, carousels, and newsletter issues — ghostwritten in the founder's voice.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ LinkedIn audience analysis revealed a ~93% Philippines-based follower base vs. a US/UK/AU buyer ICP — surfaced the supply-demand imbalance in the channel and used it to reframe the content and distribution strategy toward buyer markets.</p>
+      <div class="pills"><span class="pill">LinkedIn Strategy</span><span class="pill">Invite Credit System</span><span class="pill">Beehiiv Newsletter</span><span class="pill">Airtable</span><span class="pill">Founder Ghostwriting</span><span class="pill">Content Calendar</span></div>
+    </div>
+
+    <div class="gl wc apr" data-category="content">
+      <div class="tag" style="background:rgba(225,29,72,0.1);color:var(--pkd)">PR & Earned Media</div>
+      <h3>Earned Media Pipeline — 15 Publications</h3>
+      <p>Built a 15-publication PR pipeline. Drafted 8+ expert quote submissions in the founder's voice across HARO, Qwoted, and Featured.com. One quote selected for publication within the first month.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Goal: build founder authority in ecommerce and PE media without a PR agency budget. First placement secured within 30 days of launching the program.</p>
+      <div class="pills"><span class="pill">Featured.com</span><span class="pill">Qwoted</span><span class="pill">HARO</span><span class="pill">Founder Ghostwriting</span></div>
+    </div>
+
+  </div>
+</section>
+
+    <div class="gl wc wc-wide ato" style="border:2px solid rgba(8,145,178,0.25);position:relative">
+      <div style="position:absolute;top:1.25rem;right:1.25rem;background:linear-gradient(135deg,var(--td),var(--gd));color:white;font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.75rem;border-radius:100px">★ Flagship Project</div>
+      <div class="tag" style="background:rgba(15,145,178,0.15);color:var(--td)">MarTech Infrastructure</div>
+      <h3>Full GTM Stack — Built from Zero</h3>
+      <p>Started with no CRM, no sequences, no tracking, and no reporting. Built the entire go-to-market infrastructure from scratch — HubSpot CRM, Apollo outbound sequences, buyer intent alerts via Zapier, Clay enrichment, and a Google Apps Script KPI tracker pulling live data from HubSpot, Search Console, and Pipeline CRM. Delivers an automated weekly performance brief to the team inbox every Monday.</p>
+      <p style="font-size:0.78rem;color:var(--td);font-weight:500;margin-top:0.75rem">↳ This is the engine behind $120K+ in revenue generated — built and run by one person. Replaced a fully manual reporting process. The Monday brief goes out automatically, zero human input required after the initial build.</p>
+      <div class="pills"><span class="pill">HubSpot</span><span class="pill">Apollo</span><span class="pill">Apps Script</span><span class="pill">Zapier</span><span class="pill">Clay</span><span class="pill">Pipeline CRM</span></div>
+    </div>
     <div class="gl wc wc-wide ap">
       <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">WordPress + Elementor</div>
       <h3>Site Header & Footer — Full Rebrand</h3>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:1rem">
         <div class="browser">
           <div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co — header</div></div>
-          <img loading="lazy" src="sc1.webp" alt="Site header built in WordPress and Elementor">
+          <img loading="lazy" src="sc1.webp" alt="Site header built in WordPress and Elementor" width="1200" height="800">
         </div>
         <div class="browser">
           <div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co — footer</div></div>
-          <img loading="lazy" src="sc2.webp" alt="Site footer built in WordPress and Elementor">
+          <img loading="lazy" src="sc2.webp" alt="Site footer built in WordPress and Elementor" width="1200" height="600">
         </div>
       </div>
       <p>Built the full site header and footer as part of a complete rebrand — dropdown navigation across 7 industry verticals, dual CTAs, a multi-column footer with sitemap, social links, and AI search discoverability line. Both built in Elementor, matching updated brand guidelines exactly.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ The old navigation buried key service pages two clicks deep. The new structure surfaces all 7 verticals on hover — reducing friction for buyers who don't know exactly what they need.</p>
       <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">Custom CSS</span><span class="pill">Responsive</span><span class="pill">Full Rebrand</span></div>
     </div>
     <div class="gl wc at">
       <div class="tag" style="background:rgba(103,232,249,0.25);color:var(--td)">WordPress + Claude API</div>
       <h3>AI Job Description Generator</h3>
-      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/tools/jd-generator</div></div><img loading="lazy" src="sc3.webp" alt="AI Job Description Generator built with Claude API"></div>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/tools/jd-generator</div></div><img loading="lazy" src="sc3.webp" alt="AI Job Description Generator built with Claude API" width="1200" height="800"></div>
       <p>Built a free AI-powered JD generator using the Claude API — operators input 5 fields and get a Tour of Duty-formatted job description in seconds. Includes FAQ schema and 3-step flow.</p>
       <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Launched as a free tool to drive inbound from hiring operators — no sign-up required, Calendly CTA embedded at end of flow.</p>
       <div class="pills"><span class="pill">Claude API</span><span class="pill">WordPress</span><span class="pill">JSON-LD</span><span class="pill">HTML/CSS</span></div>
@@ -543,7 +864,7 @@ nav{padding:1rem 1.5rem}
     <div class="gl wc ay">
       <div class="tag" style="background:rgba(255,209,102,0.25);color:#92400E">Lead Magnet Page</div>
       <h3>Ecommerce JD Kit Landing Page</h3>
-      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/resources/ecom-kit</div></div><img loading="lazy" src="sc4.webp" alt="Ecommerce JD Kit landing page"></div>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/resources/ecom-kit</div></div><img loading="lazy" src="sc4.webp" alt="Ecommerce JD Kit landing page" width="1200" height="800"></div>
       <p>Built a full lead magnet landing page — dark hero, comparison table, stage-based value sections, and email capture with CRM integration. Designed and written from scratch.</p>
       <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Form submitters automatically enrolled into a HubSpot nurture sequence — full funnel from download to discovery call.</p>
       <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">HubSpot Forms</span><span class="pill">HTML/CSS</span></div>
@@ -551,38 +872,34 @@ nav{padding:1rem 1.5rem}
     <div class="gl wc ag">
       <div class="tag" style="background:rgba(110,231,231,0.25);color:var(--gd)">Website Build</div>
       <h3>About Us — Full Page Rebuild</h3>
-      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/our-story</div></div><img loading="lazy" src="sc5.webp" alt="About Us page full rebuild"></div>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/our-story</div></div><img loading="lazy" src="sc5.webp" alt="About Us page full rebuild" width="1200" height="800"></div>
       <p>Rebuilt the full About Us page — founder letter, leadership section, philosophy pillars, market rationale, and a numbers section. Written and designed entirely from scratch.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ The previous page had no founder voice and no proof points. This version is written to convert skeptical buyers who want to know who they're trusting with their hiring.</p>
       <div class="pills"><span class="pill">WordPress</span><span class="pill">Elementor</span><span class="pill">Copywriting</span><span class="pill">HTML</span></div>
     </div>
     <div class="gl wc ak">
       <div class="tag" style="background:rgba(253,164,175,0.25);color:var(--pkd)">SEO Hub Page</div>
       <h3>Role-Based SEO Landing Page</h3>
-      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/hire-talent/role</div></div><img loading="lazy" src="sc6.webp" alt="Role-based SEO landing page"></div>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/hire-talent/role</div></div><img loading="lazy" src="sc6.webp" alt="Role-based SEO landing page" width="1200" height="800"></div>
       <p>Built a role-specific SEO landing page targeting hire-intent keywords — role browser, pricing signals, testimonials, and a full hire process walkthrough.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Designed to rank for high-intent queries like "hire Filipino [role]" — each page targets a keyword cluster, includes FAQ schema, and ends with a Calendly CTA to reduce drop-off at the bottom of the funnel.</p>
       <div class="pills"><span class="pill">SEO Architecture</span><span class="pill">FAQ Schema</span><span class="pill">Elementor</span><span class="pill">Conversion Copy</span></div>
     </div>
     <div class="gl wc ac">
       <div class="tag" style="background:rgba(252,165,165,0.25);color:#991B1B">SEO Hub Page</div>
       <h3>Industry Hub SEO Page</h3>
-      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/industries</div></div><img loading="lazy" src="sc7.webp" alt="Industry hub SEO page"></div>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">company.co/industries</div></div><img loading="lazy" src="sc7.webp" alt="Industry hub SEO page" width="1200" height="800"></div>
       <p>Built the full industry hub page — hub-and-spoke SEO architecture covering 8 verticals with image cards, value proposition pillars, and internal linking to sub-pages.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Hub-and-spoke structure passes link equity to high-intent role pages while giving the main domain an authority signal across all 8 verticals — one page doing the work of eight.</p>
       <div class="pills"><span class="pill">Hub-and-Spoke SEO</span><span class="pill">WordPress</span><span class="pill">Internal Linking</span></div>
     </div>
     <div class="gl wc wc-wide apu">
       <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">Lovable — Full Subdomain</div>
       <h3>Entire Subdomain Built in Lovable</h3>
-      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">subdomain.company.co</div></div><img loading="lazy" src="sc8.webp" alt="Full subdomain built in Lovable"></div>
+      <div class="browser"><div class="bbar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="url">subdomain.company.co</div></div><img loading="lazy" src="sc8.webp" alt="Full subdomain built in Lovable" width="1200" height="800"></div>
       <p>Built an entire multi-page subdomain from scratch using Lovable — no developer needed. Designed to look and feel like the main website so it could serve as the dedicated landing destination for Google and Meta ad campaigns. Includes a full VA services page, pricing, testimonials, FAQ, and a 3-step hiring process. Shipped in one session.</p>
       <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Separated ad traffic from the main domain to protect SEO quality score and allow independent conversion tracking per campaign.</p>
       <div class="pills"><span class="pill">Lovable</span><span class="pill">Multi-page build</span><span class="pill">Google Ads</span><span class="pill">Meta Ads</span><span class="pill">Conversion copy</span><span class="pill">Brand-matched design</span></div>
-    </div>
-    <div class="gl wc ato">
-      <div class="tag" style="background:rgba(15,145,178,0.15);color:var(--td)">MarTech Infrastructure</div>
-      <h3>Full GTM Stack — Built from Zero</h3>
-      <p>Built the entire go-to-market infrastructure from scratch — CRM, outbound sequences, buyer intent alerts, automations, and a KPI tracker pulling live data from multiple APIs. Delivers an automated weekly brief to the team inbox every Monday.</p>
-      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Replaced a fully manual reporting process. The Monday brief now goes out automatically — zero human input required after initial build.</p>
-      <div class="pills"><span class="pill">HubSpot</span><span class="pill">Apollo</span><span class="pill">Apps Script</span><span class="pill">Zapier</span><span class="pill">Clay</span></div>
     </div>
     <div class="gl wc agr">
       <div class="tag" style="background:rgba(5,150,105,0.12);color:var(--gd)">CRM Operations</div>
@@ -612,27 +929,92 @@ nav{padding:1rem 1.5rem}
       <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Batch 1 diagnosed and shut down after IVR collision failure. Rebuilt the full calling logic, removed the automated-call disclosure from the opener, and relaunched Batch 2 with corrected sequencing.</p>
       <div class="pills"><span class="pill">Direct Mail</span><span class="pill">Vapi AI Voice</span><span class="pill">3-touch SMS</span><span class="pill">HubSpot</span></div>
     </div>
+
+    <div class="gl wc wc-wide ay">
+      <div class="tag" style="background:rgba(255,209,102,0.25);color:#92400E">Paid Media</div>
+      <h3>Meta + Google Ads — Campaign Management</h3>
+      <p>Managed paid acquisition across Meta and Google Ads — campaign structure, audience targeting, creative testing, and conversion tracking. Google campaigns targeted high-intent hire keywords; Meta campaigns ran lookalike and interest-based audiences against ICP segments. Built and maintained UTM architecture, GA4 key event tracking, and a dedicated ad landing subdomain to isolate conversion data from organic traffic.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Diagnosed that actual CPL was significantly higher than initially assumed — reframed the optimization problem from traffic volume to post-capture nurture. Built the nurture infrastructure to solve it rather than just increasing spend.</p>
+      <div class="pills"><span class="pill">Meta Ads</span><span class="pill">Google Ads</span><span class="pill">GA4 Key Events</span><span class="pill">UTM Architecture</span><span class="pill">Audience Targeting</span><span class="pill">Conversion Tracking</span></div>
+    </div>
+
+    <div class="gl wc at">
+      <div class="tag" style="background:rgba(103,232,249,0.25);color:var(--td)">Sales Enablement</div>
+      <h3>Marketing-Led SDR System</h3>
+      <p>Designed a warm-lead calling system from scratch — HubSpot active lists as intent triggers, structured handoff lane document, and a documented protocol where marketing calls only warm, intent-triggered leads before passing to sales for discovery. Built the three-column handoff tracker (Ken / Keizzer / Gregg), defined the qualification criteria, and established meeting booking rate as the North Star metric.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ This bridges marketing and sales infrastructure — not a CRM task, a GTM motion. Marketing owns top-of-funnel warming and first call; sales owns discovery and close. Built the system that makes the handoff clean.</p>
+      <div class="pills"><span class="pill">HubSpot Active Lists</span><span class="pill">Intent Triggers</span><span class="pill">SDR Handoff Protocol</span><span class="pill">Zapier</span><span class="pill">JustCall</span></div>
+    </div>
+
+    <div class="gl wc ag">
+      <div class="tag" style="background:rgba(110,231,231,0.25);color:var(--gd)">HubSpot Architecture</div>
+      <h3>Full HubSpot Funnel Rebuild</h3>
+      <p>Rebuilt the entire HubSpot infrastructure from the ground up — 3 master forms with client vs. applicant segmentation, lifecycle stage mapping, free email domain blocking, post-form VSL + Calendly redirect, and a 4-step lead nurturing sequence across 800+ contacts. This was architecture, not maintenance — every touchpoint was designed with a conversion objective.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ The old setup had no segmentation and no automated nurture — leads fell into a black hole after form submission. Post-rebuild, every contact routes to the right sequence automatically with no manual triage.</p>
+      <div class="pills"><span class="pill">HubSpot Forms</span><span class="pill">Lifecycle Mapping</span><span class="pill">Lead Segmentation</span><span class="pill">Nurture Sequences</span><span class="pill">VSL Integration</span><span class="pill">Calendly Redirect</span></div>
+    </div>
+
+    <div class="gl wc wc-wide ak">
+      <div class="tag" style="background:rgba(253,164,175,0.25);color:var(--pkd)">LinkedIn Growth</div>
+      <h3>LinkedIn Page — 55K Followers + 14K Newsletter</h3>
+      <p>Grew the company LinkedIn page from near-zero to 55K+ followers and the newsletter to 14K+ subscribers. Built the growth infrastructure: invite credit strategy executed on cadence, content calendar aligned to ICP pain points, and a newsletter system on Beehiiv with Airtable as the content backend. Managed all content production — posts, carousels, and newsletter issues — ghostwritten in the founder's voice.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ LinkedIn audience analysis revealed a ~93% Philippines-based follower base vs. a US/UK/AU buyer ICP — surfaced the supply-demand imbalance in the channel and used it to reframe the content and distribution strategy toward buyer markets.</p>
+      <div class="pills"><span class="pill">LinkedIn Strategy</span><span class="pill">Invite Credit System</span><span class="pill">Beehiiv Newsletter</span><span class="pill">Airtable</span><span class="pill">Founder Ghostwriting</span><span class="pill">Content Calendar</span></div>
+    </div>
+
+    <div class="gl wc apu">
+      <div class="tag" style="background:rgba(196,181,253,0.25);color:var(--pd)">Lifecycle Communication</div>
+      <h3>Calendly Communication Stack — 8 Touchpoints</h3>
+      <p>Built a complete post-booking communication system from scratch — booking confirmation, reconfirmation, 24-hour reminder, pre-call SMS, post-call follow-up, and a 3-touch no-show sequence. All 8 touchpoints written, sequenced, and wired into HubSpot workflows. Every message signs off as "More Staffing Team" for brand consistency regardless of the event organizer.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Before this, no-shows had no follow-up system — leads just went cold. The 3-touch no-show sequence alone recovers booked meetings that would otherwise drop out of pipeline entirely.</p>
+      <div class="pills"><span class="pill">HubSpot Workflows</span><span class="pill">Calendly</span><span class="pill">SMS Sequences</span><span class="pill">Lifecycle Copy</span><span class="pill">No-Show Recovery</span></div>
+    </div>
+
+    <div class="gl wc apr">
+      <div class="tag" style="background:rgba(225,29,72,0.1);color:var(--pkd)">Demand Generation</div>
+      <h3>Warm Visitor Retargeting Channel</h3>
+      <p>Built and codified a warm visitor retargeting SOP — identifying website visitors via intent tools, triaging by visit depth and company fit, and initiating personalized LinkedIn outreach. Documented the full qualification criteria and outreach playbook. Launched as a net-new channel running in parallel with cold outbound.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Most teams treat anonymous website traffic as a vanity metric. This system converts it into a named, warm prospect list with a documented outreach trigger — turning passive traffic into an active pipeline source.</p>
+      <div class="pills"><span class="pill">Visitor Intent Tools</span><span class="pill">LinkedIn Outreach</span><span class="pill">Lead Triage SOP</span><span class="pill">HubSpot</span><span class="pill">Pipeline Generation</span></div>
+    </div>
+
+    <div class="gl wc aor">
+      <div class="tag" style="background:rgba(251,146,60,0.15);color:#C2410C">Technical Infrastructure</div>
+      <h3>DNS + Email Deliverability Setup</h3>
+      <p>Configured full DNS email authentication infrastructure from scratch — SPF, DKIM, and DMARC records set up and validated across sending domains. Established the technical foundation that makes cold outbound actually land in inboxes rather than spam. Most marketers have never touched this layer.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ Deliverability is the invisible prerequisite for every outbound campaign. Without clean DNS authentication, even well-written sequences never reach the inbox — everything built on top of this infrastructure depends on it.</p>
+      <div class="pills"><span class="pill">SPF</span><span class="pill">DKIM</span><span class="pill">DMARC</span><span class="pill">Domain Authentication</span><span class="pill">Email Deliverability</span></div>
+    </div>
+
+    <div class="gl wc ac">
+      <div class="tag" style="background:rgba(252,165,165,0.25);color:#991B1B">Channel Distribution</div>
+      <h3>WhatsApp Operator Network</h3>
+      <p>Built a WhatsApp broadcast infrastructure for Gregg's podcast audience and webinar registrants — segmented lists, broadcast messaging, and an opt-in flow that captures contacts outside the email channel. Designed as a high-open-rate distribution layer for time-sensitive announcements and follow-ups where email lags.</p>
+      <p style="font-size:0.78rem;color:var(--pd);font-weight:500;margin-top:0.75rem">↳ WhatsApp open rates run significantly higher than email for the founder-operator audience. This channel captures warm contacts who wouldn't otherwise receive follow-up — extending reach beyond the inbox.</p>
+      <div class="pills"><span class="pill">WhatsApp Broadcast</span><span class="pill">Audience Segmentation</span><span class="pill">Opt-in Flow</span><span class="pill">Multi-channel Distribution</span></div>
+    </div>
+
   </div>
 </section>
 
-<section id="behind">
+<section id="behind" aria-label="Behind the scenes">
   <span class="ey">Behind the scenes</span>
   <h2 class="st">The work that lives<br>in <em>spreadsheets and Slack.</em></h2>
   <p style="font-size:0.93rem;color:var(--mu);max-width:560px;margin-bottom:2rem;font-weight:300;line-height:1.75">Most of what I'm proudest of never makes it to a case study. Here's a peek at what the day-to-day actually looks like.</p>
   <div class="bgrid">
-    <div class="gl bcard"><div class="bmark bm-green"></div><div class="btag" style="background:rgba(110,231,183,0.2);color:var(--gd)">GTM Dashboard</div><h3 class="bh">Weekly Marketing Performance Tracker</h3><p class="bp2">A live GTM dashboard tracking website traffic, inbound comms, outbound campaigns, and pipeline metrics — updated every Tuesday before the checkpoint meeting.</p><div class="bimg-wrap"><img loading="lazy" src="ops1.webp" alt="GTM weekly marketing performance tracker"></div></div>
-    <div class="gl bcard"><div class="bmark bm-purple"></div><div class="btag" style="background:rgba(196,181,253,0.2);color:var(--pd)">Operations</div><h3 class="bh">Marketing Assets Directory</h3><p class="bp2">Built a sheet directory so the full team knows exactly where every marketing asset, campaign doc, and tracker lives — with owners, purposes, and access notes.</p><div class="bimg-wrap"><img loading="lazy" src="ops2.webp" alt="Marketing assets sheet directory"></div></div>
-    <div class="gl bcard"><div class="bmark bm-yellow"></div><div class="btag" style="background:rgba(255,209,102,0.2);color:#92400E">Sales Operations</div><h3 class="bh">Sales Pipeline — 1,844 Active Records</h3><p class="bp2">Managed and formatted the full sales pipeline — stage tracking, lead source attribution, timezone mapping, and close date monitoring across 1,844 rows.</p><div class="bimg-wrap"><img loading="lazy" src="ops4.webp" alt="Sales pipeline with 1844 active records"></div></div>
-    <div class="gl bcard"><div class="bmark bm-teal"></div><div class="btag" style="background:rgba(103,232,249,0.2);color:var(--td)">Team Ops</div><h3 class="bh">Slack Workspace — 20+ Channels Managed</h3><p class="bp2">Structured the full marketing Slack workspace — dedicated channels for leads, emails, PR, podcasts, ads, and notifications. Weekly updates for async alignment.</p><div class="bimg-wrap"><img loading="lazy" src="ops6.webp" alt="Slack workspace with 20 plus channels managed"></div></div>
-    <div class="gl bcard"><div class="bmark bm-pink"></div><div class="btag" style="background:rgba(253,164,175,0.2);color:var(--pkd)">HubSpot Automation</div><h3 class="bh">SMS Sequence — Segment-triggered Workflow</h3><p class="bp2">Built a HubSpot workflow that auto-enrolls contacts into an SMS sequence the moment they join a target segment — no developer needed.</p><div class="bimg-wrap"><img loading="lazy" src="ops7.webp" alt="HubSpot SMS automation workflow"></div></div>
-    <div class="gl bcard"><div class="bmark bm-coral"></div><div class="btag" style="background:rgba(252,165,165,0.2);color:#991B1B">Make.com Integration</div><h3 class="bh">AI Agent → Slack Alert via Webhook</h3><p class="bp2">Built a Make.com automation that listens for AI calling agent completions via webhook, parses outcome and summary, and posts a structured Slack alert in real time.</p><div class="bimg-wrap"><img loading="lazy" src="ops8.webp" alt="Make.com webhook to Slack automation"></div></div>
-    <div class="gl bcard"><div class="bmark bm-purple"></div><div class="btag" style="background:rgba(255,209,102,0.2);color:#92400E">Zapier + AI</div><h3 class="bh">AI Email Drafter — New Lead → Gmail Draft</h3><p class="bp2">Built a 20-step Zapier automation that triggers on new CRM leads, runs data through AI by Zapier to generate a personalized email draft, and creates a Gmail draft for human review.</p><div class="bimg-wrap"><img loading="lazy" src="ops9.webp" alt="Zapier 20-step AI email drafter automation"></div></div>
+    <div class="gl bcard"><div class="bmark bm-green"></div><div class="btag" style="background:rgba(110,231,183,0.2);color:var(--gd)">GTM Dashboard</div><h3 class="bh">Weekly Marketing Performance Tracker</h3><p class="bp2">A live GTM dashboard tracking website traffic, inbound comms, outbound campaigns, and pipeline metrics — updated every Tuesday before the checkpoint meeting.</p><div class="bimg-wrap"><img loading="lazy" src="ops1.webp" alt="GTM weekly marketing performance tracker" width="1200" height="700"></div></div>
+    <div class="gl bcard"><div class="bmark bm-purple"></div><div class="btag" style="background:rgba(196,181,253,0.2);color:var(--pd)">Operations</div><h3 class="bh">Marketing Assets Directory</h3><p class="bp2">Built a sheet directory so the full team knows exactly where every marketing asset, campaign doc, and tracker lives — with owners, purposes, and access notes.</p><div class="bimg-wrap"><img loading="lazy" src="ops2.webp" alt="Marketing assets sheet directory" width="1200" height="700"></div></div>
+    <div class="gl bcard"><div class="bmark bm-yellow"></div><div class="btag" style="background:rgba(255,209,102,0.2);color:#92400E">Sales Operations</div><h3 class="bh">Sales Pipeline — 1,844 Active Records</h3><p class="bp2">Managed and formatted the full sales pipeline — stage tracking, lead source attribution, timezone mapping, and close date monitoring across 1,844 rows.</p><div class="bimg-wrap"><img loading="lazy" src="ops4.webp" alt="Sales pipeline with 1844 active records" width="1200" height="700"></div></div>
+    <div class="gl bcard"><div class="bmark bm-teal"></div><div class="btag" style="background:rgba(103,232,249,0.2);color:var(--td)">Team Ops</div><h3 class="bh">Slack Workspace — 20+ Channels Managed</h3><p class="bp2">Structured the full marketing Slack workspace — dedicated channels for leads, emails, PR, podcasts, ads, and notifications. Weekly updates for async alignment.</p><div class="bimg-wrap"><img loading="lazy" src="ops6.webp" alt="Slack workspace with 20 plus channels managed" width="1200" height="700"></div></div>
+    <div class="gl bcard"><div class="bmark bm-pink"></div><div class="btag" style="background:rgba(253,164,175,0.2);color:var(--pkd)">HubSpot Automation</div><h3 class="bh">SMS Sequence — Segment-triggered Workflow</h3><p class="bp2">Built a HubSpot workflow that auto-enrolls contacts into an SMS sequence the moment they join a target segment — no developer needed.</p><div class="bimg-wrap"><img loading="lazy" src="ops7.webp" alt="HubSpot SMS automation workflow" width="1200" height="700"></div></div>
+    <div class="gl bcard"><div class="bmark bm-coral"></div><div class="btag" style="background:rgba(252,165,165,0.2);color:#991B1B">Make.com Integration</div><h3 class="bh">AI Agent → Slack Alert via Webhook</h3><p class="bp2">Built a Make.com automation that listens for AI calling agent completions via webhook, parses outcome and summary, and posts a structured Slack alert in real time.</p><div class="bimg-wrap"><img loading="lazy" src="ops8.webp" alt="Make.com webhook to Slack automation" width="1200" height="700"></div></div>
+    <div class="gl bcard"><div class="bmark bm-purple"></div><div class="btag" style="background:rgba(255,209,102,0.2);color:#92400E">Zapier + AI</div><h3 class="bh">AI Email Drafter — New Lead → Gmail Draft</h3><p class="bp2">Built a 20-step Zapier automation that triggers on new CRM leads, runs data through AI by Zapier to generate a personalized email draft, and creates a Gmail draft for human review.</p><div class="bimg-wrap"><img loading="lazy" src="ops9.webp" alt="Zapier 20-step AI email drafter automation" width="1200" height="700"></div></div>
   </div>
 </section>
 
-<section id="skills">
+<section id="skills" aria-label="Skills and stack">
   <span class="ey">Skills & Stack</span>
-  <h2 class="st">The tools I work with<br><em>every single day.</em></h2>
+  <h2 class="st">The stack. And how<br><em>I actually use it.</em></h2>
   <div class="skgrid">
     <div class="gl skc"><div class="skbm skbm-1"></div><h3>MarTech & Automation</h3><ul class="skl"><li>HubSpot CRM & Sequences</li><li>Apollo.io & Clay</li><li>Zapier & Make.com workflows</li><li>Google Apps Script</li><li>JustCall & Vapi</li><li>Calendly automations</li></ul></div>
     <div class="gl skc"><div class="skbm skbm-2"></div><h3>Growth & Analytics</h3><ul class="skl"><li>GA4 & Search Console</li><li>SEO + JSON-LD schema</li><li>AI search optimization (AEO)</li><li>Email deliverability</li><li>Buyer intent signals</li><li>Pipeline & KPI reporting</li></ul></div>
@@ -681,18 +1063,18 @@ nav{padding:1rem 1.5rem}
 </section>
 
 <!-- Testimonial -->
-<section>
+<section aria-label="Testimonials">
   <span class="ey">What people say</span>
   <h2 class="st">A word from<br>the <em>people I work with.</em></h2>
   <div class="gl tcard">
     <p class="tquote">Ken is very talented and I am grateful to have her on our team at More Staffing.</p>
     <div class="tauthor">
-      <div class="tavatar">G</div>
+      <div class="tavatar" aria-hidden="true">G</div>
       <div>
         <div class="tname">Gregg Carey</div>
         <div class="trole">Co-Founder & CEO, More Staffing LLC · Fractional Exec, E-commerce</div>
-        <a class="tli" href="https://www.linkedin.com/in/greggcarey/" target="_blank">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <a class="tli" href="https://www.linkedin.com/in/greggcarey/" target="_blank" rel="noopener noreferrer" aria-label="View Gregg Carey on LinkedIn (opens in new tab)">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           View on LinkedIn
         </a>
       </div>
@@ -701,33 +1083,33 @@ nav{padding:1rem 1.5rem}
 </section>
 
 <!-- Credentials -->
-<section>
+<section aria-label="Credentials and education">
   <span class="ey">Credentials</span>
   <h2 class="st">The foundation<br>behind the <em>work.</em></h2>
   <div class="cgrid">
-    <div class="gl crc" style="overflow:hidden;padding:0"><img loading="lazy" src="photo_sablay.webp" alt="Ken Sanico in Sablay — UP Visayas graduation" style="width:100%;height:120px;object-fit:cover;object-position:center 20%"><div style="padding:1.4rem"><div class="cbadge" style="background:rgba(196,181,253,0.2);color:var(--pd)">Education</div><h4>BA Psychology — Cum Laude</h4><p>University of the Philippines Visayas, 2024</p></div></div>
-    <div class="gl crc"><div class="cbadge" style="background:rgba(103,232,249,0.2);color:var(--td)">License</div><h4>Licensed Psychometrician (RPm)</h4><p>Professional Regulation Commission, PH</p></div>
-    <div class="gl crc"><div class="cbadge" style="background:rgba(110,231,183,0.2);color:var(--gd)">Certification</div><h4>Associate CPHR® (aCPHR®)</h4><p>Chartered Professionals in Human Resources</p></div>
-    <div class="gl crc"><div class="cbadge" style="background:rgba(255,209,102,0.2);color:#92400E">Certification</div><h4>Certified HR Associate (CHRA)</h4><p>People Management Association of the PH</p></div>
-    <div class="gl crc" style="overflow:hidden;padding:0"><img loading="lazy" src="photo_toga.webp" alt="Ken Sanico in UP toga — graduation" style="width:100%;height:120px;object-fit:cover;object-position:center 15%"><div style="padding:1.4rem"><div class="cbadge" style="background:rgba(253,164,175,0.2);color:var(--pkd)">Current Role</div><h4>Head of Marketing & Growth</h4><p>US-based remote staffing firm — 2024 to present</p></div></div>
-    <div class="gl crc"><div class="cbadge" style="background:rgba(196,181,253,0.2);color:var(--pd)">Location</div><h4>Based in the Philippines</h4><p>Working remotely with US, UK & AU teams</p></div>
+    <div class="gl crc" style="overflow:hidden;padding:0"><img loading="lazy" src="photo_sablay.webp" alt="Ken Sanico in Sablay — UP Visayas graduation" width="800" height="600" style="width:100%;height:120px;object-fit:cover;object-position:center 20%"><div style="padding:1.4rem"><div class="cbadge" style="background:rgba(196,181,253,0.2);color:var(--pd)">Education</div><h4>BA Psychology — Cum Laude</h4><p>University of the Philippines Visayas, 2024</p></div></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(103,232,249,0.2);color:var(--td)">License</div><h4>Licensed Psychometrician (RPm)</h4><p>Professional Regulation Commission of the Philippines</p></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(110,231,183,0.2);color:var(--gd)">Certification</div><h4>Associate CPHR® (aCPHR®)</h4><p>International HR Institute</p></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(255,209,102,0.2);color:#92400E">Certification</div><h4>Certified HR Associate (CHRA)</h4><p>Human Resource Educators' Association of the Philippines (HREAP)</p></div>
+    <div class="gl crc" style="overflow:hidden;padding:0"><img loading="lazy" src="photo_toga.webp" alt="Ken Sanico in UP toga — graduation" width="800" height="600" style="width:100%;height:120px;object-fit:cover;object-position:center 15%"><div style="padding:1.4rem"><div class="cbadge" style="background:rgba(253,164,175,0.2);color:var(--pkd)">Current Role</div><h4>Head of Marketing & Growth</h4><p>US-based remote staffing firm — 2024 to present</p></div></div>
+    <div class="gl crc"><div class="cbadge" style="background:rgba(196,181,253,0.2);color:var(--pd)">Location</div><h4>Based in the Philippines 🌿</h4><p>Available during local or daytime hours — Philippine Standard Time (UTC+8)</p></div>
   </div>
 </section>
 
 <!-- Contact -->
-<section id="contact">
+<section id="contact" aria-label="Contact">
   <div class="gl ctw">
-    <h2>Let's build something<br><em>worth building.</em> 🌱</h2>
-    <p>Whether you're a founder looking for someone who can build and run the whole growth engine, a recruiter with an interesting opportunity, or just someone who wants to geek out about marketing systems — I'd love to hear from you.</p>
+    <h2>Come say hi! 🌱<br>I'd love to <em>hear from you.</em></h2>
+    <p>Whether you're a founder who needs someone to own the marketing function, a recruiter with something interesting, or just someone who wants to geek out about growth systems and automation — my inbox is always open. 🪴</p>
     <div class="ctbs">
-      <a href="https://linkedin.com/in/sanicoken" target="_blank" class="bp">Connect on LinkedIn →</a>
-      <a href="mailto:kenasanico@gmail.com" class="bg2">kenasanico@gmail.com</a>
+      <a href="https://linkedin.com/in/sanicoken" target="_blank" rel="noopener noreferrer" class="bp">Say hi on LinkedIn →</a>
+      <a href="mailto:kenasanico@gmail.com?subject=Portfolio%20Inquiry" class="bg2">kenasanico@gmail.com</a>
     </div>
   </div>
 </section>
 
 </main>
-<footer>Designed & built by Ken Sanico — 2026 🌿 Still here. Still building. Always will be.</footer>
+<footer>Made with care by Ken Sanico 🌿 — 2026 &nbsp;·&nbsp; Still learning. Still building. Always will be. 🪴</footer>
 
 <script>
 const obs=new IntersectionObserver((e)=>{e.forEach(el=>{if(el.isIntersecting){el.target.classList.add('visible');obs.unobserve(el.target)}})},{threshold:0.08,rootMargin:'0px 0px -40px 0px'});
@@ -741,8 +1123,27 @@ document.querySelectorAll('.wc').forEach(c=>{
   c.addEventListener('mouseleave',()=>{c.style.transform='translateY(0) rotateX(0) rotateY(0)';c.style.transition='transform 0.4s ease,box-shadow 0.4s ease'});
 });
 const cU=(el,t,s='')=>{let st=0;const d=1800,step=(ts)=>{if(!st)st=ts;const p=Math.min((ts-st)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.floor(e*t).toLocaleString()+s;if(p<1)requestAnimationFrame(step);else el.textContent=t.toLocaleString()+s};requestAnimationFrame(step)};
-const sO=new IntersectionObserver((e)=>{e.forEach(el=>{if(el.isIntersecting){document.querySelectorAll('.sn').forEach(n=>{const t=n.textContent.trim();if(t.includes('55'))cU(n,55,'K+');else if(t.includes('120'))cU(n,120,'K+');else if(t.includes('96'))cU(n,96,'%');else if(t.includes('1,950')||t.includes('1950'))cU(n,1950,'')});sO.unobserve(el.target)}})},{threshold:0.3});
+const sO=new IntersectionObserver((e)=>{e.forEach(el=>{if(el.isIntersecting){document.querySelectorAll('.sn').forEach(n=>{const t=n.textContent.trim();if(t.includes('55'))cU(n,55,'K+');else if(t.includes('120'))cU(n,120,'K+');else if(t.includes('96'))cU(n,96,'%');else if(t.includes('14'))cU(n,14,'K+')});sO.unobserve(el.target)}})},{threshold:0.3});
 const sr=document.querySelector('.srow');if(sr)sO.observe(sr);
+
+// ── Work filter pills ──────────────────────────────────
+const pills=document.querySelectorAll('.wf-pill');
+const cards=document.querySelectorAll('.wgrid .wc');
+pills.forEach(pill=>{
+  pill.addEventListener('click',()=>{
+    pills.forEach(p=>p.classList.remove('active'));
+    pill.classList.add('active');
+    const f=pill.dataset.filter;
+    cards.forEach(card=>{
+      if(f==='all'||card.dataset.category===f){
+        card.classList.remove('hidden');
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  });
+});
+// ── End work filters ───────────────────────────────────
 </script>
 </body>
 </html>
