@@ -149,15 +149,15 @@ body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(-
    Full-bleed dark section replacing the glass card
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 #contact{
-  width:100vw;
-  position:relative;
-  left:50%;
-  right:50%;
-  margin-left:-50vw;
-  margin-right:-50vw;
-  padding:5rem 2rem 0;
+  width:100%;
+  padding:5rem 2rem 5rem;
   background:#111110;
+  position:relative;
   overflow:hidden;
+  margin-bottom:0;
+}
+footer{
+  margin-top:0!important;
 }
 #contact::before{
   content:'';
@@ -226,10 +226,7 @@ footer{
   text-align:center;
   padding:1.5rem 2rem 2.5rem;
   font-size:0.78rem;
-  width:100vw;
-  position:relative;
-  left:50%;
-  margin-left:-50vw;
+  width:100%;
   border-top:1px solid rgba(255,255,255,0.06);
   z-index:1;
 }
@@ -287,6 +284,9 @@ main{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 2rem;o
 .marquee-track span::after{content:'✦';color:var(--pd);font-size:0.6rem}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 section{margin-bottom:5rem}
+#contact{margin-bottom:0}
+#contact + footer{margin-top:0}
+main > section:last-child{margin-bottom:0}
 .ey{font-size:0.68rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--mu);margin-bottom:0.875rem;display:block;padding-left:1.2rem;position:relative}
 .ey::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--pd),var(--td))}
 .st{font-family:'Fraunces',serif;font-size:clamp(1.7rem,3.3vw,2.5rem);font-weight:300;line-height:1.2;letter-spacing:-0.03em;margin-bottom:2.5rem}
@@ -414,7 +414,7 @@ section{margin-bottom:5rem}
 .ctw h2 em{font-style:italic;background:linear-gradient(135deg,var(--pd),var(--td));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .ctw p{color:var(--mu);max-width:430px;margin:0 auto 2.5rem;line-height:1.78;font-size:0.93rem;font-weight:300}
 .ctbs{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
-footer{position:relative;z-index:1;text-align:center;padding:2rem;color:var(--mu);font-size:0.76rem;font-weight:300;border-top:1px solid var(--bo)}
+footer{text-align:center;padding:1.5rem 2rem;font-size:0.76rem}
 .visible{opacity:1!important;transform:translateY(0)!important}
 @keyframes fU{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 .hc>*{opacity:0;animation:fU 0.6s ease forwards}
@@ -1274,7 +1274,9 @@ nav{padding:1rem 1.5rem}
   </div>
 </section>
 
-<!-- Contact -->
+</main>
+
+<!-- Contact — outside main, naturally full-width -->
 <section id="contact" aria-label="Contact">
 
   <!-- Hand-drawn doodle accents in dark zone -->
@@ -1306,7 +1308,6 @@ nav{padding:1rem 1.5rem}
   </div>
 </section>
 
-</main>
 <footer>Made with care by Ken Sanico 🌿 — 2026 &nbsp;·&nbsp; Still learning. Still building. Always will be. 🪴</footer>
 
 <script>
