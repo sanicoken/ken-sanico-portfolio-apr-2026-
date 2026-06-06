@@ -149,10 +149,14 @@ body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(-
    Full-bleed dark section replacing the glass card
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 #contact{
-  margin:0 -2rem;
-  padding:5rem 2rem 6rem;
-  background:#111110;
+  width:100vw;
   position:relative;
+  left:50%;
+  right:50%;
+  margin-left:-50vw;
+  margin-right:-50vw;
+  padding:5rem 2rem 0;
+  background:#111110;
   overflow:hidden;
 }
 #contact::before{
@@ -220,11 +224,13 @@ footer{
   background:#111110;
   color:rgba(255,255,255,0.35);
   text-align:center;
-  padding:1.5rem 2rem 2rem;
+  padding:1.5rem 2rem 2.5rem;
   font-size:0.78rem;
-  margin:0 -2rem;
-  border-top:1px solid rgba(255,255,255,0.06);
+  width:100vw;
   position:relative;
+  left:50%;
+  margin-left:-50vw;
+  border-top:1px solid rgba(255,255,255,0.06);
   z-index:1;
 }
 
