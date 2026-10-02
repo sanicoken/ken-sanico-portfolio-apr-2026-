@@ -16,6 +16,8 @@
 <meta name="twitter:title" content="Ken Sanico | Head of Marketing">
 <meta name="twitter:description" content="In Q3 2026, marketing went from sourcing 6% of discovery calls to 38%. The pages, CRM, and reporting behind that number.">
 <meta name="theme-color" content="#BCD7EC">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5c.8 4.6 2.6 6.8 7.5 9.5-4.9 2.7-6.7 4.9-7.5 9.5-.8-4.6-2.6-6.8-7.5-9.5 4.9-2.7 6.7-4.9 7.5-9.5z' fill='%23F3CB4E' stroke='%232B2A25' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Ken Sanico","jobTitle":"Head of Marketing","description":"Ken Sanico, Head of Marketing at a US-based remote staffing firm. Builds the path from website visit to sales call: pages, CRM, attribution, and email and SMS follow-up.","url":"https://sanico-ken.vercel.app/","image":"https://sanico-ken.vercel.app/photo.jpg","sameAs":["https://linkedin.com/in/sanicoken"],"alumniOf":{"@type":"CollegeOrUniversity","name":"University of the Philippines Visayas"},"knowsAbout":["Conversion Rate Optimization","Marketing Attribution","HubSpot","SEO","Lifecycle Marketing","Marketing Automation","CRM"]}
 </script>
@@ -394,6 +396,321 @@ h2 em{font-style:italic;color:var(--meadow-d)}
 .fit li{font-family:var(--serif);font-size:1.06rem;color:#3A382F;padding-left:1.3rem;position:relative}
 .fit li::before{content:"";position:absolute;left:.2rem;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--meadow)}
 .marquee-track li.txt{padding:.4rem .9rem}
+.emails.seq{grid-template-columns:1.45fr 1fr;align-items:start}
+.sms{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem 1.2rem;box-shadow:0 12px 26px -20px rgba(60,50,30,.45);align-self:center}
+.sms-bubble{position:relative;margin-top:.4rem;background:#EDF1F5;border-radius:16px 16px 16px 4px;padding:.8rem .95rem;font-size:.86rem;line-height:1.55;color:#3A3F45}
+
+/* CRO playbook panels */
+.card-wide>.playbook{grid-column:1/-1}
+.playbook{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1.4rem}
+.pb-panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1.15rem 1.25rem;box-shadow:0 12px 26px -20px rgba(60,50,30,.45);display:flex;flex-direction:column;gap:.6rem}
+.pb-h{font-family:var(--serif);font-size:1.08rem;color:var(--ink)}
+.pb-sub{font-size:.74rem;font-weight:600;color:var(--ink3);margin-top:.2rem}
+.pb-note{font-size:.84rem;line-height:1.55;color:var(--ink2);margin-top:auto;padding-top:.3rem}
+.pb-row{display:grid;grid-template-columns:5.2rem 1fr;gap:.6rem;align-items:center;padding:.35rem .4rem;border-radius:6px}
+.pb-row.drop{background:#FFF4F2}
+.pb-name{font-size:.82rem;font-weight:600;color:var(--ink);line-height:1.2}
+.pb-name span{display:block;font-size:.7rem;font-weight:500;color:var(--ink3)}
+.pb-bars{display:grid;gap:3px}
+.pb-bar{display:block;height:16px;border-radius:4px;position:relative;min-width:3.6rem}
+.pb-bar.o{background:#C9DFEE}.pb-bar.c{background:#9BC66F}
+.pb-row.drop .pb-bar.c{background:#E7A3A8}
+.pb-bar i{position:absolute;left:6px;top:50%;transform:translateY(-50%);font-style:normal;font-size:.68rem;font-weight:600;color:#2B3A2A;white-space:nowrap}
+.pb-time{list-style:none;display:flex;gap:0;position:relative}
+.pb-time::before{content:"";position:absolute;left:8px;right:8px;top:7px;height:2px;background:#DCE6D6}
+.pb-time li{flex:1;position:relative;padding-top:1.3rem;font-size:.74rem;color:var(--ink2);line-height:1.3}
+.pb-time li::before{content:"";position:absolute;top:1px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--meadow)}
+.pb-time b{display:block;color:var(--ink);font-size:.78rem}
+.pb-btns{list-style:none;display:grid;gap:.6rem}
+.pb-btns li{display:flex;align-items:center;gap:.8rem}
+.pb-btn{display:inline-block;min-width:9.5rem;text-align:center;padding:.5rem .9rem;border-radius:100px;font-size:.8rem;font-weight:600}
+.pb-btns li:last-child .pb-btn{box-shadow:0 0 0 4px #123044}
+.pb-btn-k{font-size:.76rem;color:var(--ink2);line-height:1.3}
+.pb-btn-k b{display:block;color:var(--ink);font-size:.78rem}
+.pb-rules{list-style:none;display:grid;gap:.4rem;counter-reset:r}
+.pb-rules li{counter-increment:r;display:grid;grid-template-columns:1.6rem 1fr;align-items:center;font-size:.88rem;color:#3A382F}
+.pb-rules li::before{content:counter(r);display:grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:50%;background:#F4EBC8;color:#7A5C10;font-size:.72rem;font-weight:700}
+@media(max-width:800px){.playbook{grid-template-columns:1fr}}
+.cm-wide{grid-column:1/-1}
+.cm-row{display:grid;grid-template-columns:1.4fr .7fr 1fr;gap:1rem;align-items:center;padding:.65rem 0;border-top:1px solid #F0EBDF}
+.cm-seg{font-weight:600;font-size:.9rem;color:var(--ink)}
+.cm-angle{font-size:.8rem;color:var(--ink2)}
+.cm-from{font-size:.86rem;color:var(--ink)}
+.cm-from span{display:block;font-size:.68rem;font-weight:600;color:var(--ink3)}
+.cm-chs{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
+.cm-ch{font-size:.72rem;font-weight:600;color:#2B3A2A;padding:.15rem .55rem;border-radius:100px}
+.cm-t{width:100%;font-size:.76rem;color:var(--ink2);margin-top:.15rem}
+.cm-quotes{list-style:none;display:grid;gap:.5rem;margin-top:.3rem}
+.cm-quotes li{display:grid;grid-template-columns:10px 1fr;gap:.5rem;align-items:start;font-size:.8rem;color:var(--ink2)}
+.cm-quotes i{width:10px;height:10px;border-radius:50%;margin-top:.3rem}
+.cm-quotes b{display:block;color:var(--ink);font-size:.8rem}
+@media(max-width:800px){.cm-row{grid-template-columns:1fr}}
+
+/* work: grouped tabs */
+.wtabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:-1rem 0 .9rem}
+.wtab{font:500 .9rem var(--sans);padding:.6rem 1.1rem;border-radius:100px;border:1.5px solid var(--line);background:var(--card);color:var(--ink2);cursor:pointer;transition:all .2s}
+.wtab span{opacity:.6;font-size:.78rem;margin-left:.2rem}
+.wtab:hover{border-color:#CFC5AC;color:var(--ink)}
+.wtab.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.wsubs{display:flex;flex-wrap:wrap;gap:.35rem;padding:.6rem .7rem;background:#F1F6E9;border-radius:12px;margin-bottom:1rem}
+.wsubs[hidden]{display:none}
+.wsub{font:500 .82rem var(--sans);padding:.35rem .8rem;border-radius:100px;border:0;background:transparent;color:var(--meadow-d);cursor:pointer}
+.wsub span{opacity:.6;font-size:.74rem}
+.wsub:hover{background:#E2EDD3}
+.wsub.active{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(60,80,40,.2)}
+.whint{font-size:.85rem;color:var(--ink3);margin-bottom:.5rem}
+.whint[hidden]{display:none}
+.wgroup{margin-top:2.4rem}
+.wgroup[hidden],.card[hidden],.wgroup .grid[hidden],.wmore[hidden]{display:none}
+.wgroup-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding-bottom:.8rem;margin-bottom:1.6rem;border-bottom:1px dashed #D8CFB8}
+.wgroup-title{font-family:var(--serif);font-weight:400;font-size:1.55rem;letter-spacing:-.01em}
+.wgroup-desc{font-size:.9rem;color:var(--ink2)}
+.wmore{flex:0 0 auto;font:600 .84rem var(--sans);color:var(--meadow-d);background:none;border:0;cursor:pointer;padding:.3rem 0}
+.wmore:hover{text-decoration:underline}
+.early-badge{margin-left:auto;font-size:.7rem;font-weight:600;color:var(--ink3);background:#F3EFE3;padding:.15rem .55rem;border-radius:100px}
+@media(max-width:640px){.wgroup-head{flex-direction:column;align-items:flex-start}}
+.card>.phone{margin-top:1.1rem}
+.phone{background:#fff;border:1px solid var(--line);border-radius:26px;padding:.9rem .9rem 1rem;box-shadow:0 16px 30px -22px rgba(60,50,30,.5);max-width:420px;width:100%;align-self:center}
+.ph-top{display:flex;align-items:center;gap:.5rem;font-size:.74rem;font-weight:600;color:var(--meadow-d);padding:.2rem .3rem .6rem;border-bottom:1px solid #F0EBDF;margin-bottom:.4rem}
+.ph-dot{width:8px;height:8px;border-radius:50%;background:#E7A3A8;box-shadow:0 0 0 3px rgba(231,163,168,.3)}
+.ph-when{font-size:.68rem;font-weight:600;color:var(--ink3);text-align:center;margin:.7rem 0 .35rem}
+.phone .sms-bubble{margin-top:0;max-width:92%}
+.ph-end{margin-top:.8rem;font-size:.74rem;font-weight:600;color:var(--meadow-d);background:#F1F6E9;border-radius:100px;padding:.35rem .8rem;text-align:center}
+
+/* problem solving */
+#problems{content-visibility:auto;contain-intrinsic-size:auto 1200px}
+.probs{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.probs-sm{margin-top:1.5rem}
+.prob{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.6rem 1.5rem 1.5rem;box-shadow:0 18px 36px -28px rgba(80,70,40,.4);display:flex;flex-direction:column;gap:.75rem}
+.prob-n{position:absolute;top:1rem;right:1.2rem;font-family:var(--serif);font-size:1.6rem;color:#D8CFB8}
+.prob-k{font-size:.72rem;font-weight:700;letter-spacing:.02em;margin-bottom:.35rem}
+.prob-box{border-radius:10px;padding:.9rem 1rem;font-size:.92rem;line-height:1.6}
+.p-bad{background:#FFF4F2;color:#5E4441}.p-bad .prob-k{color:#B54A3C}
+.p-fix{background:#fff;border:1px solid #F0EBDF;color:var(--ink2)}.p-fix .prob-k{color:var(--ink)}
+.p-fix ul{list-style:none;display:grid;gap:.35rem}
+.p-fix li{position:relative;padding-left:1.1rem}
+.p-fix li::before{content:"";position:absolute;left:.1rem;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--meadow)}
+.p-now{background:#F1F6E9;color:#33502A;font-weight:500}.p-now .prob-k{color:var(--meadow-d)}
+.prob-arrow{height:18px;width:2px;background:#D8CFB8;margin:-.35rem auto;position:relative}
+.prob-arrow::after{content:"";position:absolute;bottom:-4px;left:-4px;border:5px solid transparent;border-top-color:#D8CFB8}
+.slack{background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:.9rem 1rem;font:13px/1.55 var(--sans);color:#1D1C1D}
+.slack p{margin:0}
+.sl-head{display:flex;align-items:center;gap:.4rem;margin-bottom:.4rem;font-size:13px}
+.sl-app{display:grid;place-items:center;width:22px;height:22px;border-radius:5px;background:#FF4F00;color:#fff;font-weight:700;font-size:12px}
+.sl-tag{font-size:10px;background:#EEE;padding:0 .3rem;border-radius:3px;color:#555}
+.sl-ch{margin-left:auto;font-size:11px;color:#777}
+.sl-title{font-weight:700;margin-bottom:.2rem!important}
+.sl-k{font-size:11px;font-weight:700;color:#777;margin-top:.5rem!important}
+.sl-utm{display:inline-block;font:600 11px ui-monospace,Menlo,monospace;background:#EAF4E0;color:#3E6A2B;padding:.1rem .45rem;border-radius:4px;margin:.15rem .3rem 0 0}
+.code{background:#1F2A24;border-radius:10px;overflow:hidden;color:#E6EDE6}
+.cd-bar{display:flex;align-items:center;gap:.35rem;padding:.5rem .8rem;background:#17201B;font-size:.72rem;color:#9FB3A5}
+.cd-bar i{width:9px;height:9px;border-radius:50%;background:#45544B}
+.cd-bar span{margin-left:.4rem}
+.code pre{margin:0;padding:.9rem 1rem;font:12px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto;white-space:pre}
+.c-k{color:#E7A3A8}.c-f{color:#F3CB4E}.c-s{color:#A8D07A}.c-c{color:#8FA396}
+@media(max-width:800px){.probs{grid-template-columns:1fr}}
+
+/* ===== micro interactions ===== */
+.btn,.wtab,.wsub,.fpill,.dtab,.nav-cta,.wmore{transition:transform .18s ease,background .2s,color .2s,border-color .2s,box-shadow .2s}
+.btn:hover,.nav-links .nav-cta:hover{transform:translateY(-1px);box-shadow:0 8px 18px -10px rgba(43,42,37,.5)}
+.btn:active,.wtab:active,.wsub:active,.nav-cta:active{transform:scale(.97)}
+.wtab:hover{transform:translateY(-1px)}
+.card,.prob,.cred,.index-card,.article,.pb-panel,.email,.sms{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
+.card:hover,.prob:hover,.cred:hover,.index-card:hover{transform:translateY(-3px);box-shadow:0 2px 0 var(--line),0 26px 44px -26px rgba(80,70,40,.5)}
+.card .tape{transition:transform .3s}
+.card:hover .tape{transform:translateX(-50%) rotate(calc(var(--r) * -1))}
+.card-ico{transition:transform .3s}
+.card:hover .card-ico{transform:rotate(-8deg) scale(1.06)}
+.pills li,.marquee-track li{transition:background .2s,transform .2s}
+.pills li:hover{background:#EAE3CF;transform:translateY(-1px)}
+.seal{transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.letter:hover .seal{transform:rotate(4deg) scale(1.06)}
+.polaroid{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.polaroid:hover{transform:rotate(0) scale(1.02)}
+.snap,.note{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.snap:hover,.note:hover{transform:rotate(0) translateY(-4px)}
+.faq details[open] p{animation:faqIn .35s ease}
+@keyframes faqIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.card.pop{animation:cardPop .4s cubic-bezier(.2,.7,.2,1)}
+@keyframes cardPop{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
+
+/* scroll reveal (added by JS only) */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease var(--d,0s),transform .65s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.card.rv.in:hover,.prob.rv.in:hover,.cred.rv.in:hover,.index-card.rv.in:hover{transform:translateY(-3px)}
+
+/* charts grow in */
+.js .mini-bars rect{transform-box:fill-box;transform-origin:bottom;transform:scaleY(.02);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .mini-bars text.v{opacity:0;transition:opacity .4s .6s}
+.js .in .mini-bars rect{transform:scaleY(1)}
+.js .in .mini-bars text.v{opacity:1}
+.js .mini-bars rect:nth-of-type(2){transition-delay:.08s}.js .mini-bars rect:nth-of-type(3){transition-delay:.16s}.js .mini-bars rect:nth-of-type(4){transition-delay:.24s}.js .mini-bars rect:nth-of-type(5){transition-delay:.32s}
+.js .split-bar span{transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1) .2s}
+.js .in .split-bar span{transform:scaleX(1)}
+.js .pb-bar{transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .in .pb-bar{transform:scaleX(1)}
+.js .in .pb-bar.c{transition-delay:.15s}
+
+/* problem cards */
+.js .prob .prob-arrow{transform:scaleY(0);transform-origin:top;transition:transform .5s ease .3s}
+.js .prob.in .prob-arrow{transform:scaleY(1)}
+.js .prob .p-now{opacity:0;transform:translateY(8px);transition:opacity .5s ease .7s,transform .5s ease .7s}
+.js .prob.in .p-now{opacity:1;transform:none}
+.slack{position:relative}
+.js .prob .slack{opacity:0;transform:translateX(18px);transition:opacity .5s ease .45s,transform .6s cubic-bezier(.2,.7,.2,1) .45s}
+.js .prob.in .slack{opacity:1;transform:none}
+.slack::after{content:"";position:absolute;top:10px;right:10px;width:8px;height:8px;border-radius:50%;background:#E01E5A;box-shadow:0 0 0 0 rgba(224,30,90,.5)}
+.prob.in .slack::after{animation:ping 1.8s ease-out 1s 3}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(224,30,90,.5)}100%{box-shadow:0 0 0 10px rgba(224,30,90,0)}}
+.caret{display:inline-block;width:7px;height:13px;background:#A8D07A;vertical-align:-2px;margin-left:2px;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.stat-n{font-variant-numeric:tabular-nums}
+
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .js .mini-bars rect,.js .split-bar span,.js .pb-bar,.js .prob .prob-arrow,.js .prob .p-now,.js .prob .slack{transform:none!important;opacity:1!important;transition:none!important}
+  .card:hover,.prob:hover,.btn:hover{transform:none}
+  .caret,.prob.in .slack::after,.card.pop{animation:none}
+}
+
+/* layout hardening */
+.grid>*,.card-wide>*,.playbook>*,.emails>*,.articles>*,.probs>*{min-width:0}
+@media(max-width:800px){.emails.seq{grid-template-columns:1fr}.cm-row{grid-template-columns:1fr}}
+img,svg{max-width:100%}
+
+/* credentials: scrapbook polaroid + pastel stickers */
+.creds2{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:clamp(1.75rem,4vw,3.5rem);align-items:start}
+.grad{position:relative;background:#fff;padding:14px 14px 0;box-shadow:0 18px 34px -18px rgba(60,50,30,.45);transform:rotate(-2.5deg);transition:transform .4s cubic-bezier(.2,.7,.2,1);margin-top:.6rem}
+.grad:hover{transform:rotate(0) scale(1.01)}
+.grad img{width:100%;height:auto;display:block;background:linear-gradient(160deg,var(--sky2),#CFE4BE)}
+.grad figcaption{font-family:var(--hand);font-size:1.4rem;text-align:center;color:var(--ink2);padding:.65rem 0 .85rem}
+.grad-sticker{position:absolute;right:-22px;bottom:46px;display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:#FBEFC2;border:2px solid #2B2A25;transform:rotate(12deg);box-shadow:0 8px 16px -10px rgba(60,50,30,.5);text-align:center}
+.grad-sticker b{font-family:var(--hand);font-size:1.15rem;line-height:1;color:#2B2A25;margin-top:-6px}
+.dd-sticker{width:30px;height:30px;margin-top:6px}
+.badges{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.badge{position:relative;display:flex;gap:.85rem;align-items:flex-start;padding:1.05rem 1.1rem;border-radius:18px;border:1.5px solid rgba(43,42,37,.12);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.badge:nth-child(odd){transform:rotate(-.8deg)}.badge:nth-child(even){transform:rotate(.8deg)}
+.badge:hover{transform:rotate(0) translateY(-3px);box-shadow:0 16px 28px -20px rgba(60,50,30,.5)}
+.badge h3{font-family:var(--serif);font-weight:400;font-size:1.06rem;line-height:1.25;margin:.1rem 0 .3rem;color:var(--ink)}
+.badge p:last-child{font-size:.84rem;line-height:1.5;color:#4A473E}
+.badge .cred-k{font-size:.72rem;font-weight:700;color:var(--meadow-d);margin:0}
+.dd-badge{flex:0 0 auto;width:40px;height:40px;padding:5px;border-radius:50%;background:rgba(255,255,255,.75);border:1.5px solid rgba(43,42,37,.15)}
+.bg-petal{background:#FCE9EA}.bg-butter{background:#FDF4D3}.bg-lilac{background:#ECE8FA}.bg-sky{background:#E6F1F9}.bg-meadow{background:#EAF3DF}.bg-peach{background:#FDEBDD}
+@media(max-width:900px){.creds2{grid-template-columns:1fr}.grad{max-width:420px;justify-self:center}}
+@media(max-width:600px){.badges{grid-template-columns:1fr}.grad-sticker{right:4px;width:78px;height:78px}.grad{transform:rotate(-1.5deg)}}
+@media(prefers-reduced-motion:reduce){.grad,.badge{transform:none!important}}
+
+/* notebook open/close for Selected Work */
+#workBody{position:relative}
+#workBody[hidden],.nb-cover[hidden]{display:none}
+.nb-close-wrap{position:sticky;top:76px;z-index:20;height:0;display:flex;justify-content:flex-end;pointer-events:none}
+.nb-close{pointer-events:auto;margin-top:-.2rem;display:inline-flex;align-items:center;gap:.45rem;font:600 .82rem var(--sans);color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:100px;padding:.5rem 1rem;cursor:pointer;box-shadow:0 10px 22px -14px rgba(60,50,30,.55);transition:transform .18s,background .2s}
+.nb-close:hover{background:#fff;transform:translateY(-1px)}
+.nb-close span{font-size:.75rem;opacity:.7}
+.nb-in{animation:nbIn .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes nbIn{from{opacity:0;transform:translateY(12px) rotate(-.6deg)}to{opacity:1;transform:none}}
+.nb-cover{display:flex;align-items:center;gap:0;max-width:760px;margin:.5rem auto 0;padding:1rem 0}
+.nb-book{position:relative;flex:1;display:flex;min-height:300px;background:linear-gradient(135deg,#9DBB7E,#7FA35F);border-radius:10px 18px 18px 10px;box-shadow:0 2px 0 #6E9150,0 26px 46px -24px rgba(50,70,30,.6),inset -6px 0 0 rgba(255,255,255,.12);transform:rotate(-1.2deg)}
+.nb-rings{width:46px;flex:0 0 46px;border-right:2px dashed rgba(255,255,255,.35);background:radial-gradient(circle at 23px 50%,#F4EFE3 7px,#5E7F44 8px,transparent 9px) 0 10px/46px 34px repeat-y}
+.nb-face{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.5rem}
+.nb-label{font-family:var(--hand);font-size:2.4rem;line-height:1;color:var(--ink);background:#FBF8F0;padding:.55rem 1.3rem .45rem;border-radius:6px;box-shadow:0 6px 14px -10px rgba(40,40,20,.6);transform:rotate(-2deg)}
+.nb-sub{margin:1rem 0 1.4rem;color:#F4F8EE;font-size:.95rem}
+.nb-hint{margin-top:.8rem;font-family:var(--hand);font-size:1.2rem;color:#EAF2DF}
+.nb-tabs{list-style:none;display:flex;flex-direction:column;gap:.35rem;margin-left:-6px;transform:rotate(-1.2deg)}
+.nb-tab{display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-width:200px;text-align:left;font:600 .84rem var(--sans);color:var(--ink);border:0;border-radius:0 12px 12px 0;padding:.6rem .9rem .6rem 1rem;cursor:pointer;box-shadow:0 8px 16px -12px rgba(60,50,30,.6);transition:transform .2s}
+.nb-tab:hover{transform:translateX(6px)}
+.nb-tab b{font-weight:600;font-size:.74rem;opacity:.65}
+.nb-meadow{background:#BFDB9F}.nb-sky{background:#B9D8EE}.nb-butter{background:#F6DC8A}.nb-petal{background:#F2C3C5}
+@media(max-width:640px){
+  .nb-cover{flex-direction:column;align-items:stretch}
+  .nb-book{transform:none}.nb-tabs{transform:none;margin:.6rem 0 0;flex-direction:row;flex-wrap:wrap}
+  .nb-tab{min-width:0;border-radius:12px;flex:1 1 45%}
+  .nb-label{font-size:2rem}
+  .nb-close-wrap{top:68px}
+}
+@media(prefers-reduced-motion:reduce){.nb-in{animation:none}.nb-book,.nb-tabs{transform:none}}
+
+/* ================= NOTEBOOK LAYER ================= */
+/* each section is a notebook page: ruled lines, margin line, punch holes, page number, stacked pages */
+.section.page{--ml:clamp(2.4rem,5vw,3.8rem);position:relative;max-width:1120px;width:calc(100% - 2rem);margin:clamp(3rem,6vw,4.5rem) auto 0;
+  padding:clamp(2.6rem,5vw,3.6rem) clamp(1.25rem,4vw,3rem) clamp(2.6rem,5vw,3.6rem) calc(var(--ml) + clamp(1rem,2.5vw,1.8rem));
+  background-color:#FFFDF8;
+  background-image:linear-gradient(90deg,transparent calc(var(--ml) - 1px),rgba(231,163,168,.6) calc(var(--ml) - 1px),rgba(231,163,168,.6) calc(var(--ml) + 1px),transparent calc(var(--ml) + 1px)),repeating-linear-gradient(180deg,transparent 0 33px,#E7EDF2 33px 34px);
+  background-position:0 0,0 22px;
+  border-radius:4px 14px 14px 4px;
+  box-shadow:0 1px 0 #E8E1CF,3px 4px 0 -1px #FBF8F0,3px 4px 0 0 #E3DCC8,6px 8px 0 -1px #F7F3E8,6px 8px 0 0 #DDD5BF,0 30px 50px -34px rgba(80,70,40,.45)}
+.section.page::before{content:"";position:absolute;left:calc(var(--ml) / 2 - 9px);top:46px;bottom:46px;width:18px;
+  background:radial-gradient(circle at 9px 9px,#E3DCC9 0 6.5px,#CFC6AE 7px,transparent 8px) 0 0/18px 150px repeat-y;pointer-events:none}
+.section.page::after,.behind::after{content:attr(data-page);position:absolute;top:1rem;right:1.4rem;font-family:var(--hand);font-size:1.25rem;color:var(--ink3)}
+.behind{position:relative}
+.section.page h2{max-width:24ch}
+.section.page .hand{font-size:1.5rem}
+.section.page .hand::after{content:"";display:block;width:3.2em;height:.32em;margin-top:.1rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6c20-4 40-4 60-1s26 2 36-2' fill='none' stroke='%23F3CB4E' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%}
+/* sections inside pages: drop old top padding rhythm */
+#problems.page,#skills.page{content-visibility:visible}
+
+/* nav links as notebook divider tabs */
+.nav-links a:not(.nav-cta){padding:.38rem .85rem .32rem;border-radius:10px 10px 3px 3px;color:var(--ink)!important;box-shadow:0 2px 0 rgba(0,0,0,.06);transition:transform .2s}
+.nav-links a:not(.nav-cta):hover{transform:translateY(-2px)}
+.nav-links a:nth-child(1){background:#F6DC8A}.nav-links a:nth-child(2){background:#BFDB9F}.nav-links a:nth-child(3){background:#F2C3C5}
+.nav-links{gap:.45rem}
+
+/* hero = notebook cover: label sticker */
+.cover-label{display:inline-block;font-family:var(--hand);font-size:1.45rem;line-height:1.1;color:var(--ink);background:#FBF8F0;padding:.45rem 1.1rem .4rem;border-radius:4px;box-shadow:0 8px 18px -12px rgba(40,40,20,.55);transform:rotate(-2.5deg);margin-bottom:1.1rem;position:relative}
+.cover-label span{font-size:1.05rem;color:var(--ink3);margin-left:.35rem}
+.cover-label::before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:20px;transform:translateX(-50%) rotate(3deg);background:#F2C3C5;opacity:.85;clip-path:polygon(3% 0,97% 4%,100% 22%,97% 45%,100% 70%,96% 100%,4% 96%,0 75%,3% 50%,0 25%)}
+
+/* stats: numbers circled in pen */
+.stats{background-image:repeating-linear-gradient(180deg,transparent 0 29px,#EEF2F5 29px 30px);background-position:0 18px}
+.stat-n{display:inline-block;padding:.15em .35em .2em;margin-left:-.35em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' preserveAspectRatio='none'%3E%3Cpath d='M30 12C80 0 170 4 190 30s-20 44-90 44S6 64 8 40 50 8 120 10' fill='none' stroke='%23E7A3A8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%}
+
+/* demo tabs as divider tabs */
+.dtab{padding:.6rem .9rem .55rem;border-radius:12px 12px 0 0;background:#F3EFE3;margin-bottom:-1px}
+.dtab-bar{display:none}
+.dtab[aria-selected="true"]{background:#F1F6E9}
+.dtab:nth-child(1)[aria-selected="true"]{background:#FBEFC2}.dtab:nth-child(2)[aria-selected="true"]{background:#E4F0F8}.dtab:nth-child(3)[aria-selected="true"]{background:#FCE9EA}
+.demo-tabs{gap:.4rem;margin-bottom:0}
+.demo-stage{border-radius:0 14px 14px 14px}
+
+/* problems: lab notebook entries */
+.prob-n::before{content:"Entry ";font-size:.75em}
+.prob-n{font-family:var(--hand)!important;color:var(--ink3)!important;font-size:1.5rem!important}
+
+/* faq: Q. in handwriting */
+.faq summary{padding-left:2.1rem}
+.faq summary::before{content:"Q.";position:absolute;left:0;top:50%;transform:translateY(-50%);font-family:var(--hand);font-size:1.5rem;color:#B54A3C}
+.faq details p::before{content:"A. ";font-family:var(--hand);font-size:1.3rem;color:var(--meadow-d)}
+.faq details{background:transparent}
+
+/* contact = torn-off note on the back cover */
+.contact-card{background-color:#FFFDF8;background-image:repeating-linear-gradient(180deg,transparent 0 31px,#E7EDF2 31px 32px);background-position:0 26px;border-radius:2px 2px 10px 10px;
+  clip-path:polygon(0 8px,4% 0,8% 8px,12% 0,16% 8px,20% 0,24% 8px,28% 0,32% 8px,36% 0,40% 8px,44% 0,48% 8px,52% 0,56% 8px,60% 0,64% 8px,68% 0,72% 8px,76% 0,80% 8px,84% 0,88% 8px,92% 0,96% 8px,100% 0,100% 100%,0 100%);padding-top:clamp(2.4rem,5vw,3.4rem)}
+.the-end{display:block;font-family:var(--hand);font-size:1.5rem;margin-bottom:.2rem;color:#fff}
+
+/* newsletter mock */
+.card>.nl{margin-top:1rem}
+.nl{background:#FBFAF7;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 14px 28px -22px rgba(60,50,30,.5);max-width:440px;align-self:center;width:100%}
+.nl-top{font-size:.78rem;color:var(--ink2);padding:.6rem .9rem;background:#fff;border-bottom:1px solid #F0EBDF}
+.nl-illo{display:block;width:100%;height:auto}
+.nl-body{padding:1.1rem 1.2rem .4rem;font-size:.86rem;line-height:1.6;color:#2E2D28;display:grid;gap:.6rem}
+.nl-h{font-family:Georgia,var(--serif);font-weight:700;font-size:1.45rem;line-height:1.15;color:#1F1F1C}
+.nl-steps{margin:0;padding:.7rem .9rem .7rem 2rem;background:#F1F4FB;border-radius:8px;display:grid;gap:.3rem}
+.nl-foot{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:.9rem;margin-top:.6rem;background:#2F4A9E;color:#DCE4F8;font-size:.72rem}
+.nl-icons{display:flex;gap:.6rem}.nl-icons i{width:14px;height:14px;border-radius:50%;background:#DCE4F8;opacity:.85}
+
+@media(max-width:520px){
+  .section.page{--ml:0px;width:calc(100% - 1rem);padding:2.4rem 1.1rem 2.4rem;background-image:repeating-linear-gradient(180deg,transparent 0 33px,#EEF2F5 33px 34px)}
+  .section.page::before{display:none}
+  .nav-links a:not(.nav-cta){display:none}
+  .stat-n{margin-left:-.2em}
+}
+@media(prefers-reduced-motion:reduce){.nav-links a:not(.nav-cta):hover{transform:none}}
+.prob-n{position:static!important;margin:-.4rem 0 -.2rem;line-height:1}
+.dpanel>*{min-width:0}
+@media(max-width:520px){.demo-stage{padding:1.1rem}.demo-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.dtab{font-size:.8rem;padding:.55rem .5rem}}
+.stats>*{min-width:0}
+@media(max-width:420px){.stat{padding:1.15rem .9rem}.stat-n{font-size:1.7rem}.stat-l{font-size:.78rem}.stats{width:calc(100% - 1.5rem)}}
+@keyframes nbIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 
 </style>
 </head>
@@ -410,6 +727,7 @@ h2 em{font-style:italic;color:var(--meadow-d)}
 <header class="hero" id="top">
   <img class="sky" src="sky.webp" alt="" width="2400" height="867" decoding="async" fetchpriority="high">
   <div class="hero-copy">
+    <p class="cover-label">Ken's marketing notebook <span>vol. 2026</span></p>
     <p class="hero-meta"><span>Head of Marketing</span><span>Philippines, UTC+8</span><span>At the firm since 2024</span></p>
     <h1>Marketing measured<br><em>at the sales call.</em></h1>
     <p class="hero-sub">Head of Marketing at a US-based remote staffing firm.<br>I build the pages, CRM, follow-up, and reporting that turn site visits into sales calls.</p>
@@ -428,7 +746,7 @@ h2 em{font-style:italic;color:var(--meadow-d)}
   <div class="marquee-track"><ul><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/hubspot/FF7A59" alt="" width="22" height="22">HubSpot</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/zapier/FF4A00" alt="" width="22" height="22">Zapier</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/make/6D00CC" alt="" width="22" height="22">Make.com</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/slack/4A154B" alt="" width="22" height="22">Slack</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/googleanalytics/E37400" alt="" width="22" height="22">GA4</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/googlesearchconsole/458CF5" alt="" width="22" height="22">Search Console</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/googleads/4285F4" alt="" width="22" height="22">Google Ads</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/wordpress/21759B" alt="" width="22" height="22">WordPress</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/elementor/92003B" alt="" width="22" height="22">Elementor</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/canva/00C4CC" alt="" width="22" height="22">Canva</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/github/181717" alt="" width="22" height="22">GitHub</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/anthropic/D4A27F" alt="" width="22" height="22">Claude API</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/openai/000000" alt="" width="22" height="22">ChatGPT</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/zoom/2D8CFF" alt="" width="22" height="22">Zoom</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/microsoftoffice/D83B01" alt="" width="22" height="22">MS Office</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="" width="22" height="22">LinkedIn</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/meta/0082FB" alt="" width="22" height="22">Meta Ads</li><li class="txt">SalesQL</li><li class="txt">ZoomInfo</li><li class="txt">JustCall</li><li class="txt">Qwoted</li><li class="txt">Featured.com</li><li class="txt">Mailjoy</li><li class="txt">Instantly</li><li class="txt">Ahrefs</li><li class="txt">Semrush</li><li class="txt">Granola</li><li class="txt">NotebookLM</li></ul><ul aria-hidden="true"><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/hubspot/FF7A59" alt="" width="22" height="22">HubSpot</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/zapier/FF4A00" alt="" width="22" height="22">Zapier</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/make/6D00CC" alt="" width="22" height="22">Make.com</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/slack/4A154B" alt="" width="22" height="22">Slack</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/googleanalytics/E37400" alt="" width="22" height="22">GA4</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/googlesearchconsole/458CF5" alt="" width="22" height="22">Search Console</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/googleads/4285F4" alt="" width="22" height="22">Google Ads</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/wordpress/21759B" alt="" width="22" height="22">WordPress</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/elementor/92003B" alt="" width="22" height="22">Elementor</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/canva/00C4CC" alt="" width="22" height="22">Canva</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/github/181717" alt="" width="22" height="22">GitHub</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/anthropic/D4A27F" alt="" width="22" height="22">Claude API</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/openai/000000" alt="" width="22" height="22">ChatGPT</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/zoom/2D8CFF" alt="" width="22" height="22">Zoom</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/microsoftoffice/D83B01" alt="" width="22" height="22">MS Office</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="" width="22" height="22">LinkedIn</li><li><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/meta/0082FB" alt="" width="22" height="22">Meta Ads</li><li class="txt">SalesQL</li><li class="txt">ZoomInfo</li><li class="txt">JustCall</li><li class="txt">Qwoted</li><li class="txt">Featured.com</li><li class="txt">Mailjoy</li><li class="txt">Instantly</li><li class="txt">Ahrefs</li><li class="txt">Semrush</li><li class="txt">Granola</li><li class="txt">NotebookLM</li></ul></div>
 </section>
 
-<section class="section race" aria-labelledby="race-h" data-anim>
+<section class="section race page" data-page="p. 01" aria-labelledby="race-h" data-anim>
   <p class="hand">the headline number</p>
   <h2 id="race-h">Marketing now sources <em>38% of discovery calls.</em></h2>
   <p class="lede">Up from 6% the quarter before.<br>The lift came from the whole path working together: pages, forms, qualification, and follow-up.</p>
@@ -438,7 +756,7 @@ h2 em{font-style:italic;color:var(--meadow-d)}
   </div>
 </section>
 
-<section class="section demo" aria-labelledby="demo-h">
+<section class="section demo page" data-page="p. 02" aria-labelledby="demo-h">
   <p class="hand">how it works</p>
   <h2 id="demo-h">From a messy funnel <em>to a booked call.</em></h2>
   <div class="demo-tabs" role="tablist" aria-label="How the system works">
@@ -460,7 +778,7 @@ h2 em{font-style:italic;color:var(--meadow-d)}
     </div>
     <div role="tabpanel" id="p-path" aria-labelledby="t-path" class="dpanel" hidden>
       <div class="dcopy"><h3>A path that qualifies as it goes</h3><p>Each step does one job:</p><p>capture intent, filter out job applicants, and get the right buyers onto the right call.</p></div>
-      <ol class="dmock mock-path" aria-label="Website-to-call path">
+      <ol class="dmock mock-path">
         <li><strong>Visit</strong>Pages realigned to new positioning</li>
         <li><strong>Start Hiring form</strong>Annual revenue required, mapped to HubSpot</li>
         <li><strong>Qualification</strong>Calendly questions filter out job applicants</li>
@@ -482,7 +800,7 @@ h2 em{font-style:italic;color:var(--meadow-d)}
   </div>
 </section>
 
-<section id="about" class="section about" aria-labelledby="about-h">
+<section id="about" class="section about page" data-page="p. 03" aria-labelledby="about-h">
   <p class="hand">about me</p>
   <h2 id="about-h">Behind the systems, a real person.</h2>
   <div class="about-grid">
@@ -492,9 +810,9 @@ h2 em{font-style:italic;color:var(--meadow-d)}
       <ul class="letter-list"><li>the pages they land on</li><li>the forms they fill in</li><li>the CRM that routes each lead</li><li>the follow-up that gets them to book</li></ul>
       <p>Before marketing, I spent a year in sales and client success at the same firm. I closed $120K+ in new business at a 50% close rate, so I measure marketing at the sales call, not the click.</p>
       <p>My background is in psychology. I care about why people make decisions, and I build marketing around where buyers actually are.</p>
-      <p>I lead marketing on a small team, working with a content manager and reporting to leadership.</p>
+      <p>I run marketing day to day on a small team, working with a content manager and reporting to our VP of Marketing.</p>
       <div class="fit"><p class="fit-h">Where I fit best</p><ul><li>Marketing operations and CRM</li><li>Conversion and lifecycle marketing</li><li>SEO content</li></ul></div>
-      <p class="open-note">I'm early in my career, and I know I still have a lot to learn. I only found a mentor this July, and learning under someone more experienced has changed how fast I grow. That's what I'm looking for next: a team where I can keep learning, even if it means a junior role.</p>
+      <p class="open-note">I'm early in my career, and I learned most of my marketing by doing it, without a marketing mentor. That changed when we brought in a VP of Marketing. Learning from someone more experienced has sped up how fast I grow, and it's what I want more of: a team where I can keep learning, even if it means a junior role.</p>
       <p class="sign">Still learning, still building. <span>Ken</span></p>
       <svg class="seal" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <path d="M40 3c5 0 7 4 11 5s9-1 12 3 1 8 3 12 6 6 6 11-4 7-5 11 1 9-3 12-8 1-12 3-6 6-11 6-7-4-11-5-9 1-12-3-1-8-3-12-6-6-6-11 4-7 5-11-1-9 3-12 8-1 12-3 6-6 11-6z" fill="#B54A3C"/>
@@ -504,134 +822,261 @@ h2 em{font-style:italic;color:var(--meadow-d)}
     <div class="about-side">
       <figure class="polaroid"><span class="tape tape-butter" style="--r:-4deg" aria-hidden="true"></span><img src="photo.jpg" loading="lazy" decoding="async" alt="Ken Sanico" width="800" height="1000" onerror="this.style.visibility='hidden'"><figcaption>hi, I'm Ken</figcaption></figure>
       <div class="sticky sticky-a"><h3>Education</h3><p>BA Psychology, UP Visayas. Cum Laude, 2024. Licensed Psychometrician.</p></div>
-      <div class="sticky sticky-b"><h3>How I work</h3><p>I tie each project to one number before I build it, and I report that number when it misses too.</p></div>
+      <div class="sticky sticky-b"><h3>How I work</h3><p>Measure first, then fix. Most of my projects start by finding where the numbers were wrong.</p></div>
     </div>
   </div>
 </section>
 
-<section id="work" class="section" aria-labelledby="work-h">
+<section id="work" class="section page" data-page="p. 04" aria-labelledby="work-h">
   <p class="hand">selected work</p>
   <h2 id="work-h">Things I've built and shipped.</h2>
-  <div class="filters" role="group" aria-label="Filter work by category">
-    <button class="fpill active" data-filter="all" aria-pressed="true">All <span id="workCount"></span></button>
-    <button class="fpill" data-filter="martech" aria-pressed="false">MarTech &amp; Systems</button>
-    <button class="fpill" data-filter="web" aria-pressed="false">Web &amp; SEO</button>
-    <button class="fpill" data-filter="campaigns" aria-pressed="false">Campaigns</button>
-    <button class="fpill" data-filter="content" aria-pressed="false">Content &amp; PR</button>
-  </div>
+  <div class="nb-cover" id="workCover" hidden><div class="nb-book"><div class="nb-rings" aria-hidden="true"></div><div class="nb-face"><p class="nb-label">Selected work</p><p class="nb-sub">30 projects across 5 categories</p><button type="button" class="btn btn-ink" id="nbOpen">Open the notebook</button><p class="nb-hint">or jump straight to a tab</p></div></div><ul class="nb-tabs"><li><button type="button" class="nb-tab nb-meadow" data-open="conv"><span>Conversion &amp; Lifecycle</span><b>7</b></button></li><li><button type="button" class="nb-tab nb-sky" data-open="ops"><span>Marketing Ops &amp; CRM</span><b>4</b></button></li><li><button type="button" class="nb-tab nb-butter" data-open="web"><span>Web &amp; SEO</span><b>9</b></button></li><li><button type="button" class="nb-tab nb-petal" data-open="brand"><span>Content &amp; Brand</span><b>6</b></button></li><li><button type="button" class="nb-tab nb-meadow" data-open="out"><span>Outbound &amp; Paid</span><b>4</b></button></li></ul></div><div id="workBody"><div class="nb-close-wrap"><button type="button" class="nb-close" id="nbClose" aria-controls="workBody" aria-expanded="true"><span aria-hidden="true">&#10005;</span> Close notebook</button></div><div class="wtabs" role="tablist" aria-label="Work categories"><button class="wtab active" role="tab" aria-selected="true" data-main="all">Highlights</button><button class="wtab" role="tab" aria-selected="false" data-main="conv">Conversion &amp; Lifecycle <span>7</span></button><button class="wtab" role="tab" aria-selected="false" data-main="ops">Marketing Ops &amp; CRM <span>4</span></button><button class="wtab" role="tab" aria-selected="false" data-main="web">Web &amp; SEO <span>9</span></button><button class="wtab" role="tab" aria-selected="false" data-main="brand">Content &amp; Brand <span>6</span></button><button class="wtab" role="tab" aria-selected="false" data-main="out">Outbound &amp; Paid <span>4</span></button></div><div class="wsubs-wrap"><div class="wsubs" data-main="conv" hidden role="group" aria-label="Filter Conversion &amp; Lifecycle"><button class="wsub active" data-sub="all">All</button><button class="wsub" data-sub="website-to-call">Website to call <span>1</span></button><button class="wsub" data-sub="email--sms">Email &amp; SMS <span>2</span></button><button class="wsub" data-sub="reengagement">Reengagement <span>2</span></button><button class="wsub" data-sub="lead-magnets">Lead magnets <span>2</span></button></div><div class="wsubs" data-main="ops" hidden role="group" aria-label="Filter Marketing Ops &amp; CRM"><button class="wsub active" data-sub="all">All</button><button class="wsub" data-sub="crm">CRM <span>1</span></button><button class="wsub" data-sub="reporting">Reporting <span>2</span></button><button class="wsub" data-sub="automation">Automation <span>1</span></button></div><div class="wsubs" data-main="web" hidden role="group" aria-label="Filter Web &amp; SEO"><button class="wsub active" data-sub="all">All</button><button class="wsub" data-sub="website-builds">Website builds <span>4</span></button><button class="wsub" data-sub="seo">SEO <span>3</span></button><button class="wsub" data-sub="templates">Templates <span>2</span></button></div><div class="wsubs" data-main="brand" hidden role="group" aria-label="Filter Content &amp; Brand"><button class="wsub active" data-sub="all">All</button><button class="wsub" data-sub="blog-posts">Blog posts <span>1</span></button><button class="wsub" data-sub="brand-design">Brand design <span>1</span></button><button class="wsub" data-sub="email-design">Email design <span>1</span></button><button class="wsub" data-sub="pr--partnerships">PR &amp; partnerships <span>2</span></button><button class="wsub" data-sub="social">Social <span>1</span></button></div><div class="wsubs" data-main="out" hidden role="group" aria-label="Filter Outbound &amp; Paid"><button class="wsub active" data-sub="all">All</button><button class="wsub" data-sub="outbound">Outbound <span>3</span></button><button class="wsub" data-sub="paid-ads">Paid ads <span>1</span></button></div></div><p class="whint" id="whint">Recent highlights. Pick a category to see everything, including earlier work.</p><section class="wgroup" data-main="conv" aria-label="Conversion &amp; Lifecycle">
+  <header class="wgroup-head"><div><h3 class="wgroup-title">Conversion &amp; Lifecycle</h3><p class="wgroup-desc">Getting visitors and old leads to book a call</p></div><button type="button" class="wmore" data-goto="conv">See all 7 projects &rarr;</button></header>
   <div class="grid">
-<article class="card card-wide" data-category="campaigns">
+<article class="card card-wide" data-main="conv" data-sub="website-to-call">
   <span class="tape tape-meadow" style="--r:3deg" aria-hidden="true"></span><span class="flag">★ flagship</span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h6a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h6"/></svg><p class="card-tag">Conversion</p></div>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h6a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h6"/></svg><p class="card-tag">Website to call</p></div>
   <h3>Website-to-Call Rebuild</h3>
   <div class="card-body"><ul class="card-list"><li>Start Hiring form now asks for annual revenue, mapped to HubSpot company records</li><li>Rebuilt inbound email and SMS sequences</li><li>Added a 15-minute intro call path for medium-intent leads</li><li>Calendly questions now filter out job applicants</li><li>After booking, an 8-touch confirmation, reminder, and no-show sequence</li></ul></div>
   <div class="result"><p>Marketing&#x27;s share of discovery calls: 6% in Q2, 38% in Q3</p><p>Marketing-sourced calls grew 5x quarter over quarter</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>HubSpot Forms</li><li>Lead Qualification</li><li>Email + SMS Sequences</li><li>Calendly</li><li>CRO</li></ul>
+  <ul class="pills"><li>HubSpot Forms</li><li>Lead Qualification</li><li>Email + SMS Sequences</li><li>Calendly</li><li>CRO</li></ul>
 </article>
-<article class="card card-wide" data-category="web">
-  <span class="tape tape-butter" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><p class="card-tag">Website</p></div>
-  <h3>Full Website Rebuild</h3>
-  <div class="card-body"><ul class="card-list"><li>Redesigned and rebuilt every page on the site around new positioning</li><li>Includes the homepage, pricing, How It Works, Start Hiring, and 8 industry pages</li><li>Added server-side caching to speed up load times</li><li>Relaunched in May 2026</li></ul></div>
-  <div class="shots two"><img loading="lazy" decoding="async" src="sc11.webp" alt="Redesigned homepage hero" width="944" height="655"><img loading="lazy" decoding="async" src="sc10.webp" alt="GA4 daily page views, January to October 2026, with the May 2026 relaunch highlighted" width="1774" height="768"></div><div class="result"><p>PageSpeed: 70 to 92</p><p>Daily page views moved to a higher baseline from June onward</p><p>The new site became the base for the blog posts and campaigns that followed</p></div>
+<article class="card card-wide" data-main="conv" data-sub="email--sms">
+  <span class="tape tape-meadow" style="--r:3deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/></svg><p class="card-tag">Email &amp; SMS</p></div>
+  <h3>Conversion Strategy and Nurture Rewrite</h3>
+  <div class="card-body"><ul class="card-list"><li>Wrote the full strategy: diagnosis, email and SMS copy, and the research appendix</li><li>Found that qualified-lead-to-call conversion holds near 78% at normal volume and breaks only under heavy volume, so the fix is speed and capacity, not persuasion</li><li>Found the traffic-to-lead rate was diluted by visitors outside buyer markets, and proposed measuring it on the US, UK, Canada, and Australia</li><li>Rewrote the 4-email inbound sequence and two SMS sequences</li><li>Built a button and heading system from conversion and accessibility research</li></ul></div>
+  <div class="result"><p>Part of the system behind marketing reaching 38% of discovery calls in Q3</p><p>Email 1: 54.7% open rate, 21.2% click rate</p><p>Rewrote Email 2 after its numbers showed it was where leads dropped off</p></div>
+  <div class="playbook"><div class="pb-panel">
+  <p class="pb-h">Inbound email sequence results</p>
+  <div class="pb-row"><p class="pb-name">Email 1<span>Sent instantly</span></p>
+  <div class="pb-bars"><span class="pb-bar o" style="width:54.7%"><i>54.7% open</i></span><span class="pb-bar c" style="width:21.2%"><i>21.2% click</i></span></div></div><div class="pb-row drop"><p class="pb-name">Email 2<span>Day 3</span></p>
+  <div class="pb-bars"><span class="pb-bar o" style="width:41.2%"><i>41.2% open</i></span><span class="pb-bar c" style="width:4.7%"><i>4.7% click</i></span></div></div><div class="pb-row"><p class="pb-name">Email 3<span>Day 5</span></p>
+  <div class="pb-bars"><span class="pb-bar o" style="width:46.1%"><i>46.1% open</i></span><span class="pb-bar c" style="width:10.5%"><i>10.5% click</i></span></div></div><div class="pb-row"><p class="pb-name">Email 4<span>Day 7</span></p>
+  <div class="pb-bars"><span class="pb-bar o" style="width:40.6%"><i>40.6% open</i></span><span class="pb-bar c" style="width:13.0%"><i>13.0% click</i></span></div></div>
+  <p class="pb-note">Email 1 lands a 21% click rate. Email 2 is the drop-off: it asked new leads to go follow social accounts, so the rewrite leads with one client story and one call ask.</p>
+</div><div class="pb-panel">
+  <p class="pb-h">SMS follow-up, two sequences</p>
+  <p class="pb-sub">After a website inquiry</p><ol class="pb-time"><li><b>5 min</b><span>Text 1</span></li><li><b>2 hrs</b><span>Profiles offer</span></li><li><b>1 day</b><span>Text 2</span></li><li><b>2 days</b><span>Close the loop</span></li></ol>
+  <p class="pb-sub">After a resource download</p><ol class="pb-time"><li><b>Instant</b><span>Text 1</span></li><li><b>1 day</b><span>Text 2</span></li><li><b>2 days</b><span>Close the loop</span></li></ol>
+  <p class="pb-note">Kept email first: twice, leads had already booked a call by the time the first text went out.</p>
+</div><div class="pb-panel">
+  <p class="pb-h">Button system</p>
+  <ul class="pb-btns"><li><span class="pb-btn" style="background:#123044;color:#FFFFFF">Book a call</span><span class="pb-btn-k"><b>Primary</b>Navy, white text, 15:1</span></li><li><span class="pb-btn" style="background:#2BB6A0;color:#123044">See how it works</span><span class="pb-btn-k"><b>Secondary</b>Teal fill, navy text</span></li><li><span class="pb-btn" style="background:#F5C842;color:#123044">Start hiring</span><span class="pb-btn-k"><b>Dark sections only</b>Yellow, 9:1 on navy</span></li></ul>
+  <p class="pb-note">Contrast wins clicks, not color. One color is reserved for the main action, and only one primary button per view.</p>
+</div><div class="pb-panel">
+  <p class="pb-h">Heading rules</p>
+  <ul class="pb-rules"><li>The first two words carry the meaning</li><li>Lead with the outcome, not a pun</li><li>Match the heading to why the visitor came</li><li>Retention leads, price never does</li></ul>
+  <p class="pb-note">Backed by research from Nielsen Norman Group, CXL, and WCAG 2.1, cited in the strategy's appendix.</p>
+</div></div>
+  <ul class="pills"><li>CRO</li><li>Email Copy</li><li>SMS Copy</li><li>HubSpot Workflows</li><li>UX Research</li><li>Accessibility</li></ul>
+</article>
+<article class="card" data-main="conv" data-sub="email--sms">
+  <span class="tape tape-meadow" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><p class="card-tag">Email &amp; SMS</p></div>
+  <h3>Instant SMS for Urgent Ad Leads</h3>
+  <div class="card-body"><ul class="card-list"><li>Built for Meta ad leads who flag their hiring need as urgent</li><li>Text 1 fires instantly and proposes a specific time, not a booking link</li><li>Text 2 asks &quot;morning or afternoon?&quot;, so a reply takes one word</li><li>Text 3 closes the loop without pressure</li><li>Leads who go quiet move to long-term nurture automatically</li></ul></div>
+  <div class="result"><p>Live in HubSpot: the first text goes out as soon as an urgent lead comes in</p></div>
+  <div class="phone" role="group" aria-label="The three texts, in order">
+  <div class="ph-top"><span class="ph-dot"></span>Urgent ad lead comes in</div>
+  <p class="ph-when">Instantly</p><div class="sms-bubble">Hi <span class="merge">First name</span>, Ken here from <span class="redact" role="img" aria-label="company name hidden"></span>. I saw <span class="merge">Company</span> requested info about hiring and marked this as urgent.<br><br>Before we release profiles, we align on scope and budget so we build this correctly.<br><br>Does 9:30 EST tomorrow work for a quick 15 minute call?<br><br>(You can reply STOP anytime.)</div>
+  <p class="ph-when">1 day later</p><div class="sms-bubble">Hi <span class="merge">First name</span>, just circling back on <span class="merge">Company</span>'s hiring request.<br><br>If this role is still active in the next 30 days, we should align before sending profiles.<br><br>I can hold a 15 minute slot in the next day or two.<br><br>Morning or afternoon work better?</div>
+  <p class="ph-when">Final text</p><div class="sms-bubble">Last note from me regarding <span class="merge">Company</span>'s hiring request.<br><br>If the role is still urgent, we should align before sending candidates to avoid mismatches.<br><br>If timing shifted, no problem. Just let me know and I'll close the loop.</div>
+  <div class="ph-end">No reply? Moves to long-term nurture automatically</div>
+</div>
+  <ul class="pills"><li>SMS Copy</li><li>HubSpot Workflows</li><li>Meta Ads</li><li>Speed to Lead</li></ul>
+</article>
+<article class="card card-wide" data-main="conv" data-sub="reengagement">
+  <span class="tape tape-meadow" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg><p class="card-tag">Reengagement</p></div>
+  <h3>Webinar Reengagement Campaign</h3>
+  <div class="card-body"><ul class="card-list"><li>Brought back everyone from a founder webinar run six months earlier</li><li>Split them into 4 segments, each with its own sender, channel, and message</li><li>Wrote the emails and LinkedIn notes in each sender&#x27;s own voice</li><li>Drafted a community post for the CEO, finalized with leadership</li><li>Matched every LinkedIn note to the contact&#x27;s survey answer</li></ul></div>
+  <div class="result"><p>Launched September 2026 across email, LinkedIn, and WhatsApp</p><p>Attendees, after the first email: 31.8% of companies engaged</p><p>24.3% open rate, 3.3% click rate, 0% unsubscribes</p><p>0.4% bounce on a list last emailed six months earlier</p><p>Paused-account emails go out from the secondary sending domain, protecting the main one</p></div>
+  <div class="playbook"><div class="pb-panel cm-wide"><p class="pb-h">4 segments, each with its own sender and message</p><div class="cm-row"><div><p class="cm-seg">Paused accounts</p><p class="cm-angle">Picks up the conversation where it paused</p></div><p class="cm-from"><span>From</span>Hiring partner</p><div class="cm-chs"><span class="cm-ch" style="background:#C9DFEE">Email</span><p class="cm-t">3 emails</p></div></div><div class="cm-row"><div><p class="cm-seg">Webinar attendees</p><p class="cm-angle">A public change of mind, then the people angle</p></div><p class="cm-from"><span>From</span>CEO</p><div class="cm-chs"><span class="cm-ch" style="background:#C9DFEE">Email</span><span class="cm-ch" style="background:#BFDB9F">LinkedIn</span><p class="cm-t">3 emails + a LinkedIn note</p></div></div><div class="cm-row"><div><p class="cm-seg">Registered, did not attend</p><p class="cm-angle">Same story, no pressure to have watched</p></div><p class="cm-from"><span>From</span>CEO</p><div class="cm-chs"><span class="cm-ch" style="background:#C9DFEE">Email</span><p class="cm-t">1 re-entry email</p></div></div><div class="cm-row"><div><p class="cm-seg">Community group</p><p class="cm-angle">Opens a conversation, no ask</p></div><p class="cm-from"><span>From</span>CEO</p><div class="cm-chs"><span class="cm-ch" style="background:#F6DC8A">WhatsApp</span><p class="cm-t">1 group post</p></div></div></div><div class="pb-panel"><p class="pb-h">3-week rollout</p><ol class="pb-time"><li><b>Sep 23</b><span>Community post</span></li><li><b>Sep 29</b><span>Email 1 to every segment + LinkedIn notes</span></li><li><b>Oct 6</b><span>Email 2</span></li><li><b>Oct 13</b><span>Email 3, then close the loop</span></li></ol>
+<p class="pb-note">Emails go out at 9 AM in each lead's own time zone.</p></div><div class="pb-panel"><p class="pb-h">LinkedIn notes matched to each survey answer</p>
+<div class="split-bar"><span style="width:76%;background:#7FAE57"></span><span style="width:16%;background:#BFDB9F"></span><span style="width:8%;background:#E6E0D0"></span></div><ul class="cm-quotes"><li><i style="background:#7FAE57"></i><div><b>Actively searching to buy · 76%</b><span>"Looks like you're deep in the search."</span></div></li><li><i style="background:#BFDB9F"></i><div><b>Searching a little · 16%</b><span>"Curious what pulled you in."</span></div></li><li><i style="background:#E6E0D0"></i><div><b>Not searching · 8%</b><span>"Good to connect with people building something. No pitch."</span></div></li></ul>
+<p class="pb-note">Most attendees were still searching, so the last email asks them to follow along, not book a call.</p></div></div>
+  <ul class="pills"><li>Segmentation</li><li>Email Copy</li><li>LinkedIn</li><li>WhatsApp</li><li>Executive Ghostwriting</li><li>HubSpot Sequences</li></ul>
+</article>
+<article class="card card-wide" data-main="conv" data-sub="reengagement">
+  <span class="tape tape-meadow" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p class="card-tag">Reengagement</p></div>
+  <h3>Dormant Lead Reengagement</h3>
+  <div class="card-body"><ul class="card-list"><li>Audited 411 dormant leads</li><li>Track 1: manual outreach for no-shows and cancelled calls</li><li>Track 2: 4 touches for the wider pool, alternating email and SMS, sent in local time</li><li>Email 1 offers sample profiles instead of a &quot;just checking in&quot;</li><li>SMS 1 makes the next step a one-word reply</li><li>Email 2 answers the retention question buyers ask when comparing offshore options</li><li>SMS 2 closes the loop politely, so the door stays open</li></ul></div>
+  <div class="result"><p>269 contacts across 260 companies</p><p>36.8% open rate and 7.81% click rate across the sequence</p><p>97 companies engaged (37.3%)</p><p>0% unsubscribes, 2.2% bounce</p><p>1 discovery call booked from a lead that had gone cold</p></div>
+  <div class="emails seq" role="group" aria-label="The four touches in the sequence, in order"><figure class="email">
+  <div class="email-top"><span class="email-step">1 · Email, Day 1</span><span class="email-ver">Sent from Ken</span></div>
+  <p class="email-subj">A few Filipino talent profiles</p>
+  <div class="email-body"><p>Hi <span class="merge">First name</span>,</p><p>Ken here from <span class="redact" role="img" aria-label="company name hidden"></span>. You looked into hiring Filipino remote talent with us at some point, and we never got the chance to connect.</p><p>Rather than just checking in, I thought these <span class="fake-link">sample profiles</span> might be useful if hiring is on your radar again.</p><p>They will give you a better feel for the caliber and range of people we place, even if you are only exploring right now.</p><p>If anything there looks relevant, open to a 20 minute call to talk through what you may need?</p></div>
+  <figcaption class="email-stats"><span><b>269</b> sends</span><span><b>27%</b> opens</span></figcaption>
+</figure><figure class="sms">
+  <div class="email-top"><span class="email-step">2 · SMS, between emails</span><span class="email-ver">Text message</span></div>
+  <div class="sms-bubble">Hi <span class="merge">First name</span>, Ken from <span class="redact" role="img" aria-label="company name hidden"></span>. You reached out to us before about hiring Filipino remote talent. If it helps, I can send a few sample profiles first. Just reply profiles. If you'd rather talk it through, here's my calendar: <span class="redact redact-long" role="img" aria-label="calendar link hidden"></span></div>
+</figure><figure class="email">
+  <div class="email-top"><span class="email-step">3 · Email, Day 6</span><span class="email-ver">Threaded reply</span></div>
+  <p class="email-subj"><span class="email-re">Re:</span> A few Filipino talent profiles</p>
+  <div class="email-body"><p>Hi <span class="merge">First name</span>,</p><p>Wanted to add something that may be useful if you are comparing offshore staffing options.</p><p>Finding someone capable is only part of the equation. The bigger test is whether that person is still engaged and working well with your team months later.</p><p>That is where <span class="redact" role="img" aria-label="company name hidden"></span> stays involved. Everyone we place gets ongoing coaching, community, and direct support for as long as the engagement continues. Your team still directs the work, priorities, KPIs, and their growth in the role.</p><p>Across <span class="redact redact-short" role="img" aria-label="number hidden"></span> placements, our average retention runs past 12 months. Clients also regularly come back after a strong first hire.</p><p>If you want to explore the roles we support before talking, you can browse here: <span class="redact redact-long" role="img" aria-label="link hidden"></span></p><p>If hiring is becoming relevant again, open to a 20 minute conversation?</p></div>
+  <figcaption class="email-stats"><span><b>261</b> sends</span><span><b>27%</b> opens</span></figcaption>
+</figure><figure class="sms">
+  <div class="email-top"><span class="email-step">4 · SMS, final touch</span><span class="email-ver">Text message</span></div>
+  <div class="sms-bubble">Hi <span class="merge">First name</span>, I will leave it here after this. If remote hiring becomes relevant again, reply anytime. Happy to help you think through the kind of person who would actually fit before you start searching.</div>
+</figure></div>
+  <ul class="pills"><li>HubSpot Sequences</li><li>Email Copy</li><li>SMS</li><li>Segmentation</li><li>Reactivation</li></ul>
+</article>
+<article class="card is-earlier" data-main="conv" data-sub="lead-magnets">
+  <span class="tape tape-meadow" style="--r:-2.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><p class="card-tag">Lead magnets</p><span class="early-badge">Earlier work</span></div>
+  <h3>AI Job Description Generator</h3>
+  <div class="card-body"><ul class="card-list"><li>Built on the Claude API</li><li>Hiring managers fill in 5 fields</li><li>Returns a Tour of Duty-format job description</li></ul></div>
+  <div class="shots"><img loading="lazy" decoding="async" src="sc3.webp" alt="AI Job Description Generator built with Claude API" width="1200" height="800"></div><div class="result"><p>Free, no sign-up, with a Calendly CTA at the end</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>WordPress</li><li>Positioning</li><li>Page Speed</li><li>Server Caching</li><li>GA4</li></ul>
+  <ul class="pills"><li>Claude API</li><li>WordPress</li><li>JSON-LD</li><li>HTML/CSS</li></ul>
 </article>
-<article class="card card-wide" data-category="martech">
-  <span class="tape tape-sky" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><p class="card-tag">Analytics</p></div>
+<article class="card is-earlier" data-main="conv" data-sub="lead-magnets">
+  <span class="tape tape-meadow" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg><p class="card-tag">Lead magnets</p><span class="early-badge">Earlier work</span></div>
+  <h3>Ecommerce JD Kit Landing Page</h3>
+  <div class="card-body"><ul class="card-list"><li>Hero, comparison table, and stage-based value sections</li><li>Email capture connected to the CRM</li></ul></div>
+  <div class="shots"><img loading="lazy" decoding="async" src="sc4.webp" alt="Ecommerce JD Kit landing page" width="1200" height="800"></div><div class="result"><p>Downloads enroll in a HubSpot nurture that leads to a discovery call</p></div>
+  
+  <ul class="pills"><li>WordPress</li><li>Elementor</li><li>HubSpot Forms</li><li>HTML/CSS</li></ul>
+</article>
+  </div>
+</section>
+<section class="wgroup" data-main="ops" aria-label="Marketing Ops &amp; CRM">
+  <header class="wgroup-head"><div><h3 class="wgroup-title">Marketing Ops &amp; CRM</h3><p class="wgroup-desc">The CRM, reporting, and automation underneath</p></div><button type="button" class="wmore" data-goto="ops">See all 4 projects &rarr;</button></header>
+  <div class="grid">
+<article class="card card-wide" data-main="ops" data-sub="reporting">
+  <span class="tape tape-sky" style="--r:3deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><p class="card-tag">Reporting</p></div>
   <h3>Funnel Reporting and Attribution Rebuild</h3>
   <div class="card-body"><ul class="card-list"><li>Found funnel logic that skipped MQL stages</li><li>Found companies with several contacts counted more than once</li><li>Rebuilt January to July data from HubSpot, Google Calendar, the legacy web app, and sales trackers</li><li>Separated new leads from reactivations and rehires</li><li>Dashboard refreshes daily, with source tagging still checked by a person</li></ul></div>
   <div class="result"><p>Marketing numbers now hold up when Sales and leadership check them</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>HubSpot</li><li>Apps Script</li><li>Google Sheets</li><li>Cohort Reporting</li><li>Attribution</li></ul>
+  <ul class="pills"><li>HubSpot</li><li>Apps Script</li><li>Google Sheets</li><li>Cohort Reporting</li><li>Attribution</li></ul>
 </article>
-<article class="card" data-category="martech">
-  <span class="tape tape-sky" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><p class="card-tag">AI + CRM</p></div>
-  <h3>Discovery Call Archive</h3>
-  <div class="card-body"><ul class="card-list"><li>Collects discovery calls from five tools</li><li>Matches each call to its HubSpot record</li><li>Adds structured notes to contacts, companies, and open deals</li><li>Feeds a NotebookLM base the team can search for customer language and objections</li></ul></div>
-  <div class="result"><p>300+ calls matched to CRM records so far</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Granola</li><li>HubSpot</li><li>NotebookLM</li><li>Claude</li><li>Workflow Design</li></ul>
-</article>
-<article class="card" data-category="martech">
-  <span class="tape tape-sky" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><p class="card-tag">CRM Architecture</p></div>
+<article class="card" data-main="ops" data-sub="crm">
+  <span class="tape tape-sky" style="--r:-3deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><p class="card-tag">CRM</p></div>
   <h3>HubSpot Consolidation</h3>
   <div class="card-body"><ul class="card-list"><li>Phased implementation plan</li><li>Lifecycle stage definitions and source governance</li><li>Do Not Contact segments shared by Sales and Marketing</li><li>Gmail backfill automation that pulls past conversations into HubSpot</li></ul></div>
   <div class="result"><p>~200 historical records created by the backfill</p><p>1,950 cold leads cleaned</p><p>Caught a faulty AI bulk edit and reverted 200+ company records</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>HubSpot</li><li>Apps Script</li><li>Data Governance</li><li>Lifecycle Mapping</li></ul>
+  <ul class="pills"><li>HubSpot</li><li>Apps Script</li><li>Data Governance</li><li>Lifecycle Mapping</li></ul>
 </article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:-2.5deg" aria-hidden="true"></span>
+<article class="card" data-main="ops" data-sub="automation">
+  <span class="tape tape-sky" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><p class="card-tag">Automation</p></div>
+  <h3>Discovery Call Archive</h3>
+  <div class="card-body"><ul class="card-list"><li>Collects discovery calls from five tools</li><li>Matches each call to its HubSpot record</li><li>Adds structured notes to contacts, companies, and open deals</li><li>Feeds a NotebookLM base the team can search for customer language and objections</li></ul></div>
+  <div class="result"><p>300+ calls matched to CRM records so far</p></div>
+  
+  <ul class="pills"><li>Granola</li><li>HubSpot</li><li>NotebookLM</li><li>Claude</li><li>Workflow Design</li></ul>
+</article>
+<article class="card is-earlier" data-main="ops" data-sub="reporting">
+  <span class="tape tape-sky" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg><p class="card-tag">Reporting</p><span class="early-badge">Earlier work</span></div>
+  <h3>GTM Stack and Weekly Reporting</h3>
+  <div class="card-body"><ul class="card-list"><li>Set up when the company had no CRM, sequences, or reporting</li><li>HubSpot CRM and Apollo outbound sequences</li><li>Buyer intent alerts via Zapier, plus Clay enrichment</li><li>Apps Script KPI tracker pulling from HubSpot, Search Console, and Pipeline CRM</li></ul></div>
+  <div class="result"><p>A weekly performance brief reaches the team inbox every Monday, with no manual work</p></div>
+  
+  <ul class="pills"><li>HubSpot</li><li>Apollo</li><li>Apps Script</li><li>Zapier</li><li>Clay</li><li>Pipeline CRM</li></ul>
+</article>
+  </div>
+</section>
+<section class="wgroup" data-main="web" aria-label="Web &amp; SEO">
+  <header class="wgroup-head"><div><h3 class="wgroup-title">Web &amp; SEO</h3><p class="wgroup-desc">The site, the pages, and how they rank</p></div><button type="button" class="wmore" data-goto="web">See all 9 projects &rarr;</button></header>
+  <div class="grid">
+<article class="card card-wide" data-main="web" data-sub="website-builds">
+  <span class="tape tape-butter" style="--r:1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><p class="card-tag">Website builds</p></div>
+  <h3>Full Website Rebuild</h3>
+  <div class="card-body"><ul class="card-list"><li>Redesigned and rebuilt every page on the site around new positioning</li><li>Includes the homepage, pricing, How It Works, Start Hiring, and 8 industry pages</li><li>Added server-side caching to speed up load times</li><li>Relaunched in May 2026</li></ul></div>
+  <div class="shots two"><img loading="lazy" decoding="async" src="sc11.webp" alt="Redesigned homepage hero" width="944" height="655"><img loading="lazy" decoding="async" src="sc10.webp" alt="GA4 daily page views, January to October 2026, with the May 2026 relaunch highlighted" width="1774" height="768"></div><div class="result"><p>PageSpeed: 70 to 92</p><p>Daily page views moved to a higher baseline from June onward</p><p>The new site became the base for the blog posts and campaigns that followed</p></div>
+  
+  <ul class="pills"><li>WordPress</li><li>Positioning</li><li>Page Speed</li><li>Server Caching</li><li>GA4</li></ul>
+</article>
+<article class="card" data-main="web" data-sub="seo">
+  <span class="tape tape-butter" style="--r:3deg" aria-hidden="true"></span>
   <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><p class="card-tag">SEO</p></div>
   <h3>SEO Content System and Technical Cleanup</h3>
   <div class="card-body"><ul class="card-list"><li>Keyword-to-page plan</li><li>Human-first content SOP so AI-assisted writing doesn&#x27;t go generic</li><li>Content bloat audit</li><li>Fixed duplicate FAQ schema that was blocking indexing</li><li>Cleaned up sitemaps and redirects</li></ul></div>
   <div class="result"><p>35 of 47 target pages shipped by June 2026</p><p>49 low-value pages deindexed</p><p>Site health: Ahrefs 94, Semrush 76 to 82 (Aug 2026)</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>Ahrefs</li><li>Semrush</li><li>Search Console</li><li>Schema</li><li>Content SOPs</li></ul>
+  <ul class="pills"><li>Ahrefs</li><li>Semrush</li><li>Search Console</li><li>Schema</li><li>Content SOPs</li></ul>
 </article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p class="card-tag">Web Infrastructure</p></div>
+<article class="card" data-main="web" data-sub="templates">
+  <span class="tape tape-butter" style="--r:3deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p class="card-tag">Templates</p></div>
   <h3>Role Page System</h3>
   <div class="card-body"><ul class="card-list"><li>A custom post type for role pages</li><li>ACF fields for every role attribute</li><li>One standard layout</li><li>An SOP so anyone on the team can publish a role page by filling in a form</li></ul></div>
   <div class="result"><p>First version delivered ahead of schedule</p><p>Now being extended to parent role, category, and industry pages</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>WordPress</li><li>CPT UI</li><li>Advanced Custom Fields</li><li>Astra</li><li>SOP</li></ul>
+  <ul class="pills"><li>WordPress</li><li>CPT UI</li><li>Advanced Custom Fields</li><li>Astra</li><li>SOP</li></ul>
 </article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><p class="card-tag">Web Build</p></div>
-  <h3>Secondary Brand Site</h3>
-  <div class="card-body"><ul class="card-list"><li>Hand-coded in HTML and CSS, hosted on Vercel</li><li>The landing destination for marketing emails, on its own domain</li><li>Full sales page: proof stats, a comparison section, how it works, testimonials, pricing, FAQ, and discovery call booking</li></ul></div>
-  <div class="shots"><img loading="lazy" decoding="async" src="sc9.webp" alt="Secondary brand landing page hero, built in HTML and CSS" width="1267" height="690"></div><div class="result"><p>Email campaigns run on a separate domain, so the main domain&#x27;s reputation stays protected</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>HTML</li><li>CSS</li><li>Vercel</li><li>Email Deliverability</li><li>Landing Page</li></ul>
-</article>
-<article class="card" data-category="web content">
-  <span class="tape tape-butter" style="--r:-3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><p class="card-tag">Brand Design</p></div>
-  <h3>Logo and Favicon</h3>
-  <div class="card-body"><ul class="card-list"><li>Designed the logo used in the site header</li><li>Designed the favicon that shows in browser tabs and search results</li><li>Navy and teal, matched to the brand palette</li></ul></div>
-  <div class="shots two"><img loading="lazy" decoding="async" src="brand-favicon.webp" alt="Favicon: white M with a teal dot on navy" width="512" height="517"><img loading="lazy" decoding="async" src="brand-logo.webp" alt="MORE. wordmark in navy with a teal dot" width="2290" height="760"></div><div class="result"><p>One mark used across the site, browser tabs, and search results</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Brand Identity</li><li>Logo Design</li><li>Favicon</li></ul>
-</article>
-<article class="card" data-category="web content">
-  <span class="tape tape-butter" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p class="card-tag">Content Design</p></div>
+<article class="card" data-main="web" data-sub="templates">
+  <span class="tape tape-butter" style="--r:1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p class="card-tag">Templates</p></div>
   <h3>Blog Post Template</h3>
   <div class="card-body"><ul class="card-list"><li>Reusable WordPress layout for every blog post</li><li>Header image, author line, and a table of contents</li><li>A Key Takeaways box so skimmers get the answer fast</li><li>Comparison tables, related resources, and a closing call-to-action box</li><li>Device-specific headings and usage notes for writers</li></ul></div>
   <div class="shots"><img loading="lazy" decoding="async" src="sc12.webp" alt="Blog post template showing the header image, title, table of contents, and key takeaways box" width="863" height="1220"></div><div class="result"><p>Every new post ships in the same readable format</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>WordPress</li><li>Content Design</li><li>SEO</li><li>Readability</li></ul>
+  <ul class="pills"><li>WordPress</li><li>Content Design</li><li>SEO</li><li>Readability</li></ul>
 </article>
-<article class="card card-wide" data-category="campaigns content">
-  <span class="tape tape-meadow" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p class="card-tag">Lifecycle + Copy</p></div>
-  <h3>Dormant Lead Reengagement</h3>
-  <div class="card-body"><ul class="card-list"><li>Audited 411 dormant leads</li><li>Track 1: manual outreach for no-shows and cancelled calls</li><li>Track 2: a 2-email sequence plus SMS for the wider pool, sent in local time</li><li>Email 1 offers sample profiles instead of a &quot;just checking in&quot;</li><li>Email 2 answers the retention question buyers ask when comparing offshore options</li><li>One ask per email: a 20-minute call</li></ul></div>
-  <div class="result"><p>269 contacts across 260 companies</p><p>36.8% open rate, 7.81% click rate</p><p>97 companies engaged (37.3%)</p><p>0% unsubscribes, 2.2% bounce</p><p>1 discovery call booked from a lead that had gone cold</p><p>Cut SMS from the next batch after it drew zero replies</p></div>
-  <div class="emails" aria-label="The two emails in the sequence"><figure class="email">
-  <div class="email-top"><span class="email-step">Email 1, Day 1</span><span class="email-ver">Sent from Ken</span></div>
-  <p class="email-subj">A few Filipino talent profiles</p>
-  <div class="email-body"><p>Hi <span class="merge">First name</span>,</p><p>Ken here from <span class="redact" role="img" aria-label="company name hidden"></span>. You looked into hiring Filipino remote talent with us at some point, and we never got the chance to connect.</p><p>Rather than just checking in, I thought these <span class="fake-link">sample profiles</span> might be useful if hiring is on your radar again.</p><p>They will give you a better feel for the caliber and range of people we place, even if you are only exploring right now.</p><p>If anything there looks relevant, open to a 20 minute call to talk through what you may need?</p></div>
-  <figcaption class="email-stats"><span><b>269</b> sends</span><span><b>27%</b> opens</span><span><b>7%</b> clicks</span></figcaption>
-</figure><figure class="email">
-  <div class="email-top"><span class="email-step">Email 2, Day 6</span><span class="email-ver">Threaded reply</span></div>
-  <p class="email-subj"><span class="email-re">Re:</span> A few Filipino talent profiles</p>
-  <div class="email-body"><p>Hi <span class="merge">First name</span>,</p><p>Wanted to add something that may be useful if you are comparing offshore staffing options.</p><p>Finding someone capable is only part of the equation. The bigger test is whether that person is still engaged and working well with your team months later.</p><p>That is where <span class="redact" role="img" aria-label="company name hidden"></span> stays involved. Everyone we place gets ongoing coaching, community, and direct support for as long as the engagement continues. Your team still directs the work, priorities, KPIs, and their growth in the role.</p><p>Across <span class="redact redact-short" role="img" aria-label="number hidden"></span> placements, our average retention runs past 12 months. Clients also regularly come back after a strong first hire.</p><p>If you want to explore the roles we support before talking, you can browse here: <span class="redact redact-long" role="img" aria-label="link hidden"></span></p><p>If hiring is becoming relevant again, open to a 20 minute conversation?</p></div>
-  <figcaption class="email-stats"><span><b>261</b> sends</span><span><b>27%</b> opens</span><span><b>0%</b> clicks</span></figcaption>
-</figure></div>
-  <ul class="pills" aria-label="Tools and methods"><li>HubSpot Sequences</li><li>Email Copy</li><li>SMS</li><li>Segmentation</li><li>Reactivation</li></ul>
+<article class="card" data-main="web" data-sub="website-builds">
+  <span class="tape tape-butter" style="--r:-3deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><p class="card-tag">Website builds</p></div>
+  <h3>Secondary Brand Site</h3>
+  <div class="card-body"><ul class="card-list"><li>Hand-coded in HTML and CSS, hosted on Vercel</li><li>The landing destination for marketing emails, on its own domain</li><li>Full sales page: proof stats, a comparison section, how it works, testimonials, pricing, FAQ, and discovery call booking</li></ul></div>
+  <div class="shots"><img loading="lazy" decoding="async" src="sc9.webp" alt="Secondary brand landing page hero, built in HTML and CSS" width="1267" height="690"></div><div class="result"><p>Email campaigns run on a separate domain, so the main domain&#x27;s reputation stays protected</p></div>
+  
+  <ul class="pills"><li>HTML</li><li>CSS</li><li>Vercel</li><li>Email Deliverability</li><li>Landing Page</li></ul>
 </article>
-<article class="card card-wide" data-category="content web">
+<article class="card is-earlier" data-main="web" data-sub="website-builds">
+  <span class="tape tape-butter" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg><p class="card-tag">Website builds</p><span class="early-badge">Earlier work</span></div>
+  <h3>About Us Page Rebuild</h3>
+  <div class="card-body"><ul class="card-list"><li>Founder letter and leadership section</li><li>Philosophy pillars, market rationale, and a numbers section</li><li>Written and designed by me</li></ul></div>
+  <div class="shots"><img loading="lazy" decoding="async" src="sc5.webp" alt="About Us page full rebuild" width="1200" height="800"></div><div class="result"><p>The old page had no founder voice and no proof. This one tells buyers who they&#x27;re trusting with their hiring</p></div>
+  
+  <ul class="pills"><li>WordPress</li><li>Elementor</li><li>Copywriting</li><li>HTML</li></ul>
+</article>
+<article class="card is-earlier" data-main="web" data-sub="website-builds">
+  <span class="tape tape-butter" style="--r:3deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p class="card-tag">Website builds</p><span class="early-badge">Earlier work</span></div>
+  <h3>Ad Landing Subdomain in Lovable</h3>
+  <div class="card-body"><ul class="card-list"><li>Multi-page site styled to match the main website</li><li>VA services page, pricing, testimonials, FAQ, and a 3-step hiring process</li><li>Shipped in one session</li></ul></div>
+  <div class="shots"><img loading="lazy" decoding="async" src="sc8.webp" alt="Full subdomain built in Lovable" width="1200" height="800"></div><div class="result"><p>Gave Google and Meta ads their own landing destination</p></div>
+  
+  <ul class="pills"><li>Lovable</li><li>Multi-page build</li><li>Google Ads</li><li>Meta Ads</li><li>Conversion copy</li><li>Brand-matched design</li></ul>
+</article>
+<article class="card is-earlier" data-main="web" data-sub="seo">
+  <span class="tape tape-butter" style="--r:1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><p class="card-tag">SEO</p><span class="early-badge">Earlier work</span></div>
+  <h3>Role-Based SEO Landing Page</h3>
+  <div class="card-body"><ul class="card-list"><li>Role browser, pricing signals, and testimonials</li><li>Full hiring process walkthrough</li><li>FAQ schema and a Calendly CTA</li></ul></div>
+  <div class="shots"><img loading="lazy" decoding="async" src="sc6.webp" alt="Role-based SEO landing page" width="1200" height="800"></div><div class="result"><p>Targets queries like &quot;hire Filipino [role]&quot;, one keyword cluster per page</p></div>
+  
+  <ul class="pills"><li>SEO Architecture</li><li>FAQ Schema</li><li>Elementor</li><li>Conversion Copy</li></ul>
+</article>
+<article class="card is-earlier" data-main="web" data-sub="seo">
+  <span class="tape tape-butter" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><p class="card-tag">SEO</p><span class="early-badge">Earlier work</span></div>
+  <h3>Industry Hub SEO Page</h3>
+  <div class="card-body"><ul class="card-list"><li>One hub page covering 8 verticals</li><li>Image cards and value pillars</li><li>Internal links to every sub-page</li></ul></div>
+  <div class="shots"><img loading="lazy" decoding="async" src="sc7.webp" alt="Industry hub SEO page" width="1200" height="800"></div><div class="result"><p>Passes link equity to the high-intent role pages</p></div>
+  
+  <ul class="pills"><li>Hub-and-Spoke SEO</li><li>WordPress</li><li>Internal Linking</li></ul>
+</article>
+  </div>
+</section>
+<section class="wgroup" data-main="brand" aria-label="Content &amp; Brand">
+  <header class="wgroup-head"><div><h3 class="wgroup-title">Content &amp; Brand</h3><p class="wgroup-desc">Posts, brand design, and earned attention</p></div><button type="button" class="wmore" data-goto="brand">See all 6 projects &rarr;</button></header>
+  <div class="grid">
+<article class="card card-wide" data-main="brand" data-sub="blog-posts">
   <span class="tape tape-petal" style="--r:1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="15" height="16" rx="1.5"/><path d="M18 8h3v10a2 2 0 0 1-4 0M7 8h7M7 12h7M7 16h4"/></svg><p class="card-tag">SEO Content</p></div>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="15" height="16" rx="1.5"/><path d="M18 8h3v10a2 2 0 0 1-4 0M7 8h7M7 12h7M7 16h4"/></svg><p class="card-tag">Blog posts</p></div>
   <h3>SEO Blog Posts</h3>
   <div class="card-body"><ul class="card-list"><li>Three posts answering what buyers search before hiring in the Philippines</li><li>All three average a page-one position in Google (6.4, 7.6, and 8.3)</li><li>Search data as of October 2026</li></ul></div>
   <div class="result"><p>44K+ impressions and 218 clicks, May to Sep 2026</p><p>1 discovery call from a European multinational (post 2)</p><p>Post 1 brings the most traffic. Posts 2 and 3 bring the buyers</p></div>
@@ -663,141 +1108,181 @@ h2 em{font-style:italic;color:var(--meadow-d)}
   <div class="split"><div class="split-bar"><span style="width:38%;background:#7FAE57"></span><span style="width:24%;background:#9BC66F"></span><span style="width:34%;background:#E7A3A8"></span><span style="width:4%;background:#D9D2C0"></span></div><ul class="split-leg"><li><i style="background:#7FAE57"></i>US 38%</li><li><i style="background:#9BC66F"></i>AU 24%</li><li><i style="background:#E7A3A8"></i>Philippines 34%</li><li><i style="background:#D9D2C0"></i>Other 4%</li></ul></div>
   <p class="art-note">Built around hiring intent, with queries like "hire accountant philippines". The only post still growing every month.</p>
 </figure></div>
-  <ul class="pills" aria-label="Tools and methods"><li>SEO Writing</li><li>Search Intent</li><li>Google Search Console</li><li>Buyer Research</li></ul>
+  <ul class="pills"><li>SEO Writing</li><li>Search Intent</li><li>Google Search Console</li><li>Buyer Research</li></ul>
 </article>
-<article class="card" data-category="content">
+<article class="card" data-main="brand" data-sub="brand-design">
   <span class="tape tape-petal" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><p class="card-tag">Partnerships</p></div>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><p class="card-tag">Brand design</p></div>
+  <h3>Logo and Favicon</h3>
+  <div class="card-body"><ul class="card-list"><li>Designed the logo used in the site header</li><li>Designed the favicon that shows in browser tabs and search results</li><li>Navy and teal, matched to the brand palette</li></ul></div>
+  <div class="shots two"><img loading="lazy" decoding="async" src="brand-favicon.webp" alt="Favicon: white M with a teal dot on navy" width="512" height="517"><img loading="lazy" decoding="async" src="brand-logo.webp" alt="MORE. wordmark in navy with a teal dot" width="2290" height="760"></div><div class="result"><p>One mark used across the site, browser tabs, and search results</p></div>
+  
+  <ul class="pills"><li>Brand Identity</li><li>Logo Design</li><li>Favicon</li></ul>
+</article>
+<article class="card" data-main="brand" data-sub="email-design">
+  <span class="tape tape-petal" style="--r:1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p class="card-tag">Email design</p></div>
+  <h3>Referral Newsletter Design</h3>
+  <div class="card-body"><ul class="card-list"><li>Designed a referral newsletter template in HubSpot</li><li>Hero image, a question headline, a 3-step offer, and a branded footer</li><li>Built to read cleanly on desktop and mobile</li><li>Not sent yet: designed and ready to launch</li></ul></div>
+  <div class="result"><p>A ready-to-send template for the referral program</p></div>
+  <figure class="nl" role="group" aria-label="Email newsletter design preview, company details hidden">
+  <div class="nl-top"><p><b>Subject:</b> Got a friend hiring remotely? Earn $1500</p></div>
+  <svg class="nl-illo" viewBox="0 0 320 150" role="img" aria-label="Illustration of two people working together at a desk">
+<rect width="320" height="150" fill="#E9F0F3"/>
+<rect x="18" y="14" width="86" height="96" rx="4" fill="#F7FAFB" stroke="#D5E0E6"/><path d="M61 14v96M18 62h86" stroke="#D5E0E6"/>
+<rect x="214" y="14" width="86" height="96" rx="4" fill="#F7FAFB" stroke="#D5E0E6"/><path d="M257 14v96M214 62h86" stroke="#D5E0E6"/>
+<path d="M120 110c0-26 14-40 34-40s34 14 34 40" fill="#F4F1EA"/><circle cx="154" cy="52" r="16" fill="#E8C3A4"/><path d="M137 50c1-14 9-21 18-21 11 0 18 8 17 22-5-8-12-11-21-11-6 0-10 4-14 10z" fill="#2B2A25"/>
+<path d="M205 118c0-24 12-36 30-36s30 12 30 36" fill="#E7D8BE"/><circle cx="235" cy="66" r="14" fill="#C99B79"/><path d="M221 63c0-11 7-17 15-17 9 0 15 6 14 17-4-6-9-8-15-8-6 0-10 3-14 8z" fill="#3A2E25"/>
+<rect x="0" y="112" width="320" height="38" fill="#C9B79A"/><rect x="0" y="112" width="320" height="6" fill="#B8A483"/>
+<rect x="96" y="96" width="60" height="16" rx="2" fill="#3B4250"/><rect x="92" y="110" width="68" height="4" rx="2" fill="#2B2F38"/>
+<rect x="176" y="104" width="40" height="8" rx="1" fill="#F6DC8A"/><rect x="180" y="100" width="34" height="4" rx="1" fill="#B9D8EE"/>
+</svg>
+  <div class="nl-body">
+    <p class="nl-h">Do you know someone building a remote team?</p>
+    <p>Hey Founder,</p>
+    <p>Maybe a DTC founder hunting for an e-com manager. An SMB CEO looking for a rockstar customer service rep.</p>
+    <ol class="nl-steps"><li>Refer a friend or colleague this month</li><li>They sign with <span class="redact" role="img" aria-label="company name hidden"></span> within the year</li><li>You get rewarded $1500</li></ol>
+    <p>Reply with their contact info or kick off an introduction email.</p>
+  </div>
+  <div class="nl-foot"><span class="nl-icons" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Unsubscribe · Manage preferences</span></div>
+</figure>
+  <ul class="pills"><li>HubSpot Email Editor</li><li>Email Design</li><li>Referral Offer</li><li>Mobile-first</li></ul>
+</article>
+<article class="card" data-main="brand" data-sub="pr--partnerships">
+  <span class="tape tape-petal" style="--r:3deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><p class="card-tag">PR &amp; partnerships</p></div>
   <h3>Podcast and Partnership Program</h3>
   <div class="card-body"><ul class="card-list"><li>Show-specific founder angles instead of generic guest pitches</li><li>Tracked a paid sponsorship from ad read to discovery call</li></ul></div>
   <div class="result"><p>28 shows contacted, 5 replies, 1 paid sponsorship</p><p>The postmortem now sets the bar for future partnership spend</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>Podcast Outreach</li><li>Sponsorships</li><li>Attribution</li><li>Founder Positioning</li></ul>
+  <ul class="pills"><li>Podcast Outreach</li><li>Sponsorships</li><li>Attribution</li><li>Founder Positioning</li></ul>
 </article>
-  </div>
-  <div class="earlier-toggle"><button type="button" class="btn btn-ghost" id="earlierBtn" aria-expanded="false" aria-controls="earlierWork">Show earlier work</button></div>
-  <div class="grid" id="earlierWork" hidden>
-<article class="card" data-category="martech">
-  <span class="tape tape-sky" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg><p class="card-tag">MarTech Infrastructure</p></div>
-  <h3>GTM Stack and Weekly Reporting</h3>
-  <div class="card-body"><ul class="card-list"><li>Set up when the company had no CRM, sequences, or reporting</li><li>HubSpot CRM and Apollo outbound sequences</li><li>Buyer intent alerts via Zapier, plus Clay enrichment</li><li>Apps Script KPI tracker pulling from HubSpot, Search Console, and Pipeline CRM</li></ul></div>
-  <div class="result"><p>A weekly performance brief reaches the team inbox every Monday, with no manual work</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>HubSpot</li><li>Apollo</li><li>Apps Script</li><li>Zapier</li><li>Clay</li><li>Pipeline CRM</li></ul>
-</article>
-<article class="card" data-category="campaigns">
-  <span class="tape tape-meadow" style="--r:1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/></svg><p class="card-tag">Paid Media</p></div>
-  <h3>Meta and Google Ads</h3>
-  <div class="card-body"><ul class="card-list"><li>Campaign structure, audience targeting, and creative testing</li><li>Google: high-intent hiring keywords</li><li>Meta: lookalike and interest audiences</li><li>UTM setup, GA4 key events, and a separate ad landing subdomain</li></ul></div>
-  <div class="result"><p>Found cost per lead was well above the estimate</p><p>Shifted focus from more traffic to nurturing leads already captured</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Meta Ads</li><li>Google Ads</li><li>GA4 Key Events</li><li>UTM Architecture</li><li>Audience Targeting</li><li>Conversion Tracking</li></ul>
-</article>
-<article class="card" data-category="martech">
-  <span class="tape tape-sky" style="--r:-3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><p class="card-tag">Sales Enablement</p></div>
-  <h3>Marketing-Led SDR System</h3>
-  <div class="card-body"><ul class="card-list"><li>HubSpot active lists as intent triggers</li><li>Marketing calls warm leads first, then hands off to sales</li><li>Three-column handoff tracker for marketing, sales, and leadership</li><li>Meeting booking rate as the main metric</li></ul></div>
-  <div class="result"><p>Marketing warms leads and makes the first call</p><p>Sales runs discovery and close</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>HubSpot Active Lists</li><li>Intent Triggers</li><li>SDR Handoff Protocol</li><li>Zapier</li><li>JustCall</li></ul>
-</article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><p class="card-tag">Lovable</p></div>
-  <h3>Ad Landing Subdomain in Lovable</h3>
-  <div class="card-body"><ul class="card-list"><li>Multi-page site styled to match the main website</li><li>VA services page, pricing, testimonials, FAQ, and a 3-step hiring process</li><li>Shipped in one session</li></ul></div>
-  <div class="shots"><img loading="lazy" decoding="async" src="sc8.webp" alt="Full subdomain built in Lovable" width="1200" height="800"></div><div class="result"><p>Ad traffic stays off the main domain, with its own conversion tracking</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Lovable</li><li>Multi-page build</li><li>Google Ads</li><li>Meta Ads</li><li>Conversion copy</li><li>Brand-matched design</li></ul>
-</article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><p class="card-tag">WordPress + Claude API</p></div>
-  <h3>AI Job Description Generator</h3>
-  <div class="card-body"><ul class="card-list"><li>Built on the Claude API</li><li>Hiring managers fill in 5 fields</li><li>Returns a Tour of Duty-format job description</li></ul></div>
-  <div class="shots"><img loading="lazy" decoding="async" src="sc3.webp" alt="AI Job Description Generator built with Claude API" width="1200" height="800"></div><div class="result"><p>Free, no sign-up, with a Calendly CTA at the end</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Claude API</li><li>WordPress</li><li>JSON-LD</li><li>HTML/CSS</li></ul>
-</article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg><p class="card-tag">Lead Magnet Page</p></div>
-  <h3>Ecommerce JD Kit Landing Page</h3>
-  <div class="card-body"><ul class="card-list"><li>Hero, comparison table, and stage-based value sections</li><li>Email capture connected to the CRM</li></ul></div>
-  <div class="shots"><img loading="lazy" decoding="async" src="sc4.webp" alt="Ecommerce JD Kit landing page" width="1200" height="800"></div><div class="result"><p>Downloads enroll in a HubSpot nurture that leads to a discovery call</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>WordPress</li><li>Elementor</li><li>HubSpot Forms</li><li>HTML/CSS</li></ul>
-</article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg><p class="card-tag">Website Build</p></div>
-  <h3>About Us Page Rebuild</h3>
-  <div class="card-body"><ul class="card-list"><li>Founder letter and leadership section</li><li>Philosophy pillars, market rationale, and a numbers section</li><li>Written and designed by me</li></ul></div>
-  <div class="shots"><img loading="lazy" decoding="async" src="sc5.webp" alt="About Us page full rebuild" width="1200" height="800"></div><div class="result"><p>The old page had no founder voice and no proof. This one tells buyers who they&#x27;re trusting with their hiring</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>WordPress</li><li>Elementor</li><li>Copywriting</li><li>HTML</li></ul>
-</article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><p class="card-tag">SEO Hub Page</p></div>
-  <h3>Role-Based SEO Landing Page</h3>
-  <div class="card-body"><ul class="card-list"><li>Role browser, pricing signals, and testimonials</li><li>Full hiring process walkthrough</li><li>FAQ schema and a Calendly CTA</li></ul></div>
-  <div class="shots"><img loading="lazy" decoding="async" src="sc6.webp" alt="Role-based SEO landing page" width="1200" height="800"></div><div class="result"><p>Targets queries like &quot;hire Filipino [role]&quot;, one keyword cluster per page</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>SEO Architecture</li><li>FAQ Schema</li><li>Elementor</li><li>Conversion Copy</li></ul>
-</article>
-<article class="card" data-category="web">
-  <span class="tape tape-butter" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><p class="card-tag">SEO Hub Page</p></div>
-  <h3>Industry Hub SEO Page</h3>
-  <div class="card-body"><ul class="card-list"><li>One hub page covering 8 verticals</li><li>Image cards and value pillars</li><li>Internal links to every sub-page</li></ul></div>
-  <div class="shots"><img loading="lazy" decoding="async" src="sc7.webp" alt="Industry hub SEO page" width="1200" height="800"></div><div class="result"><p>Passes link equity to the high-intent role pages</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Hub-and-Spoke SEO</li><li>WordPress</li><li>Internal Linking</li></ul>
-</article>
-<article class="card" data-category="campaigns">
-  <span class="tape tape-meadow" style="--r:1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p class="card-tag">Multi-channel Campaign</p></div>
-  <h3>Direct Mail and AI Calling</h3>
-  <div class="card-body"><ul class="card-list"><li>Sequenced mailers across 3 verticals</li><li>CRM follow-up and an AI voice agent for cold calls</li><li>Diagnosed the agent getting stuck in phone menus and rewrote its prompt</li></ul></div>
-  <div class="result"><p>Stopped it early at 0 pipeline</p><p>Wrote up the lessons for future channel tests</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Direct Mail</li><li>Vapi AI Voice</li><li>3-touch SMS</li><li>HubSpot</li></ul>
-</article>
-<article class="card" data-category="campaigns">
-  <span class="tape tape-meadow" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/></svg><p class="card-tag">Demand Generation</p></div>
-  <h3>Warm Visitor Retargeting Channel</h3>
-  <div class="card-body"><ul class="card-list"><li>Identify website visitors with intent tools</li><li>Triage by visit depth and company fit</li><li>Start personalized LinkedIn outreach</li></ul></div>
-  <div class="result"><p>Website visitors become a named prospect list with a clear outreach trigger</p></div>
-  
-  <ul class="pills" aria-label="Tools and methods"><li>Visitor Intent Tools</li><li>LinkedIn Outreach</li><li>Lead Triage SOP</li><li>HubSpot</li><li>Pipeline Generation</li></ul>
-</article>
-<article class="card" data-category="content">
+<article class="card is-earlier" data-main="brand" data-sub="social">
   <span class="tape tape-petal" style="--r:-1.5deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l7 4V6L6 10H3zM17 8a5 5 0 0 1 0 8M6 14l1 5h3"/></svg><p class="card-tag">LinkedIn Growth</p></div>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l7 4V6L6 10H3zM17 8a5 5 0 0 1 0 8M6 14l1 5h3"/></svg><p class="card-tag">Social</p><span class="early-badge">Earlier work</span></div>
   <h3>LinkedIn Page and Newsletter</h3>
   <div class="card-body"><ul class="card-list"><li>Managed the company page (55K+ followers) and newsletter (14K+ subscribers)</li><li>Invite credits on a set cadence</li><li>Content calendar built around buyer pain points</li><li>Beehiiv newsletter with Airtable as the content backend</li><li>Wrote posts, carousels, and issues in the founder&#x27;s voice</li></ul></div>
   <div class="result"><p>Found about 93% of followers were in the Philippines, while buyers are in the US, UK, and Australia</p><p>Shifted content toward buyer markets</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>LinkedIn Strategy</li><li>Invite Credit System</li><li>Beehiiv Newsletter</li><li>Airtable</li><li>Founder Ghostwriting</li><li>Content Calendar</li></ul>
+  <ul class="pills"><li>LinkedIn Strategy</li><li>Invite Credit System</li><li>Beehiiv Newsletter</li><li>Airtable</li><li>Founder Ghostwriting</li><li>Content Calendar</li></ul>
 </article>
-<article class="card" data-category="content">
+<article class="card is-earlier" data-main="brand" data-sub="pr--partnerships">
   <span class="tape tape-petal" style="--r:3deg" aria-hidden="true"></span>
-  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="15" height="16" rx="1.5"/><path d="M18 8h3v10a2 2 0 0 1-4 0M7 8h7M7 12h7M7 16h4"/></svg><p class="card-tag">PR &amp; Earned Media</p></div>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="15" height="16" rx="1.5"/><path d="M18 8h3v10a2 2 0 0 1-4 0M7 8h7M7 12h7M7 16h4"/></svg><p class="card-tag">PR &amp; partnerships</p><span class="early-badge">Earlier work</span></div>
   <h3>Earned Media Program</h3>
   <div class="card-body"><ul class="card-list"><li>A pipeline of 15 target publications</li><li>8+ expert quote submissions in the founder&#x27;s voice</li><li>HARO, Qwoted, and Featured.com</li></ul></div>
   <div class="result"><p>First quote selected for publication within 30 days, without a PR agency</p></div>
   
-  <ul class="pills" aria-label="Tools and methods"><li>Featured.com</li><li>Qwoted</li><li>HARO</li><li>Founder Ghostwriting</li></ul>
+  <ul class="pills"><li>Featured.com</li><li>Qwoted</li><li>HARO</li><li>Founder Ghostwriting</li></ul>
+</article>
+  </div>
+</section>
+<section class="wgroup" data-main="out" aria-label="Outbound &amp; Paid">
+  <header class="wgroup-head"><div><h3 class="wgroup-title">Outbound &amp; Paid</h3><p class="wgroup-desc">Earlier tests in outbound, paid ads, and direct mail</p></div><button type="button" class="wmore" data-goto="out">4 earlier projects &rarr;</button></header>
+  <div class="grid">
+<article class="card is-earlier" data-main="out" data-sub="outbound">
+  <span class="tape tape-meadow" style="--r:-2.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><p class="card-tag">Outbound</p><span class="early-badge">Earlier work</span></div>
+  <h3>Marketing-Led SDR System</h3>
+  <div class="card-body"><ul class="card-list"><li>HubSpot active lists as intent triggers</li><li>Marketing calls warm leads first, then hands off to sales</li><li>Three-column handoff tracker for marketing, sales, and leadership</li><li>Meeting booking rate as the main metric</li></ul></div>
+  <div class="result"><p>Marketing warms leads and makes the first call</p><p>Sales runs discovery and close</p></div>
+  
+  <ul class="pills"><li>HubSpot Active Lists</li><li>Intent Triggers</li><li>SDR Handoff Protocol</li><li>Zapier</li><li>JustCall</li></ul>
+</article>
+<article class="card is-earlier" data-main="out" data-sub="outbound">
+  <span class="tape tape-meadow" style="--r:1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/></svg><p class="card-tag">Outbound</p><span class="early-badge">Earlier work</span></div>
+  <h3>Warm Visitor Retargeting Channel</h3>
+  <div class="card-body"><ul class="card-list"><li>Identify website visitors with intent tools</li><li>Triage by visit depth and company fit</li><li>Start personalized LinkedIn outreach</li></ul></div>
+  <div class="result"><p>Website visitors become a named prospect list with a clear outreach trigger</p></div>
+  
+  <ul class="pills"><li>Visitor Intent Tools</li><li>LinkedIn Outreach</li><li>Lead Triage SOP</li><li>HubSpot</li><li>Pipeline Generation</li></ul>
+</article>
+<article class="card is-earlier" data-main="out" data-sub="outbound">
+  <span class="tape tape-meadow" style="--r:1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p class="card-tag">Outbound</p><span class="early-badge">Earlier work</span></div>
+  <h3>Direct Mail and AI Calling</h3>
+  <div class="card-body"><ul class="card-list"><li>Sequenced mailers across 3 verticals</li><li>CRM follow-up and an AI voice agent for cold calls</li><li>Diagnosed the agent getting stuck in phone menus and rewrote its prompt</li></ul></div>
+  <div class="result"><p>Stopped it early at 0 pipeline</p><p>Wrote up the lessons for future channel tests</p></div>
+  
+  <ul class="pills"><li>Direct Mail</li><li>Vapi AI Voice</li><li>3-touch SMS</li><li>HubSpot</li></ul>
+</article>
+<article class="card is-earlier" data-main="out" data-sub="paid-ads">
+  <span class="tape tape-meadow" style="--r:-1.5deg" aria-hidden="true"></span>
+  <div class="card-head"><svg class="card-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/></svg><p class="card-tag">Paid ads</p><span class="early-badge">Earlier work</span></div>
+  <h3>Meta and Google Ads</h3>
+  <div class="card-body"><ul class="card-list"><li>Campaign structure, audience targeting, and creative testing</li><li>Google: high-intent hiring keywords</li><li>Meta: lookalike and interest audiences</li><li>UTM setup, GA4 key events, and a separate ad landing subdomain</li></ul></div>
+  <div class="result"><p>Found cost per lead was well above the estimate</p><p>Shifted focus from more traffic to nurturing leads already captured</p></div>
+  
+  <ul class="pills"><li>Meta Ads</li><li>Google Ads</li><li>GA4 Key Events</li><li>UTM Architecture</li><li>Audience Targeting</li><li>Conversion Tracking</li></ul>
+</article>
+  </div>
+</section></div>
+</section>
+
+<section id="problems" class="section page" data-page="p. 05" aria-labelledby="prob-h">
+  <p class="hand">problem solving</p>
+  <h2 id="prob-h">Problems I ran into, <em>and how I fixed them.</em></h2>
+  <div class="probs">
+  <article class="prob">
+  <p class="prob-n">01</p>
+  <div class="prob-box p-bad"><p class="prob-k">The problem</p><p>Links had no tracking, so there was no way to tell which page or campaign a booked call came from. We couldn't tell if a landing page was converting.</p></div>
+  <div class="prob-arrow" aria-hidden="true"></div>
+  <div class="prob-box p-fix"><p class="prob-k">What I did</p><ul><li>Added UTM parameters to links across the site, emails, and newsletters by editing each href</li><li>Kept a UTM tracker so newsletters and one-off projects use the same naming</li><li>Set up Zapier to pull Calendly booking answers and attribution together</li><li>Every booked call now posts to Slack with its campaign, source, and medium</li></ul></div>
+  <div class="slack" role="group" aria-label="Example Slack alert for a booked call, with private details hidden">
+  <div class="sl-head"><span class="sl-app">Z</span><b>Zapier</b><span class="sl-tag">APP</span><span class="sl-ch"># sales-calls</span></div>
+  <p class="sl-title">New intro booked</p>
+  <p class="sl-k">Prospect</p>
+  <p>Name: <span class="redact" style="width:6em" role="img" aria-label="hidden"></span></p><p>Company: <span class="redact" style="width:8em" role="img" aria-label="hidden"></span></p><p>Timezone: Europe/Berlin</p>
+  <p class="sl-k">Qualifying</p>
+  <p>Roles needed: video editor, graphic designer</p><p>Revenue tier: $1M to $5M</p>
+  <p class="sl-k">Attribution</p>
+  <p><span class="sl-utm">campaign: start_hiring</span><span class="sl-utm">source: website</span><span class="sl-utm">medium: webpage</span></p>
+</div>
+  <div class="prob-box p-now"><p class="prob-k">Now</p><p>The team sees where each call came from the moment it's booked, and which pages actually convert.</p></div>
+</article>
+  <article class="prob">
+  <p class="prob-n">02</p>
+  <div class="prob-box p-bad"><p class="prob-k">The problem</p><p>The dashboard had to show whether a lead from January became a client months later. Updating that by hand couldn't keep up, and every manual edit risked an error.</p></div>
+  <div class="prob-arrow" aria-hidden="true"></div>
+  <div class="prob-box p-fix"><p class="prob-k">What I did</p><ul><li>Wrote an Apps Script sync that pulls HubSpot data into the dashboard</li><li>Tracks every weekly and monthly cohort from lead to client</li><li>Splits inbound, reactivation, and source mix into their own views</li><li>Never overwrites targets, notes, or conversion-rate columns</li></ul></div>
+  <div class="code" role="group" aria-label="Simplified view of the dashboard sync script">
+<p class="cd-bar"><i></i><i></i><i></i><span>dashboard-sync.gs</span></p>
+<pre><span class="c-k">function</span> <span class="c-f">syncAll</span>() {
+  <span class="c-c">// runs daily on a trigger</span>
+  sync(<span class="c-s">'Performance'</span>,  [<span class="c-s">'week'</span>, <span class="c-s">'month'</span>])
+  sync(<span class="c-s">'Inbound'</span>,      [<span class="c-s">'week'</span>, <span class="c-s">'month'</span>])
+  sync(<span class="c-s">'Reactivation'</span>, [<span class="c-s">'week'</span>, <span class="c-s">'month'</span>])
+  sync(<span class="c-s">'Source mix'</span>,   [<span class="c-s">'month'</span>])
+  sync(<span class="c-s">'Closes'</span>,       [<span class="c-s">'close date'</span>])
+}
+<span class="c-c">// each cohort: Lead, MQL, SQL, Call, Opp, Client</span>
+<span class="c-c">// never touched: targets, notes, conversion rates</span><span class="caret"></span></pre>
+</div>
+  <div class="prob-box p-now"><p class="prob-k">Now</p><p>The dashboard updates itself every day. Nobody waits on me for numbers.</p></div>
+</article>
+  </div>
+  <div class="probs probs-sm">
+  <article class="prob">
+  <p class="prob-n">03</p>
+  <div class="prob-box p-bad"><p class="prob-k">The problem</p><p>Funnel reports skipped MQL stages and counted companies with several contacts more than once.</p></div>
+  <div class="prob-arrow" aria-hidden="true"></div>
+  <div class="prob-box p-fix"><p class="prob-k">What I did</p><ul><li>Rebuilt January to July from 5 sources</li><li>Separated new leads from reactivations and rehires</li></ul></div>
+  
+  <div class="prob-box p-now"><p class="prob-k">Now</p><p>Marketing numbers hold up when Sales and leadership check them.</p></div>
+</article>
+  <article class="prob">
+  <p class="prob-n">04</p>
+  <div class="prob-box p-bad"><p class="prob-k">The problem</p><p>Sales calls lived in five different tools, so nobody could search what buyers actually said.</p></div>
+  <div class="prob-arrow" aria-hidden="true"></div>
+  <div class="prob-box p-fix"><p class="prob-k">What I did</p><ul><li>Built a 9-step workflow that matches each call to its CRM record</li><li>Logs structured notes on contacts, companies, and deals</li></ul></div>
+  
+  <div class="prob-box p-now"><p class="prob-k">Now</p><p>300+ calls matched to CRM records and searchable by the team.</p></div>
 </article>
   </div>
 </section>
 
-<section id="behind" class="behind" aria-labelledby="behind-h">
+<section id="behind" class="behind" data-page="pp. 6 &amp; 7" aria-labelledby="behind-h">
   <div class="section-head">
     <p class="hand">behind the scenes</p>
     <h2 id="behind-h">The work that lives in spreadsheets and Slack.</h2>
@@ -805,26 +1290,26 @@ h2 em{font-style:italic;color:var(--meadow-d)}
   </div>
   <div class="scrap" id="scrap" tabindex="0" aria-label="Behind the scenes, scrollable">
     <div class="scrap-inner">
-<div class="note" style="--r:-1.8deg"><span class="tape tape-petal" style="--r:3.6deg" aria-hidden="true"></span><span class="snap-tag">Website</span><h3>AI chat agent cleanup</h3><p>Removed outdated sources, updated pricing and services, and renamed the bot so its answers aren&#x27;t attributed to a real employee.</p></div>
-<div class="note" style="--r:1.2deg"><span class="tape tape-butter" style="--r:-2.4deg" aria-hidden="true"></span><span class="snap-tag">Website</span><h3>Security advisory banner</h3><p>A site banner and an official information page that point job seekers to the verified contact address. The page averages a top-2 Google position for the company name, so people checking a suspicious message find it first.</p></div>
-<figure class="snap" style="--r:0.8deg"><img loading="lazy" decoding="async" draggable="false" src="ops1.webp" alt="GTM weekly marketing performance tracker"><figcaption><span class="snap-tag">GTM Dashboard</span><strong>Weekly Marketing Performance Tracker</strong>Website traffic, inbound, outbound, and pipeline in one view. Updated every Tuesday before the checkpoint meeting.</figcaption></figure>
-<div class="note" style="--r:1.2deg"><span class="tape tape-petal" style="--r:-2.4deg" aria-hidden="true"></span><span class="snap-tag">Website</span><h3>Comment cleanup</h3><p>About 2,000 spam comments removed. Comments turned off across 105 posts.</p></div>
-<figure class="snap" style="--r:2deg"><img loading="lazy" decoding="async" draggable="false" src="ops2.webp" alt="Marketing assets sheet directory"><figcaption><span class="snap-tag">Operations</span><strong>Marketing Assets Directory</strong>One sheet showing where every asset, campaign doc, and tracker lives, with owners and access notes.</figcaption></figure>
-<div class="note" style="--r:2deg"><span class="tape tape-meadow" style="--r:-4.0deg" aria-hidden="true"></span><span class="snap-tag">Positioning</span><h3>Directory profiles</h3><p>8 listings updated to the new positioning.</p></div>
-<figure class="snap" style="--r:-0.6deg"><img loading="lazy" decoding="async" draggable="false" src="ops4.webp" alt="Sales pipeline with 1844 active records"><figcaption><span class="snap-tag">Sales Operations</span><strong>Sales Pipeline: 1,844 Active Records</strong>Stage, lead source, timezone, and close date tracked across 1,844 rows.</figcaption></figure>
-<div class="note" style="--r:0.8deg"><span class="tape tape-sky" style="--r:-1.6deg" aria-hidden="true"></span><span class="snap-tag">Sales Enablement</span><h3>Candidate profile library</h3><p>Real sample profiles in Notion for sales follow-ups.</p></div>
-<figure class="snap" style="--r:0.8deg"><img loading="lazy" decoding="async" draggable="false" src="ops6.webp" alt="Slack workspace with 20 plus channels managed"><figcaption><span class="snap-tag">Team Ops</span><strong>Slack Workspace: 20+ Channels</strong>Channels for leads, email, PR, podcasts, ads, and alerts, plus weekly async updates.</figcaption></figure>
-<div class="note" style="--r:1.2deg"><span class="tape tape-butter" style="--r:-2.4deg" aria-hidden="true"></span><span class="snap-tag">Deliverability</span><h3>DNS + email authentication</h3><p>SPF, DKIM, and DMARC set up and checked so outbound lands in the inbox.</p></div>
-<figure class="snap" style="--r:1.2deg"><img loading="lazy" decoding="async" draggable="false" src="ops7.webp" alt="HubSpot SMS automation workflow"><figcaption><span class="snap-tag">HubSpot Automation</span><strong>Segment-triggered SMS workflow</strong>Contacts enter an SMS sequence the moment they join a target segment.</figcaption></figure>
-<div class="note" style="--r:2deg"><span class="tape tape-sky" style="--r:-4.0deg" aria-hidden="true"></span><span class="snap-tag">Distribution</span><h3>WhatsApp broadcast network</h3><p>Broadcast lists for the CEO&#x27;s podcast audience and webinar registrants, with an opt-in flow.</p></div>
-<figure class="snap" style="--r:-1.8deg"><img loading="lazy" decoding="async" draggable="false" src="ops8.webp" alt="Make.com webhook to Slack automation"><figcaption><span class="snap-tag">Make.com</span><strong>AI Agent to Slack Alert</strong>Listens for AI calling agent results and posts a structured Slack alert in real time.</figcaption></figure>
+<div class="note" style="--r:0.8deg"><span class="tape tape-petal" style="--r:-1.6deg" aria-hidden="true"></span><span class="snap-tag">Website</span><h3>AI chat agent cleanup</h3><p>Removed outdated sources, updated pricing and services, and renamed the bot so its answers aren&#x27;t attributed to a real employee.</p></div>
+<div class="note" style="--r:1.2deg"><span class="tape tape-meadow" style="--r:-2.4deg" aria-hidden="true"></span><span class="snap-tag">Website</span><h3>Security advisory banner</h3><p>A site banner and an official information page that point job seekers to the verified contact address. The page averages a top-2 Google position for the company name, so people checking a suspicious message find it first.</p></div>
+<figure class="snap" style="--r:2deg"><img loading="lazy" decoding="async" draggable="false" src="ops1.webp" alt="GTM weekly marketing performance tracker"><figcaption><span class="snap-tag">GTM Dashboard</span><strong>Weekly Marketing Performance Tracker</strong>Website traffic, inbound, outbound, and pipeline in one view. Updated every Tuesday before the checkpoint meeting.</figcaption></figure>
+<div class="note" style="--r:2deg"><span class="tape tape-sky" style="--r:-4.0deg" aria-hidden="true"></span><span class="snap-tag">Website</span><h3>Comment cleanup</h3><p>About 2,000 spam comments removed. Comments turned off across 105 posts.</p></div>
+<figure class="snap" style="--r:0.8deg"><img loading="lazy" decoding="async" draggable="false" src="ops2.webp" alt="Marketing assets sheet directory"><figcaption><span class="snap-tag">Operations</span><strong>Marketing Assets Directory</strong>One sheet showing where every asset, campaign doc, and tracker lives, with owners and access notes.</figcaption></figure>
+<div class="note" style="--r:1.2deg"><span class="tape tape-butter" style="--r:-2.4deg" aria-hidden="true"></span><span class="snap-tag">Positioning</span><h3>Directory profiles</h3><p>8 listings updated to the new positioning.</p></div>
+<figure class="snap" style="--r:1.2deg"><img loading="lazy" decoding="async" draggable="false" src="ops4.webp" alt="Sales pipeline with 1844 active records"><figcaption><span class="snap-tag">Sales Operations</span><strong>Sales Pipeline: 1,844 Active Records</strong>Stage, lead source, timezone, and close date tracked across 1,844 rows.</figcaption></figure>
+<div class="note" style="--r:2deg"><span class="tape tape-sky" style="--r:-4.0deg" aria-hidden="true"></span><span class="snap-tag">Sales Enablement</span><h3>Candidate profile library</h3><p>Real sample profiles in Notion for sales follow-ups.</p></div>
+<figure class="snap" style="--r:-1.8deg"><img loading="lazy" decoding="async" draggable="false" src="ops6.webp" alt="Slack workspace with 20 plus channels managed"><figcaption><span class="snap-tag">Team Ops</span><strong>Slack Workspace: 20+ Channels</strong>Channels for leads, email, PR, podcasts, ads, and alerts, plus weekly async updates.</figcaption></figure>
+<div class="note" style="--r:-0.6deg"><span class="tape tape-petal" style="--r:1.2deg" aria-hidden="true"></span><span class="snap-tag">Deliverability</span><h3>DNS + email authentication</h3><p>SPF, DKIM, and DMARC set up and checked so outbound lands in the inbox.</p></div>
+<figure class="snap" style="--r:-1deg"><img loading="lazy" decoding="async" draggable="false" src="ops7.webp" alt="HubSpot SMS automation workflow"><figcaption><span class="snap-tag">HubSpot Automation</span><strong>Segment-triggered SMS workflow</strong>Contacts enter an SMS sequence the moment they join a target segment.</figcaption></figure>
+<div class="note" style="--r:-0.6deg"><span class="tape tape-petal" style="--r:1.2deg" aria-hidden="true"></span><span class="snap-tag">Distribution</span><h3>WhatsApp broadcast network</h3><p>Broadcast lists for the CEO&#x27;s podcast audience and webinar registrants, with an opt-in flow.</p></div>
+<figure class="snap" style="--r:0.8deg"><img loading="lazy" decoding="async" draggable="false" src="ops8.webp" alt="Make.com webhook to Slack automation"><figcaption><span class="snap-tag">Make.com</span><strong>AI Agent to Slack Alert</strong>Listens for AI calling agent results and posts a structured Slack alert in real time.</figcaption></figure>
 <figure class="snap" style="--r:-0.6deg"><img loading="lazy" decoding="async" draggable="false" src="sc1.webp" alt="Site header built in WordPress and Elementor"><figcaption><span class="snap-tag">Web Design</span><strong>Site header and footer rebrand</strong>Navigation across 7 industry verticals, two CTAs, and a full sitemap footer.</figcaption></figure>
-<figure class="snap" style="--r:1.2deg"><img loading="lazy" decoding="async" draggable="false" src="ops9.webp" alt="Zapier 20-step AI email drafter automation"><figcaption><span class="snap-tag">Zapier + AI</span><strong>AI Email Drafter: New Lead to Gmail Draft</strong>20 steps: a new CRM lead comes in, AI drafts the email, and a Gmail draft waits for review.</figcaption></figure>
+<figure class="snap" style="--r:-1.8deg"><img loading="lazy" decoding="async" draggable="false" src="ops9.webp" alt="Zapier 20-step AI email drafter automation"><figcaption><span class="snap-tag">Zapier + AI</span><strong>AI Email Drafter: New Lead to Gmail Draft</strong>20 steps: a new CRM lead comes in, AI drafts the email, and a Gmail draft waits for review.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section id="skills" class="section" aria-labelledby="skills-h">
+<section id="skills" class="section page" data-page="p. 08" aria-labelledby="skills-h">
   <p class="hand">skills &amp; stack</p>
   <h2 id="skills-h">The stack, and how I use it.</h2>
   <div class="skills">
@@ -839,34 +1324,42 @@ h2 em{font-style:italic;color:var(--meadow-d)}
 
 <section class="section testimonial" aria-label="Testimonial">
   <figure class="letter quote">
-    <blockquote><p>Ken is very talented and I am grateful to have her on our team.</p></blockquote>
-    <figcaption><strong>Gregg Carey</strong><span>Co-Founder &amp; CEO, More Staffing LLC</span><a href="https://www.linkedin.com/in/greggcarey/" target="_blank" rel="noopener noreferrer">View on LinkedIn</a></figcaption>
     <svg class="seal" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <path d="M40 3c5 0 7 4 11 5s9-1 12 3 1 8 3 12 6 6 6 11-4 7-5 11 1 9-3 12-8 1-12 3-6 6-11 6-7-4-11-5-9 1-12-3-1-8-3-12-6-6-6-11 4-7 5-11-1-9 3-12 8-1 12-3 6-6 11-6z" fill="#B54A3C"/>
 <circle cx="40" cy="40" r="23" fill="#A33F33"/><circle cx="40" cy="40" r="23" fill="none" stroke="#C8604F" stroke-width="1.5"/>
 <text x="40" y="50" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="28" fill="#E9A79B">K</text></svg>
+    <blockquote><p>Ken is very talented and I am grateful to have her on our team.</p></blockquote>
+    <figcaption><strong>Gregg Carey</strong><span>Co-Founder &amp; CEO, More Staffing LLC</span><a href="https://www.linkedin.com/in/greggcarey/" target="_blank" rel="noopener noreferrer">View on LinkedIn</a></figcaption>
   </figure>
 </section>
 
-<section class="section" aria-labelledby="cred-h">
+<section class="section page" data-page="p. 09" aria-labelledby="cred-h">
   <p class="hand">credentials</p>
   <h2 id="cred-h">The foundation behind the work.</h2>
-  <div class="creds">
-<div class="cred has-photo"><img loading="lazy" decoding="async" src="photo_sablay.webp" alt="Ken Sanico in Sablay at UP Visayas graduation" width="800" height="600"><div class="cred-body"><p class="cred-k">Education</p><h3>BA Psychology, Cum Laude</h3><p>University of the Philippines Visayas, 2024</p></div></div>
-<div class="cred"><div class="cred-body"><p class="cred-k">License</p><h3>Licensed Psychometrician (RPm)</h3><p>Professional Regulation Commission of the Philippines</p></div></div>
-<div class="cred"><div class="cred-body"><p class="cred-k">Certification</p><h3>Associate CPHR® (aCPHR®)</h3><p>International HR Institute</p></div></div>
-<div class="cred"><div class="cred-body"><p class="cred-k">Certification</p><h3>Certified HR Associate (CHRA)</h3><p>Human Resource Educators&#x27; Association of the Philippines (HREAP)</p></div></div>
-<div class="cred"><div class="cred-body"><p class="cred-k">Current role</p><h3>Head of Marketing</h3><p>US-based remote staffing firm, Jul 2025 to present</p></div></div>
-<div class="cred"><div class="cred-body"><p class="cred-k">Before marketing</p><h3>Sales &amp; Client Success</h3><p>Same firm, Jul 2024 to Jul 2025. Closed $120K+ at a 50% close rate, led a 4-person outbound team, and reached 96% client retention.</p></div></div>
+  <div class="creds2">
+    <figure class="grad">
+      <span class="tape tape-petal" style="--r:-3deg" aria-hidden="true"></span>
+      <img loading="lazy" decoding="async" src="photo_sablay.webp" alt="Ken Sanico in a sablay at her UP Visayas graduation" width="800" height="600">
+      <span class="grad-sticker" aria-hidden="true"><svg class="dd-sticker" viewBox="0 0 24 24" aria-hidden="true"><g><path d="m12 3 2.5 5.6 6 .6-4.6 4 1.4 6-5.3-3.2-5.3 3.2 1.4-6-4.6-4 6-.6z" fill="#F3CB4E" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg><b>Cum Laude</b></span>
+      <figcaption>Graduation day, UP Visayas · 2024</figcaption>
+    </figure>
+    <ul class="badges">
+<li class="badge bg-petal"><svg class="dd-badge" viewBox="0 0 24 24" aria-hidden="true"><g><g fill="#E7A3A8" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6.2" r="3.4"/><circle cx="17.6" cy="10.4" r="3.4"/><circle cx="15.4" cy="17" r="3.4"/><circle cx="8.6" cy="17" r="3.4"/><circle cx="6.4" cy="10.4" r="3.4"/></g><circle cx="12" cy="12.2" r="3" fill="#F3CB4E" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><p class="cred-k">Education</p><h3>BA Psychology, Cum Laude</h3><p>University of the Philippines Visayas, 2024</p></div></li>
+<li class="badge bg-butter"><svg class="dd-badge" viewBox="0 0 24 24" aria-hidden="true"><g><path d="m12 3 2.5 5.6 6 .6-4.6 4 1.4 6-5.3-3.2-5.3 3.2 1.4-6-4.6-4 6-.6z" fill="#F3CB4E" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><p class="cred-k">License</p><h3>Licensed Psychometrician (RPm)</h3><p>Professional Regulation Commission of the Philippines</p></div></li>
+<li class="badge bg-lilac"><svg class="dd-badge" viewBox="0 0 24 24" aria-hidden="true"><g><path d="M12 2.5c.8 4.6 2.6 6.8 7.5 9.5-4.9 2.7-6.7 4.9-7.5 9.5-.8-4.6-2.6-6.8-7.5-9.5 4.9-2.7 6.7-4.9 7.5-9.5z" fill="#F2C3C5" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><p class="cred-k">Certification</p><h3>Associate CPHR® (aCPHR®)</h3><p>International HR Institute</p></div></li>
+<li class="badge bg-sky"><svg class="dd-badge" viewBox="0 0 24 24" aria-hidden="true"><g><path d="M12 2.5c.8 4.6 2.6 6.8 7.5 9.5-4.9 2.7-6.7 4.9-7.5 9.5-.8-4.6-2.6-6.8-7.5-9.5 4.9-2.7 6.7-4.9 7.5-9.5z" fill="#F2C3C5" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><p class="cred-k">Certification</p><h3>Certified HR Associate (CHRA)</h3><p>Human Resource Educators&#x27; Association of the Philippines</p></div></li>
+<li class="badge bg-meadow"><svg class="dd-badge" viewBox="0 0 24 24" aria-hidden="true"><g><rect x="4" y="12" width="4" height="8" rx=".8" fill="#BFDB9F" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="7" width="4" height="13" rx=".8" fill="#F6DC8A" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="16" y="3.5" width="4" height="16.5" rx=".8" fill="#F2C3C5" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><p class="cred-k">Current role</p><h3>Head of Marketing</h3><p>US-based remote staffing firm, Jul 2025 to present</p></div></li>
+<li class="badge bg-peach"><svg class="dd-badge" viewBox="0 0 24 24" aria-hidden="true"><g><rect x="7" y="2.8" width="10" height="18.4" rx="2.4" fill="#BFDB9F" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.6 5.6h2.8M11 18h2" fill="none" stroke="#2B2A25" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><p class="cred-k">Before marketing</p><h3>Sales &amp; Client Success</h3><p>Jul 2024 to Jul 2025. Closed $120K+ at a 50% close rate, led a 4-person outbound team, reached 96% client retention.</p></div></li>
+    </ul>
   </div>
 </section>
 
-<section class="section faq" aria-labelledby="faq-h">
+<section class="section faq page" data-page="p. 10" aria-labelledby="faq-h">
   <p class="hand">faqs</p>
   <h2 id="faq-h">Good <em>questions.</em></h2>
   <div class="faq-list">
     <details><summary>What does "marketing-sourced" mean here?</summary><p>The lead came in through a marketing channel, such as the website, SEO, email, or partnerships, rather than sales outbound. The Q2 and Q3 figures come from the funnel reporting I rebuilt in 2026.</p></details>
-    <details><summary>What have you stopped doing, and why?</summary><p>Direct mail plus AI calling produced no pipeline, so I stopped it early and wrote up why. In the reengagement program, SMS drew zero replies, so I cut it from the next batch.</p></details>
+    <details><summary>What have you stopped doing, and why?</summary><p>Direct mail plus AI calling produced no pipeline, so I stopped it early and wrote up why.</p></details>
     <details><summary>What did you do before marketing?</summary><p>A year in sales and client success at the same firm. I closed $120K+ in new business at a 50% close rate, led a 4-person outbound team, and reached 96% client retention in Q4 2024.</p></details>
     <details><summary>Why does a psychology degree matter in marketing?</summary><p>Most conversion problems are decision problems. Knowing how people weigh risk and effort tells me where a form, a page, or a follow-up is asking too much.</p></details>
     <details><summary>Where are you based?</summary><p>The Philippines (UTC+8), working with a US-based team.</p></details>
@@ -882,22 +1375,59 @@ h2 em{font-style:italic;color:var(--meadow-d)}
   </div>
   <img class="land land-sm" src="landscape.webp" alt="" width="2400" height="933" loading="lazy" decoding="async">
 </section>
-<footer class="foot">Made with care by Ken Sanico, 2026. Still learning, still building.</footer>
+<footer class="foot"><span class="the-end">the end, for now</span>Made with care by Ken Sanico, 2026. Still learning, still building.</footer>
 
 <script>
 (()=>{
-  const pills=[...document.querySelectorAll('.fpill')];
-  const cards=[...document.querySelectorAll('.grid .card')];
-  const wc=document.getElementById('workCount'); if(wc) wc.textContent=cards.length;
-  const earlier=document.getElementById('earlierWork'), eBtn=document.getElementById('earlierBtn');
-  const setEarlier=open=>{earlier.hidden=!open;eBtn.setAttribute('aria-expanded',open);eBtn.textContent=open?'Hide earlier work':'Show earlier work'};
-  eBtn.addEventListener('click',()=>setEarlier(earlier.hidden));
-  pills.forEach(p=>p.addEventListener('click',()=>{
-    pills.forEach(x=>{x.classList.remove('active');x.setAttribute('aria-pressed','false')});
-    p.classList.add('active');p.setAttribute('aria-pressed','true');
-    const f=p.dataset.filter; if(f!=='all') setEarlier(true);
-    cards.forEach(c=>c.classList.toggle('is-hidden',!(f==='all'||c.dataset.category.split(' ').includes(f))));
-  }));
+
+  // ---- micro animations ----
+  const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('js');
+  try{
+  if(!rm){
+    const sel='.card,.prob,.stat,.wgroup-head,.pb-panel,.article,.index-card,.cred,.faq details,.letter,.about-side,.quote,.race-row,.demo-stage';
+    const els=[...document.querySelectorAll(sel)];
+    const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(el=>{const sib=[...el.parentElement.children].filter(x=>x.matches(sel));el.style.setProperty('--d',(Math.min(sib.indexOf(el),4)*0.07)+'s');el.classList.add('rv');rio.observe(el)});
+    document.querySelectorAll('.article,.pb-panel,.prob').forEach(el=>{if(!el.classList.contains('rv')){rio.observe(el)}});
+    let tk=false;const sweep=()=>{tk=false;const left=document.querySelectorAll('.rv:not(.in)');if(!left.length){removeEventListener('scroll',onS);return}left.forEach(el=>{if(el.offsetParent&&el.getBoundingClientRect().top<innerHeight*.95)el.classList.add('in')})};
+    const onS=()=>{if(!tk){tk=true;requestAnimationFrame(sweep)}};addEventListener('scroll',onS,{passive:true});
+    // stat count-up
+    document.querySelectorAll('.stat-n').forEach(n=>{
+      const m=n.textContent.trim().match(/^(\D*)([\d.]+)(\D*)$/); if(!m)return;
+      const pre=m[1], val=parseFloat(m[2]), suf=m[3], dec=(m[2].split('.')[1]||'').length;
+      n.textContent=pre+'0'+suf; let t0=null;
+      const step=ts=>{t0=t0||ts;const p=Math.min((ts-t0)/1300,1),e=1-Math.pow(1-p,3);n.textContent=pre+(val*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};
+      setTimeout(()=>requestAnimationFrame(step),350);
+    });
+  } else {
+    document.querySelectorAll('.article,.pb-panel,.prob').forEach(el=>el.classList.add('in'));
+  }
+  }catch(err){document.querySelectorAll('.rv').forEach(el=>el.classList.remove('rv'));document.documentElement.classList.remove('js');}
+  const wtabs=[...document.querySelectorAll('.wtab')], wsubs=[...document.querySelectorAll('.wsubs')];
+  const wcards=[...document.querySelectorAll('.wgroup .card')], wgroups=[...document.querySelectorAll('.wgroup')];
+  const hint=document.getElementById('whint');
+  let wm='all', ws='all';
+  const applyW=()=>{
+    wtabs.forEach(t=>{const on=t.dataset.main===wm;t.classList.toggle('active',on);t.setAttribute('aria-selected',on)});
+    wsubs.forEach(r=>{r.hidden=r.dataset.main!==wm;r.querySelectorAll('.wsub').forEach(b=>b.classList.toggle('active',b.dataset.sub===ws))});
+    wcards.forEach(c=>{const show=(wm==='all'?!c.classList.contains('is-earlier'):c.dataset.main===wm)&&(ws==='all'||c.dataset.sub===ws);const was=c.hidden;c.hidden=!show;if(show&&was&&!rm){c.classList.add('in');c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}});
+    wgroups.forEach(g=>{const vis=g.querySelectorAll('.card:not([hidden])').length;const inMain=wm==='all'||g.dataset.main===wm;g.hidden=!inMain;g.querySelector('.grid').hidden=!vis;
+      const m=g.querySelector('.wmore');if(m)m.hidden=wm!=='all';});
+    hint.hidden=wm!=='all';
+  };
+  const wBody=document.getElementById('workBody'), wCover=document.getElementById('workCover'), nbClose=document.getElementById('nbClose');
+  const openNb=()=>{if(!wBody.hidden)return;wCover.hidden=true;wBody.hidden=false;nbClose.setAttribute('aria-expanded','true');wBody.classList.remove('nb-in');void wBody.offsetWidth;wBody.classList.add('nb-in')};
+  const closeNb=()=>{wBody.hidden=true;wCover.hidden=false;nbClose.setAttribute('aria-expanded','false');wCover.classList.remove('nb-in');void wCover.offsetWidth;wCover.classList.add('nb-in');document.getElementById('work').scrollIntoView({behavior:'smooth',block:'start'})};
+  nbClose.addEventListener('click',closeNb);
+  document.getElementById('nbOpen').addEventListener('click',()=>{openNb();wm='all';ws='all';applyW()});
+  document.querySelectorAll('.nb-tab').forEach(t=>t.addEventListener('click',()=>{openNb();wm=t.dataset.open;ws='all';applyW();document.getElementById('work').scrollIntoView({behavior:'smooth'})}));
+  const goto=m=>{openNb();wm=m;ws='all';applyW();document.getElementById('work').scrollIntoView({behavior:'smooth'})};
+  wtabs.forEach(t=>t.addEventListener('click',()=>{wm=t.dataset.main;ws='all';applyW()}));
+  document.querySelectorAll('.wsub').forEach(b=>b.addEventListener('click',()=>{ws=b.dataset.sub;applyW()}));
+  document.querySelectorAll('.wmore,a[data-goto]').forEach(b=>b.addEventListener('click',e=>{if(b.tagName==='A')e.preventDefault();goto(b.dataset.goto)}));
+  applyW();
+  wBody.hidden=true;wCover.hidden=false;nbClose.setAttribute('aria-expanded','false');
   const s=document.getElementById('scrap');
   if(s){let down=false,x0=0,l0=0;
     s.addEventListener('mousedown',e=>{down=true;s.classList.add('dragging');x0=e.pageX;l0=s.scrollLeft});
